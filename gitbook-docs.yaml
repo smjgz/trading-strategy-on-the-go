@@ -1,0 +1,13 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: Trading Strategy On The Go
+  structure:
+    - type: space
+      key: book
+      title: Trading Strategy On The Go
+      path: book
+      default: true
+      content:
+        directory: /
+        language: en
