@@ -9,9 +9,10 @@
 The aim of this book is simple: help you **start easy**, **avoid the traps** that catch most newcomers,
 **trade with risk guards** in place, and **make fewer mistakes** along the way.
 
-- Read online: start with the [Preface](preface.md), then [Section A · Foundations](section-a-foundations/README.md)
-- Download the PDF: [pdf/Trading-Strategy-On-The-Go.pdf](pdf/Trading-Strategy-On-The-Go.pdf)
-- Contents: see [SUMMARY.md](SUMMARY.md)
+- **Read online:** <https://semaj-g.gitbook.io/trading-strategy-on-the-go>
+- **Start here:** [Preface](preface.md), then [Section A · Foundations](section-a-foundations/README.md)
+- **Download the PDF:** [Trading-Strategy-On-The-Go.pdf](https://github.com/smjgz/trading-strategy-on-the-go/raw/main/pdf/Trading-Strategy-On-The-Go.pdf)
+- **Source and updates:** <https://github.com/smjgz/trading-strategy-on-the-go> (see the [changelog](https://github.com/smjgz/trading-strategy-on-the-go/blob/main/CHANGELOG.md))
 
 > **Disclaimer.** Education only, not financial, investment or trading advice. Trading crypto and leveraged
 > derivatives carries a high risk of loss, including liquidation. The decision, and its outcome, is always the reader's.
