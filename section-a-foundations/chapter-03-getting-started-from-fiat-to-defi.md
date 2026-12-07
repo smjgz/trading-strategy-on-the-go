@@ -81,7 +81,7 @@ Most early losses come from a short list of avoidable mistakes, not from bad mar
 
 ## 3.7 Tools used in this book
 
-Two free web apps accompany this book. Both were built by the author, run in the browser on phone or desktop, and are hosted on the permanent web (ar.io / Arweave). The next two pages introduce them.
+Two free web apps accompany this book, and the author uses both every day. They run in the browser on phone or desktop and are hosted on the permanent web (ar.io / Arweave). The next two pages introduce them; each app's own site has its latest manual and help.
 
 ## Wallet Inventario · [walletinvent.ar.io](https://walletinvent.ar.io)
 
