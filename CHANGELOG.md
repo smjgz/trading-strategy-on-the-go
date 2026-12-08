@@ -1,5 +1,8 @@
 # Changelog
 
+## v67 · 8 December 2026
+- New Chapter 22: why structure works — the participants behind a chart, the anatomy of a bottom (selling climax, automatic rally, secondary test, sign of strength) with ETH's December levels, how it fails, and whether bots strengthen or weaken structure.
+
 ## v66 · 8 December 2026
 - Section C opens with the long-term holding theory: ten principles, ladder placement at structure, and a cascade simulation (do smaller stop steps help?).
 - New Chapter 21: narratives — a small truth, a loud amplifier — using the December AI and post-quantum sell-off.

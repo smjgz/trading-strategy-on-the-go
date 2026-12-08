@@ -25,6 +25,7 @@
   * [Chapter 19 · Thesis management: holding long-term without hoping](section-b-skills/chapter-19-thesis-management-holding-long-term-without-hopin.md)
   * [Chapter 20 · Stops in a bot-driven market](section-b-skills/chapter-20-stops-in-a-bot-driven-market.md)
   * [Chapter 21 · Narratives: a small truth, a loud amplifier](section-b-skills/chapter-21-narratives-a-small-truth-a-loud-amplifier.md)
+  * [Chapter 22 · Why structure works: the mechanics of a bottom](section-b-skills/chapter-22-why-structure-works-the-mechanics-of-a-bottom.md)
 * [Section C · The playbook](section-c-the-playbook/README.md)
   * [The long-term holding theory](section-c-the-playbook/the-long-term-holding-theory.md)
   * [Core rules](section-c-the-playbook/core-rules.md)
