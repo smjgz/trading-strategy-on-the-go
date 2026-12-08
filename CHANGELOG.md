@@ -1,5 +1,12 @@
 # Changelog
 
+## v64 · 8 December 2026
+- New in Section C: the three-layer plan (core size with a fixed cost per cycle; daily wave for stops and re-entries; intraday trades as a side layer).
+- New Case 4: the strategy debate of 8 December, with scenario simulations and the core as a staircase (two new figures).
+- Hard rule 7 is now the equity budget to the floor, replacing the deferred 1.3× leverage cap.
+- Core position rules: buy-backs re-enter each layer just above its stop instead of waiting for a leverage ceiling; cost per cycle made explicit.
+- Appendix A: four new formulas. Appendix C: the plan as written on 8 December, with re-entry points.
+
 ## v63 · 7 December 2026
 - Chapter 3: the tools section now describes Wallet Inventario and Crypto Inventario as apps the author uses daily, with each app's own site as the home of its manual.
 

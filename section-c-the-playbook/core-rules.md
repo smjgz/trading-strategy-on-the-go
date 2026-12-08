@@ -10,7 +10,7 @@ Few trading rules are universally valid; the ones that are rest on maths or surv
 1. **Never widen a stop or average down a trading position.**
 1. **Reduce-only on every exit order.**
 1. **Margin buffer before thin hours and weekends.**
-1. **[Deferred: not enforced yet, to be adopted later]** **Stress-test leverage at a crash price, and cap it:** liquidation must sit below a stress price (another −70%, or below the last cycle low); target 1.3×, cap 1.5×, band rule in Chapter 14; check monthly and after every −20% move; rebalance early on the way down. Core in spot, perp only for the tactical part. *Learned the hard way: 'minimal margin' at ~5k became the liquidation problem at ~1.5k.*
+1. **Live within the equity budget to the floor:** pick a floor (a major historical low, not an imagined worst case), then check that average size held on the way down × distance to the floor stays inside equity, and that every stop on the ladder fires at least ~10% above the liquidation price at that moment. *Replaces the deferred 1.3× leverage cap after the 8 December debate (Case 4): the risk is not leverage itself but leverage with no stair to step down on. Learned the hard way: 'minimal margin' at ~5k became the liquidation problem at ~1.5k.*
 
 ## Strong defaults
 

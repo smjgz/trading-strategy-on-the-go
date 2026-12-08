@@ -7,6 +7,10 @@
 | expectancy = W·avgWin − L·avgLoss | Is the setup worth trading? |
 | liq ≈ (N·p − E) ÷ (N·(1 − mm)) | Perp liquidation estimate (mm ≈ 2%) |
 | Δliq per 1,000 USDC margin ≈ 1,000 ÷ (N·(1 − mm)) | 27.5 ETH: ~37 per 1,000 USDC |
+| avg size on the way down × (price − floor) < equity | Equity budget to the floor (hard rule 7) |
+| cost per cycle ≈ Σ layer size × (re-entry − stop) + slippage + funding | The fixed price of the staircase (~650 USDC now) |
+| curve N = N_0(p/p_0)^k: leverage → k + 1 on the way up | Power-curve sizing; survives if starting leverage < k + 1 |
+| chop cost of a grid ≈ ½·k·notional·σ² per year | Why levels belong at structure, not on a uniform grid |
 
 ## Pre-trade checklist
 
