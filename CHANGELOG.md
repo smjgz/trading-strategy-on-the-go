@@ -1,5 +1,9 @@
 # Changelog
 
+## v66 · 8 December 2026
+- Section C opens with the long-term holding theory: ten principles, ladder placement at structure, and a cascade simulation (do smaller stop steps help?).
+- New Chapter 21: narratives — a small truth, a loud amplifier — using the December AI and post-quantum sell-off.
+
 ## v65 · 8 December 2026
 - New Chapter 20: stops in a bot-driven market, with this week's three ETH sweeps and six placement rules.
 - Three-layer plan: levels as zones, and refilling past reductions in 2.5 ETH pieces.
