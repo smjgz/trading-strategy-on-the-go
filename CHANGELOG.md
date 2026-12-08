@@ -1,5 +1,8 @@
 # Changelog
 
+## v69 · 8 December 2026
+- Five new lessons: Chapter 23 small samples and losing streaks; Chapter 24 correlation and the reserve; Chapter 25 order hygiene from real mistakes; Chapter 26 trading while travelling; Chapter 27 self-custody in the post-quantum debate.
+
 ## v68 · 8 December 2026
 - Case 1: new section on the market around it, the 3–5 December leverage wipeout (more than $6 billion liquidated; $646.7 million on Hyperliquid in one hour), with sources.
 
