@@ -23,6 +23,7 @@
   * [Chapter 17 · Trading around scheduled events](section-b-skills/chapter-17-trading-around-scheduled-events.md)
   * [Chapter 18 · The cost of carry: funding, fees and the slow leak](section-b-skills/chapter-18-the-cost-of-carry-funding-fees-and-the-slow-leak.md)
   * [Chapter 19 · Thesis management: holding long-term without hoping](section-b-skills/chapter-19-thesis-management-holding-long-term-without-hopin.md)
+  * [Chapter 20 · Stops in a bot-driven market](section-b-skills/chapter-20-stops-in-a-bot-driven-market.md)
 * [Section C · The playbook](section-c-the-playbook/README.md)
   * [Core rules](section-c-the-playbook/core-rules.md)
   * [The three-layer plan](section-c-the-playbook/the-three-layer-plan.md)

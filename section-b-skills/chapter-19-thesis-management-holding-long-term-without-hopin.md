@@ -32,7 +32,7 @@ Keep the layers separate. A crash is a position problem, not automatically a the
 ## What to do when signals fire
 
 1. One signal: write it down, watch the next review. No action.
-1. Two signals: reduce leverage first (toward rule 7's 1.3–1.5×), keep the core.
+1. Two signals: reduce leverage first (back inside rule 7's equity budget, with more of the ladder above the floor), keep the core.
 1. Three or more, or one decisive event: reduce the core itself, in steps, on strength rather than at a low.
 1. Re-entry needs the signals to reverse, not just price to rise.
 

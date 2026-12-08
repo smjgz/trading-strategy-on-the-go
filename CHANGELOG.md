@@ -1,5 +1,10 @@
 # Changelog
 
+## v65 · 8 December 2026
+- New Chapter 20: stops in a bot-driven market, with this week's three ETH sweeps and six placement rules.
+- Three-layer plan: levels as zones, and refilling past reductions in 2.5 ETH pieces.
+- Appendix C: the refill plan (P1–P3) added to the 8 December plan.
+
 ## v64 · 8 December 2026
 - New in Section C: the three-layer plan (core size with a fixed cost per cycle; daily wave for stops and re-entries; intraday trades as a side layer).
 - New Case 4: the strategy debate of 8 December, with scenario simulations and the core as a staircase (two new figures).
