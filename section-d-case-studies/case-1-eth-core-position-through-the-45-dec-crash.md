@@ -6,6 +6,22 @@
 - 3 Dec: BTC fell to ~51k (largest one-day drop in two years) after a US quantum-security warning; ~$2B+ liquidated; BTC below its realized price (~52.8k).
 - Starting state: 40 ETH perp, liquidation ~1,327, inside the 1,310–1,360 sweep zone below the April 2025 low (~1,385–1,400). Problem: the obvious sweep would liquidate you.
 
+## The market around it: the leverage wipeout
+
+This case happened inside one of the largest leverage flushes on record. Trackers measure different windows and exchanges, so the figures vary, but all of them are large:
+
+| When | Liquidated | Detail |
+|---|---|---|
+| 3 Dec (post-quantum warnings) | ~$2.5–2.8 billion | About 284,000–310,000 traders liquidated in 24 hours; roughly 83–85% of it longs |
+| 4–5 Dec (BTC ~41k, ETH 1,242.66) | ~$3.7–3.9 billion | Counted from the sell-off that began on the evening of 4 December (US time); ranked fifth in CoinGlass's history table |
+| 5 Dec, Hyperliquid alone | $646.7 million in one hour | About a third of the platform's previous seven days of liquidations, mostly longs: the cascade through 1,350 to 1,242 |
+
+Together that is more than $6 billion in a few days (an approximate sum across sources). Long liquidations on centralised exchanges ran at their fastest pace in five years, a count that leaves out Hyperliquid. Liquidation data counts positions, not who held them, but around 300,000 accounts on a single day points to many small traders; and 'liquidated' is sometimes partial rather than the whole account.
+
+Through the same week this position went from 40 to 20 ETH by planned steps and two margin deposits, with liquidation kept 15–20% or more away. It took a scheduled reduction rather than a liquidation: the difference between a premium and a penalty in the long-term holding theory (Section C).
+
+Sources: TechFlow / CoinGlass, 3 Dec · TechFlow, 3 Dec ranking · Crypto Briefing via cryptonews.net · CoinGabbar, 4–5 Dec · TechFlow, Hyperliquid 5 Dec · cryptonews.net, five-year pace
+
 ## The story in brief
 
 Going into 4 December the position was 40 ETH on the perp, built up slowly over two years, with a liquidation price near 1,327. That sat inside the 1,310–1,360 zone just below a major yearly low, exactly where a sharp move was most likely to sweep. The first decision was therefore not about direction at all: it was to move liquidation out of the zone the market was most likely to visit.

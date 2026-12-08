@@ -1,5 +1,8 @@
 # Changelog
 
+## v68 · 8 December 2026
+- Case 1: new section on the market around it, the 3–5 December leverage wipeout (more than $6 billion liquidated; $646.7 million on Hyperliquid in one hour), with sources.
+
 ## v67 · 8 December 2026
 - New Chapter 22: why structure works — the participants behind a chart, the anatomy of a bottom (selling climax, automatic rally, secondary test, sign of strength) with ETH's December levels, how it fails, and whether bots strengthen or weaken structure.
 
