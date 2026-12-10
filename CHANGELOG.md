@@ -1,5 +1,8 @@
 # Changelog
 
+## v70 · 10 December 2026
+- Chapter 20: new 20.4 on stops for a breakout retest (the two P3 refill tries of 10 December) and 20.5 on wicks on both sides — common causes, how to read them, and what to do.
+
 ## v69 · 8 December 2026
 - Five new lessons: Chapter 23 small samples and losing streaks; Chapter 24 correlation and the reserve; Chapter 25 order hygiene from real mistakes; Chapter 26 trading while travelling; Chapter 27 self-custody in the post-quantum debate.
 

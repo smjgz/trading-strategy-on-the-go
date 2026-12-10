@@ -34,4 +34,35 @@ One week of ETH showed all three. On 5 December a large stop near 1,285 was fill
 
 A practical buffer: look at how far the last two or three sweeps of that kind of level overshot, and place the stop beyond the larger one. For ETH this week, a tested daily low overshot by about 3–4%, an intraday shelf by well under 1%.
 
+## 20.4 Stops on a breakout retest
+
+On 10 December the third refill piece taught a sharp version of rule two. After the Fed decision, BTC broke 48,750 and ETH ran to a 1,542 wick. The first refill try bought the retest at 1,478 with a stop at 1,455, just under the first intraday pullback low near 1,466. When BTC slipped back under 48,750, ETH dipped through that minor low and took the stop for about $58. That low was a small intraday shelf, and such shelves get swept by well under 1%.
+
+The second try bought 1,460 with the stop at 1,418, under the 1,423–1,440 shelf that the breakout had started from. The same evening a news candle wicked ETH down to 1,457.6. The old 1,455 stop would have been taken again by less than $3. The new one was never close.
+
+| Try | Entry | Stop placed under | Stop | Outcome |
+|---|---|---|---|---|
+| 1 | 1,478 | First pullback low (~1,466) | 1,455 | Swept, −$58 |
+| 2 | 1,460 | Zone the breakout came from (1,423–1,440) | 1,418 | Held through a 1,457.6 wick |
+
+> **Rule.** On a retest after a breakout, put the stop under the zone the breakout came from, not under the first pullback low. If that stop makes the risk too large, use a smaller size; do not move the stop up.
+
+## 20.5 Wicks on both sides
+
+The same evening, around 22:30 JST, a single high-volume candle swept both ends of the range: BTC 48,812 to about 47,800, ETH 1,494 to 1,457.6, SOL 60.83 to 59.50. It then closed back in the middle. A candle with long wicks above and below usually has one root cause: liquidity vanishes for a moment while orders are stacked on both sides.
+
+| Cause | What happens | Tell-tale sign |
+|---|---|---|
+| Scheduled news | Market makers pull quotes before the release; market orders run through a thin book, then algorithms fade the move or the second read reverses it | Lands on the release minute (US data at 08:30 New York = 22:30 JST in winter) |
+| Stop and liquidation clusters | Stops above the range high and below the range low turn into market orders when hit; once a cluster is used up there is no fuel and price snaps back | Wick tips just past obvious levels such as 48,750 |
+| Headline misreads | Fast algorithms trade the first keyword; slower readers decide it means the opposite | Spike one way within seconds, reversal within minutes |
+| Thin hours, large orders | One big market order sweeps several levels; arbitrage pulls price back in line with other venues | Wick much longer on one exchange than on others |
+| Options and funding | Dealers hedge in both directions around large strikes near expiry, pinning price | Near expiry times; price returns to a round strike |
+
+How to read it. Wicks on both sides with a close in the middle mean indecision with both sides' liquidity cleared: the range is still in force. The following candles carry the information, because the move after a two-sided sweep has fewer opposing orders in its way. On 10 December the lows were higher than the afternoon's (ETH 1,457.6 against 1,449, BTC about 47,800 against 47,481), which is mildly constructive, while BTC was again rejected at 48,750, which kept the ceiling in place.
+
+- Keep hard stops outside the zone a news candle can reach; 20.4 is the example.
+- Do not enter in the minute of a release. The first move is often the false one.
+- Wait for a close after the spike before judging direction.
+
 > **In one line.** Treat a level as a zone, decide on closes, keep hard stops outside the zone, and let other people's stops be the liquidity you buy from.
