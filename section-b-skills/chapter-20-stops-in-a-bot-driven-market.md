@@ -43,7 +43,9 @@ The second try bought 1,460 with the stop at 1,418, under the 1,423–1,440 shel
 | Try | Entry | Stop placed under | Stop | Outcome |
 |---|---|---|---|---|
 | 1 | 1,478 | First pullback low (~1,466) | 1,455 | Swept, −$58 |
-| 2 | 1,460 | Zone the breakout came from (1,423–1,440) | 1,418 | Held through a 1,457.6 wick |
+| 2 | 1,460 | Zone the breakout came from (1,423–1,440) | 1,418 | Held through a 1,457.6 wick; swept on 12 Dec (low 1,410.55), −$105 |
+
+Postscript, 12 December. The second stop held through the news candle but not through the weekend: at about 04:00 JST BTC broke 46,045 and wicked to 45,621, ETH wicked to 1,410.55, about 0.5% under 1,418, and both reversed within hours. The stop sat under the breakout shelf but still inside the wider 1,401–1,425 sweep zone already named the day before. The refined rule: when a wider zone is known, the stop goes under that zone, with a smaller size if needed. The total cost of the third refill piece over two tries was about $163.
 
 > **Rule.** On a retest after a breakout, put the stop under the zone the breakout came from, not under the first pullback low. If that stop makes the risk too large, use a smaller size; do not move the stop up.
 
@@ -64,5 +66,64 @@ How to read it. Wicks on both sides with a close in the middle mean indecision w
 - Keep hard stops outside the zone a news candle can reach; 20.4 is the example.
 - Do not enter in the minute of a release. The first move is often the false one.
 - Wait for a close after the spike before judging direction.
+
+## 20.6 Sweep or breakdown: the count
+
+Every break of a watched ETH level from 4 to 12 December, classified afterwards. The sample is small and picked in hindsight, so read the ratio as rough (Chapter 23).
+
+| # | Date | Level broken | Low | Then | Type |
+|---|---|---|---|---|---|
+| 1 | 4–5 Dec | 1,540 / 1,512 | 1,322 | kept falling ~12% | Breakdown |
+| 2 | 5 Dec | 1,310–1,322 (third test) | 1,242.66 | above 1,450 within days | Sweep (deep, 3.4%) |
+| 3 | 6 Dec | 1,423 retest | 1,407.75 | held | Sweep |
+| 4 | 7 Dec | 1,446 retest | 1,437.26 | bounced | Sweep |
+| 5 | 8–9 Dec | 1,412 / 1,405 | ~1,406 | bounced to 1,542 | Sweep |
+| 6 | 8 Dec | 1,425 shelf | 1,422.95 | reclaimed within the hour | Sweep |
+| 7 | 10 Dec | 1,466 pullback low | 1,449 | bounced to 1,494 | Sweep |
+| 8 | 10 Dec | news candle | 1,457.6 | closed mid-range | Sweep |
+| 9 | 11 Dec | 1,449 low | 1,435.28 | bounced | Sweep |
+| 10 | 12 Dec | 1,423 shelf | 1,410.55 | back to 1,447 | Sweep |
+
+About nine sweeps to one breakdown. The break-even arithmetic follows. A near stop that gets swept costs roughly the gap between its fill and the buy-back, say 50 points. Nine sweeps cost about 450 points, so the stop must save at least 450 points in the one real breakdown to pay for itself. This cycle's breakdown ran about 270 points (1,512 to 1,242), and a manual sell on the retest would have caught most of that anyway. Near stops lost in this regime.
+
+| Stop distance | Sweeps that reach it | Breakdowns that reach it | Verdict |
+|---|---|---|---|
+| Near (1–3%) | most | most | About 9:1, negative: remove or widen |
+| Medium (5–10%) | only the deepest | medium ones | Closer to even |
+| Far (15–30%) | almost none | only crashes (500–1,000+ points) | Few false fires, large savings: keep |
+
+Two caveats keep this honest. A range after capitulation is mostly sweeps; a trending decline is mostly breakdowns, where the ratio can be 50:50 or worse. And a breakdown that reaches liquidation is not 270 points: it ends the position. That is the job of the far stops.
+
+## 20.7 Telling them apart live
+
+| Sweep | Breakdown |
+|---|---|
+| Long wick, closes back above the level within 1–4 hours | Closes below the level on the 1h and 4h |
+| Volume spike that fades fast | Volume keeps rising on the way down |
+| Open interest drops (forced closes), funding resets | Open interest steady or rising (new shorts) |
+| BTC reclaims its level too | BTC closes below its key level and retests it from below |
+| Overshoot within the usual band | Overshoot well beyond the band |
+
+## 20.8 The stop formula
+
+1. **Find the whole zone, not the nearest low.** For example 1,401–1,425, not 1,423.
+1. **Stop = zone low minus the overshoot buffer.** Intraday shelf: 1.5%. Tested daily low: 4%. Weekends, nights and news: add half again, because thin books make sweeps cheaper to push deeper.
+1. **Avoid obvious numbers.** Not just under a round number, not level minus 5.
+1. **Size = risk budget ÷ (entry − stop).** A wider stop means a smaller piece, never a bigger risk.
+1. **Better still, enter inside the zone.** A resting bid near the zone low puts the wide stop close to the entry. On 12 December a bid at 1,415 with a stop at 1,380 would have filled at the low and survived the sweep.
+
+Sweeps have a depth limit. Pushing price through a level costs the sweeper money: they sell into the bids below and risk real sellers joining in. A sweep goes as deep as the pool of stops and stops where the harvest ends. That is why the overshoot bands were so stable this week, and why a stop clearly beyond the band is reached only by a real move.
+
+## 20.9 The old habit and the new
+
+| Old habit | Why it gets hunted | What replaces it |
+|---|---|---|
+| Stop a few dollars under the obvious level | Everyone's stop sits in the same pool | Stop beyond the whole sweep band, or none |
+| Price-only levels | Ignores where stops and liquidations cluster (public on Hyperliquid) | Map the liquidity, stay out of it |
+| Stop-market fires on a touch | Sells at the worst tick of a wick | Decide on closes; tick-based exits only at crash distance |
+| Tight stops on core pieces | Core risk is size and margin, not a trade stop | Margin buffer and a far crash ladder |
+| Sell on the break of a low | Sells into the hunters' harvest | Sell the retest from below, or sell into up-sweeps |
+
+A stop at the bottom of a wick is as bad an exit as liquidation: both act on a single tick. The aim is never to be forced out by a tick, only by a close.
 
 > **In one line.** Treat a level as a zone, decide on closes, keep hard stops outside the zone, and let other people's stops be the liquidity you buy from.

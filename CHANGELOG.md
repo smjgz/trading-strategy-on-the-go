@@ -1,5 +1,11 @@
 # Changelog
 
+## v71 · 14 December 2026
+- Chapter 20: postscript to 20.4 (the 1,418 stop swept on 12 Dec); new 20.6 sweep-or-breakdown count and break-even arithmetic, 20.7 telling them apart live, 20.8 the stop formula, 20.9 the old habit and the new.
+- New Chapter 28: trading with the hunters, not for them (every loss and its profit version, the hunted side, the order set, accumulating rotation toward 40 ETH, rules and risks, the 14 Dec order set).
+- New Chapter 29: more lessons from the second week (funding, margin reservation, the weekend exception reviewed, relative strength, macro after the narrative, the weekly candle, monitoring without keys, small samples).
+- Appendix C: position log 8–13 Dec and the plan as written on 14 December.
+
 ## v70 · 10 December 2026
 - Chapter 20: new 20.4 on stops for a breakout retest (the two P3 refill tries of 10 December) and 20.5 on wicks on both sides — common causes, how to read them, and what to do.
 
