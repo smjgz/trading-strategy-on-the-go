@@ -33,7 +33,7 @@ Good decisions come from a fixed routine more than from screen time. The routine
 ## Monthly
 
 - Thesis check for the long-term core (the thesis card's 'wrong if' signals).
-- Spot vs perp mix: step the core toward spot when cash or bounces allow.
+- Spot vs perp mix: step a long-term holding toward spot when cash or bounces allow.
 - Rule changes only if the journal shows evidence over 20–30 trades.
 
 > **5 Dec as an example:** the alert at 1,420 never fired on a close, the cancel at 1,395 did, and the correct action all afternoon was no action. The routine turns a stressful day into a handful of scheduled decisions.

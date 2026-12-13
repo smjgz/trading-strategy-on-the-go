@@ -52,17 +52,17 @@ Everything above can be compressed into one control loop for any leveraged long 
 
 ## Three numbers, three different jobs
 
-| Number | Job | Value in this book | What it answers |
+| Number | Job | Example value | What it answers |
 |---|---|---|---|
 | Leverage ceiling | Gate for adding | 2.5× (liquidation ~39% below price) | May I add now? |
 | Stop buffer | Placement of stops | Each stop ≥20% above the liquidation it protects | Where do the stops go? |
-| Long-term target | Destination | 1.3–1.5× (rule 7, deferred) | Where should the position end up? |
+| Long-term target | Destination | 1.3–1.5×, or spot | Where should the position end up? |
 
 Mixing them up is a common error: "keep leverage under 20%" mixes a buffer with a ratio. Effective leverage is a ratio (notional ÷ equity), and the distance to liquidation is roughly its inverse: about 1 ÷ L, minus the maintenance margin. So 2× ≈ 49% away, 2.5× ≈ 39%, 3.5× ≈ 27%, 5× ≈ 18%.
 
-![Figure 14.2. Leverage of the 20 ETH position (debt per ETH ≈ 957) as a function of price, with no trades. Above the 2.5× ceiling only trims are allowed; in the band, adds are allowed after confirmation and only back up to the ceiling. Right axis: approximate drop to liquidation.](../images/risk_three_numbers.png)
+![Figure 14.2. Leverage of an example 20 ETH position (debt per ETH ≈ 957) as a function of price, with no trades. Above the 2.5× ceiling only trims are allowed; in the band, adds are allowed after confirmation and only back up to the ceiling. Right axis: approximate drop to liquidation.](../images/risk_three_numbers.png)
 
-*Figure 14.2. Leverage of the 20 ETH position (debt per ETH ≈ 957) as a function of price, with no trades. Above the 2.5× ceiling only trims are allowed; in the band, adds are allowed after confirmation and only back up to the ceiling. Right axis: approximate drop to liquidation.*
+*Figure 14.2. Leverage of an example 20 ETH position (debt per ETH ≈ 957) as a function of price, with no trades. Above the 2.5× ceiling only trims are allowed; in the band, adds are allowed after confirmation and only back up to the ceiling. Right axis: approximate drop to liquidation.*
 
 ## The loop, step by step
 
@@ -89,11 +89,11 @@ Mixing them up is a common error: "keep leverage under 20%" mixes a buffer with 
 
 Trims on breaks can be pre-placed as reduce-only stop-market orders. Three rules shape the ladder: each trigger sits at least ~20% above the liquidation it protects, even after ~2% slippage (trigger ≥ liq ÷ 0.8); triggers go below structure and round numbers so ordinary sweeps don't fire them; steps are few and wide, because each fill is a permanent sale. Total stop size = position minus the core you never want stopped.
 
-![Figure 14.4. The 6 Dec ladder for 20 ETH: three 5 ETH stops (1,220 / 1,085 / 960) and a 5 ETH unstopped core. Each layer moves liquidation down before price can reach it.](../images/risk_stop_ladder.png)
+![Figure 14.4. An example ladder for 20 ETH: three 5 ETH stops (1,220 / 1,085 / 960) and a 5 ETH unstopped core. Each layer moves liquidation down before price can reach it.](../images/risk_stop_ladder.png)
 
-*Figure 14.4. The 6 Dec ladder for 20 ETH: three 5 ETH stops (1,220 / 1,085 / 960) and a 5 ETH unstopped core. Each layer moves liquidation down before price can reach it.*
+*Figure 14.4. An example ladder for 20 ETH: three 5 ETH stops (1,220 / 1,085 / 960) and a 5 ETH unstopped core. Each layer moves liquidation down before price can reach it.*
 
-## Worked example (6 Dec 2026)
+## Worked example: 20 ETH at 1,343 with no spare cash
 
 | Situation | Leverage | Liquidation | Allowed |
 |---|---|---|---|

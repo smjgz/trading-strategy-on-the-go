@@ -24,7 +24,7 @@ The core is a staircase. Each step is a layer of about 5 ETH with its own stop b
 - **Merge** a re-entered layer into the core (replace its tight stop with a ladder stop at the daily higher low) once leverage including it is back to ≤ 3× and the ladder chain still passes.
 - **Two tries per level.** If a level fails twice, wait for the next one, so a range cannot keep charging the gap.
 - **Levels are zones.** Hard stops sit beyond the recent sweep depth for that kind of level, take-profits just ahead of obvious resistance (Chapter 20).
-- **Refill in small pieces.** Core ETH reduced in the past is rebuilt 2.5 ETH at a time at intraday support close to a stop placed below the zone, so a failed piece costs about 65–110 USDC.
+- **Refill in small pieces** (from 14 Dec through resting sweep bids, Card 8). Core ETH reduced in the past is rebuilt 2.5 ETH at a time at intraday support close to a stop placed below the zone, so a failed piece costs about 65–110 USDC.
 - **De-risk mode:** sell layers into rejection wicks at daily resistance rather than waiting for stops below.
 
 ## Layer 3 · Intraday trades

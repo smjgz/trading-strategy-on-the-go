@@ -10,7 +10,7 @@
 | Regime | Is the market trending, ranging or capitulating? | Days to weeks | Chapters 9–10, regime test |
 | Position | Is the leverage and structure safe right now? | Hours to days | Chapter 14 loop, stop ladder |
 
-Keep the layers separate. A crash is a position problem, not automatically a thesis problem: 5 Dec was handled with trims, deposits and stops, not by questioning ETH. And a strong thesis never justifies an unsafe position.
+Keep the layers separate. A crash is a position problem, not automatically a thesis problem: it is handled with trims, margin and stops, not by questioning the asset (Case 1 shows one). And a strong thesis never justifies an unsafe position.
 
 ## Good invalidation signals
 
@@ -32,8 +32,8 @@ Keep the layers separate. A crash is a position problem, not automatically a the
 ## What to do when signals fire
 
 1. One signal: write it down, watch the next review. No action.
-1. Two signals: reduce leverage first (back inside rule 7's equity budget, with more of the ladder above the floor), keep the core.
-1. Three or more, or one decisive event: reduce the core itself, in steps, on strength rather than at a low.
+1. Two signals: reduce leverage first (back inside an equity budget, with more stops above the floor), keep the long-term holding.
+1. Three or more, or one decisive event: reduce the holding itself, in steps, on strength rather than at a low.
 1. Re-entry needs the signals to reverse, not just price to rise.
 
 > **Your turn.** The long-term thesis card in Section C still has draft "wrong if" items. Choose your three to five signals and thresholds; they become the monthly review checklist in Chapter 15's routine.

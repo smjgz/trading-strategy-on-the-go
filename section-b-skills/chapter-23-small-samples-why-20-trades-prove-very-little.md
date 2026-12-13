@@ -21,6 +21,6 @@ Losing streaks are normal too. Over 100 trades of the same good setup, the longe
 - **Size for the streak.** At 1R = 20 USDC, ten losses in a row is 200 USDC. If that would change your behaviour, the size is too big.
 - **Retire a setup on evidence, not on a bad week.** Twenty trades can flag a problem worth looking at; 100 or more are needed to be fairly sure.
 - **The same humility applies to good runs.** Five wins in a row is not a new edge.
-- **This is why the core matters more.** The tactical layer at this size is mostly noise around zero (Case 4); the long-term result is decided by how the core is held through the cycle.
+- **Small trades are mostly noise.** At small size, short-term results sit close to zero for a long time; for a long-term holder, how the main position is held through the cycle matters far more (Case 4 is one example).
 
 > **In one line.** Expect long losing streaks even from a good setup, size so you can sit through them, and judge the process before the result.

@@ -8,12 +8,12 @@ A fair question came up on 8 December: with bots and AI trading around the clock
 - **On-chain perps are transparent.** On Hyperliquid, positions and liquidation prices are public, so clusters are visible to everyone, bots included.
 - **Wicks are faster and deeper.** A cascade that once took hours now takes minutes, and the overshoot past a level is larger before it reverses.
 
-One week of ETH showed all three. On 5 December a large stop near 1,285 was filled about an hour before the 1,242.66 low, a 3.4% overshoot of the level that then reversed. On 7 December price came within a few dollars of a stop at 1,405. On 8 December it dipped to 1,422.95, just under the 1,425 shelf, and reclaimed it within the hour.
+One week of ETH showed all three. On 5 December the stops clustered near 1,285 were hit about an hour before the 1,242.66 low, a 3.4% overshoot of the level that then reversed. On 7 December price came within a few dollars of a stop at 1,405. On 8 December it dipped to 1,422.95, just under the 1,425 shelf, and reclaimed it within the hour.
 
 | Date | Level | Sweep | Overshoot | Then |
 |---|---|---|---|---|
 | 5 Dec | ~1,285 (third test of the low) | 1,242.66 | ~3.4% | Reversed; rebounded above 1,450 within days |
-| 7 Dec | ~1,405 (trade stop) | a few dollars above | ~0% | Bounced |
+| 7 Dec | ~1,405 (swing low) | a few dollars above | ~0% | Bounced |
 | 8 Dec | 1,425 shelf | 1,422.95 | ~0.2% | Reclaimed within the hour |
 
 ## 20.2 What still holds
@@ -23,31 +23,28 @@ One week of ETH showed all three. On 5 December a large stop near 1,285 was fill
 
 ## 20.3 Six placement rules
 
-| Rule | Why | In this book's plan |
-|---|---|---|
-| Decide on closes, not touches | A wick through a level is often a hunt; a 1h or daily close beyond it means more | R1 and P1 wait for closes; D1 uses a daily close |
-| Hard stops go beyond the sweep zone | Below the wick plus a buffer (about the level's recent overshoot), never right at the level | Core ladder at 1,220 / 1,085 / 960; refill stops below 1,385 |
-| Be the buyer after the sweep | The reclaim after a hunt is where the stops have already been taken | Card 1; refill limit at 1,408 below the shelf |
-| Reduce in steps | Several smaller stops at different levels are harder to hunt than one large one | Ladder layers of ~5 ETH; refills of 2.5 |
-| Take profit ahead of the crowd | Take-profits cluster at round numbers and obvious resistance | Trim just below 1,500 / 1,540 rather than at them |
-| Size so a wider stop still fits | A stop that survives the noise is wider, so the position is smaller | Equity budget, hard rule 7 |
+| Rule | Why |
+|---|---|
+| Decide on closes, not touches | A wick through a level is often a hunt; a 1h or daily close beyond it means more |
+| Hard stops go beyond the sweep zone | Below the wick plus a buffer (about the level's recent overshoot), never right at the level |
+| Be the buyer after the sweep | The reclaim after a hunt is where the stops have already been taken |
+| Reduce in steps | Several smaller stops at different levels are harder to hunt than one large one |
+| Take profit ahead of the crowd | Take-profits cluster at round numbers and obvious resistance |
+| Size so a wider stop still fits | A stop that survives the noise is wider, so the position is smaller |
 
 A practical buffer: look at how far the last two or three sweeps of that kind of level overshot, and place the stop beyond the larger one. For ETH this week, a tested daily low overshot by about 3–4%, an intraday shelf by well under 1%.
 
 ## 20.4 Stops on a breakout retest
 
-On 10 December the third refill piece taught a sharp version of rule two. After the Fed decision, BTC broke 48,750 and ETH ran to a 1,542 wick. The first refill try bought the retest at 1,478 with a stop at 1,455, just under the first intraday pullback low near 1,466. When BTC slipped back under 48,750, ETH dipped through that minor low and took the stop for about $58. That low was a small intraday shelf, and such shelves get swept by well under 1%.
+A breakout retest is one of the cleanest entries, and the stop is where it usually goes wrong. ETH in the week of 10 December shows the pattern. After the Fed decision BTC broke 48,750 and ETH ran to a 1,542 wick, then pulled back to retest the breakout area. Three stop placements for a buyer of that retest give three different outcomes.
 
-The second try bought 1,460 with the stop at 1,418, under the 1,423–1,440 shelf that the breakout had started from. The same evening a news candle wicked ETH down to 1,457.6. The old 1,455 stop would have been taken again by less than $3. The new one was never close.
+| Stop placed under | Example level | What happened |
+|---|---|---|
+| The first pullback low | ~1,455 (under ~1,466) | Swept the same afternoon when BTC slipped back under 48,750 |
+| The shelf the breakout came from | ~1,418 (under 1,423–1,440) | Survived a news wick to 1,457.6; swept two days later at 1,410.55 |
+| The whole known sweep zone, with buffer | ~1,380 (under 1,401–1,425) | Never reached; price recovered to ~1,470 |
 
-| Try | Entry | Stop placed under | Stop | Outcome |
-|---|---|---|---|---|
-| 1 | 1,478 | First pullback low (~1,466) | 1,455 | Swept, −$58 |
-| 2 | 1,460 | Zone the breakout came from (1,423–1,440) | 1,418 | Held through a 1,457.6 wick; swept on 12 Dec (low 1,410.55), −$105 |
-
-Postscript, 12 December. The second stop held through the news candle but not through the weekend: at about 04:00 JST BTC broke 46,045 and wicked to 45,621, ETH wicked to 1,410.55, about 0.5% under 1,418, and both reversed within hours. The stop sat under the breakout shelf but still inside the wider 1,401–1,425 sweep zone already named the day before. The refined rule: when a wider zone is known, the stop goes under that zone, with a smaller size if needed. The total cost of the third refill piece over two tries was about $163.
-
-> **Rule.** On a retest after a breakout, put the stop under the zone the breakout came from, not under the first pullback low. If that stop makes the risk too large, use a smaller size; do not move the stop up.
+> **Rule.** On a retest after a breakout, put the stop under the zone the breakout came from, and if a wider sweep zone is already known, under that zone. If the stop makes the risk too large, use a smaller size; do not move the stop up.
 
 ## 20.5 Wicks on both sides
 

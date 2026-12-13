@@ -4,7 +4,7 @@ A portfolio of ETH, SOL and BTC looks diversified. In a crash it is not: crypto 
 
 ## 24.1 Why it matters for a leveraged core
 
-The plan in this book keeps a reserve to protect the perp: a SOL spot holding that can be partly sold to add margin. But SOL falls when ETH falls. In a crash the reserve shrinks at the very moment it is needed, and using it means selling SOL low to defend ETH that is also low.
+A common plan keeps a reserve to protect a perp: for example a spot holding of another coin that can be partly sold to add margin. But that coin falls when the perp's coin falls. In a crash the reserve shrinks at the very moment it is needed, and using it means selling one coin low to defend another that is also low.
 
 | Reserve held as | In a −30% crypto crash | Using it |
 |---|---|---|
@@ -15,7 +15,7 @@ The plan in this book keeps a reserve to protect the perp: a SOL spot holding th
 ## 24.2 Sizing the stable part
 
 - Work out how much margin would move liquidation below the floor (Chapter 14 has the formula: Δliq per 1,000 USDC ≈ 1,000 ÷ (N × (1 − mm))).
-- Hold at least that much as stablecoin, not as another crypto asset. With 23 ETH, each 1,000 USDC moves liquidation by about 44.
+- Hold at least that much as stablecoin, not as another crypto asset. Example: with 23 ETH, each 1,000 USDC moves liquidation by about 44.
 - Count total crypto exposure, not just the perp: perp notional plus all crypto spot. That is the real size of the bet.
 - Diversification inside crypto still helps over a cycle (different assets lead at different times), but it is not crash protection.
 

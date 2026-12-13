@@ -40,7 +40,7 @@ It is not a signal service and it does not promise returns. Markets cannot be pr
 | Part | What it covers | Read it when |
 |---|---|---|
 | Section A · Foundations | How crypto markets behave, their cautions and the on-chain future; spot and perpetual futures from zero; getting started from fiat to DeFi, with Hyperliquid and the book's tools; the core ideas of levels, sweeps, regimes, leverage and positioning | You are new, or want a refresher |
-| Section B · Skills | Chapters on market structure, risk, psychology, execution, leverage control, events and long-term holding | You want to trade with a method |
+| Section B · Skills | Chapters on market structure, risk, psychology, execution, leverage control, events, long-term holding, stop hunting, trading fundamentals and the outlook for crypto and its markets | You want to trade with a method |
 | Section C · The playbook | Rules and setup cards: when to enter, where the stop goes, when not to trade | You are about to place a trade |
 | Section D · Case studies | Real episodes reviewed in depth: a crash, the patterns it produced, and a two-year look back | You want to see the ideas under pressure |
 | Appendices | Formulas and checklists, questions and answers, and the trading diary behind the case studies | You need a number, an answer or the raw record |

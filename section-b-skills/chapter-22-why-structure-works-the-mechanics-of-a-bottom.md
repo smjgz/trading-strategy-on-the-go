@@ -33,7 +33,7 @@ A bottom is not a moment when good news arrives. It is the moment the supply of 
 
 ## 22.4 How it fails
 
-If the test breaks below the climax low, the forced sellers were not finished. The bounce was only shorts covering, and a second leg down follows. 2022 is the example: the June capitulation was followed by the November low after FTX. This is why the refill stops sit below the test zone, and why the core ladder sits below the climax low.
+If the test breaks below the climax low, the forced sellers were not finished. The bounce was only shorts covering, and a second leg down follows. 2022 is the example: the June capitulation was followed by the November low after FTX. This is why protective stops belong below the test zone, and survival stops below the climax low.
 
 ## 22.5 Are bots strengthening or weakening structure?
 

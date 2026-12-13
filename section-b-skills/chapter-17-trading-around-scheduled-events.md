@@ -29,6 +29,6 @@ Some volatility is on the calendar: central-bank decisions (FOMC), inflation pri
 
 ## Worked example: the FOMC decision of 9 December 2026
 
-A quarter-point hike is almost fully priced; the market will trade the guidance for 2027. For the 20 ETH position at ~1,395 (leverage ~3.1×, liquidation ~976, ~30% away), the stop ladder (1,220 / 1,085 / 960) already covers a deep wick automatically. Nothing should be added before the event; adds wait for a confirmed trend and a leverage below 2.5× regardless. Morning after: read BTC's 4h close first, then ETH against 1,365 and 1,425.
+A quarter-point hike is almost fully priced; the market will trade the guidance for 2027. For a leveraged long of 20 ETH at ~1,395 (leverage ~3.1×, liquidation ~976, ~30% away), a stop ladder placed far below price already covers a deep wick automatically. Nothing should be added before the event; adds wait for a confirmed trend and a leverage below 2.5× regardless. Morning after: read BTC's 4h close first, then ETH against 1,365 and 1,425.
 
 > **Rule of thumb.** Before an event, only make changes that reduce risk. After it, act only on closes, never on the first spike.

@@ -1,5 +1,13 @@
 # Changelog
 
+## v72 · 14 December 2026
+- Realignment: Section B chapters made general; personal positions, refills and orders moved to Sections C and D (Chapters 7, 14, 17–24 and 28–29 edited).
+- Chapter 28 rewritten as a general chapter on trading with the hunters; Chapter 29 now 'Practical lessons: carry, margin, exceptions and monitoring'.
+- New fundamentals: Chapter 30 expectancy, drawdowns and risk of ruin; Chapter 31 liquidity, order books and slippage; Chapter 32 futures, basis, options and hedging; Chapter 33 macro, flows and on-chain data.
+- New outlook: Chapter 34 the future of crypto applications; Chapter 35 the future of trading markets (with sources).
+- Section C: Card 8 range rotation; core position rules updated to crash-only stops and the rebuild rule.
+- Section D: Case 5, the second week (refills, cost of stops, weekend exception, stop reset, rebuild math, order set).
+
 ## v71 · 14 December 2026
 - Chapter 20: postscript to 20.4 (the 1,418 stop swept on 12 Dec); new 20.6 sweep-or-breakdown count and break-even arithmetic, 20.7 telling them apart live, 20.8 the stop formula, 20.9 the old habit and the new.
 - New Chapter 28: trading with the hunters, not for them (every loss and its profit version, the hunted side, the order set, accumulating rotation toward 40 ETH, rules and risks, the 14 Dec order set).
