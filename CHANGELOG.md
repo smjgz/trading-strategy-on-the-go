@@ -1,5 +1,9 @@
 # Changelog
 
+## v74 · 14 December 2026
+- New Chapter 35: holding a perp along a power curve — the sizing rule, the maths (equity floor, survival condition L0 < k + 1, leverage limit k + 1, link to constant leverage and CPPI), the return profile against spot and a fixed perp, the range cost (½·k·notional·σ²), how to run it as a staircase, pros and cons. Two new figures.
+- Self-custody is now Chapter 36; the outlook chapters are 37–38.
+
 ## v73 · 14 December 2026
 - Section B reordered into seven parts (reading the market, mechanics and execution, risk and money, instruments, the trader, holding long-term, outlook); chapters renumbered 5–37 with all cross-references updated; the outlook chapters are now last.
 - New Chapter 22: risk management — delta and beta-adjusted exposure, volatility and correlation, Value at Risk and Expected Shortfall (normal vs fat-tailed), stress tests and disaster simulation, risk limits, weekly routine.

@@ -9,5 +9,5 @@ Section B is the craft, in seven parts. The chapters teach general skills; one t
 | Risk and money | 19–25 | Sizing, expectancy and ruin, small samples, portfolio risk (VaR and stress tests), leverage control, cost of carry, correlation |
 | Instruments | 26–27 | Futures, basis and hedging; options, the Greeks and pricing |
 | The trader | 28–33 | Psychology and the journal, the playbook, failed setups, routines, travelling, practical lessons |
-| Holding long-term | 34–35 | Thesis management and self-custody |
-| Outlook | 36–37 | The future of crypto applications and of trading markets |
+| Holding long-term | 34–36 | Thesis management, holding a perp along a power curve, and self-custody |
+| Outlook | 37–38 | The future of crypto applications and of trading markets |
