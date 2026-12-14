@@ -1,3 +1,13 @@
 # Section B · Skills
 
-Section B is the craft. It moves from reading the market (structure, volume and positioning, timeframes, regimes) to managing yourself and your risk (sizing, psychology, execution, failure, leverage control) then to the wider picture (BTC as a gate, scheduled events, the cost of carry and long-term holding), to how bot-driven markets hunt stops and how to trade with them (Chapters 20–29), to trading fundamentals (expectancy and drawdowns, liquidity, other instruments, macro and flows: Chapters 30–33), and finally to the outlook for crypto applications and trading markets (Chapters 34–35). The chapters teach general skills; one trader's own positions and orders are kept in Sections C and D. Each chapter ends with something you can use: a checklist, a rule or a worked example.
+Section B is the craft, in seven parts. The chapters teach general skills; one trader's own positions and orders are kept in Sections C and D. Each chapter ends with something you can use: a checklist, a rule or a worked example.
+
+| Part | Chapters | What it covers |
+|---|---|---|
+| Reading the market | 5–12 | Structure, volume and funding, timeframes, regimes, BTC as the gate, the mechanics of a bottom, narratives, macro and flows |
+| Market mechanics and execution | 13–18 | Liquidity and order books, execution, order hygiene, stops in a bot-driven market, trading with the hunters, scheduled events |
+| Risk and money | 19–25 | Sizing, expectancy and ruin, small samples, portfolio risk (VaR and stress tests), leverage control, cost of carry, correlation |
+| Instruments | 26–27 | Futures, basis and hedging; options, the Greeks and pricing |
+| The trader | 28–33 | Psychology and the journal, the playbook, failed setups, routines, travelling, practical lessons |
+| Holding long-term | 34–35 | Thesis management and self-custody |
+| Outlook | 36–37 | The future of crypto applications and of trading markets |

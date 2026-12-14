@@ -61,7 +61,7 @@ Average sale price ~1,551 on 12.5 ETH: at ETH ~1,405 that kept roughly 1,830 USD
 
 | Mistake | Cost | Lesson |
 |---|---|---|
-| Leverage never stress-tested from ~5k (1.3× became ~4×) | Root cause of the whole episode | Hard rule 7 (deferred) and Chapter 14 |
+| Leverage never stress-tested from ~5k (1.3× became ~4×) | Root cause of the whole episode | Hard rule 7 (deferred) and Chapter 23 |
 | Margin added after the danger, not before (crash Fri NY close; breakdown Sat night) | Forced decisions at the lows | Buffer before weekends and thin hours |
 | All cash committed as margin; zero reserve left | No flexibility for the next shock | Keep a reserve outside the position |
 | One de-risk limit without reduce-only | Risk of an unintended position | Reduce-only on every exit |

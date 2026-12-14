@@ -1,5 +1,11 @@
 # Changelog
 
+## v73 · 14 December 2026
+- Section B reordered into seven parts (reading the market, mechanics and execution, risk and money, instruments, the trader, holding long-term, outlook); chapters renumbered 5–37 with all cross-references updated; the outlook chapters are now last.
+- New Chapter 22: risk management — delta and beta-adjusted exposure, volatility and correlation, Value at Risk and Expected Shortfall (normal vs fat-tailed), stress tests and disaster simulation, risk limits, weekly routine.
+- New Chapter 27: options trading — vocabulary, return curves, strategies, the Greeks, Black–Scholes, put-call parity, smile and skew, crypto practice.
+- Three new option figures and a VaR figure.
+
 ## v72 · 14 December 2026
 - Realignment: Section B chapters made general; personal positions, refills and orders moved to Sections C and D (Chapters 7, 14, 17–24 and 28–29 edited).
 - Chapter 28 rewritten as a general chapter on trading with the hunters; Chapter 29 now 'Practical lessons: carry, margin, exceptions and monitoring'.

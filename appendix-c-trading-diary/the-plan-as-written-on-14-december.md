@@ -1,6 +1,6 @@
 # The plan as written on 14 December
 
-After the second week (Chapters 20 and 28). It replaces the stop, refill and intraday parts of the 8 December plan below; the rebuild steps R1–R4 there still apply, each funded by earned margin.
+After the second week (Chapters 16 and 17). It replaces the stop, refill and intraday parts of the 8 December plan below; the rebuild steps R1–R4 there still apply, each funded by earned margin.
 
 | Item | Plan (14 Dec) |
 |---|---|
