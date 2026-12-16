@@ -4,40 +4,40 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 
 ## Type 1 · Crashes and capitulation
 
-## 1.0 News-driven crash (3 Dec)
+## 1.0 News-driven crash
 
 |  |  |
 |---|---|
-| Seen | BTC fell to ~51k, its largest one-day drop in two years, after a US quantum-security / encryption warning; $2B+ liquidated; BTC below its realized price (~52.8k); a day of ETF inflows did not stop it. |
+| Seen | 3 Dec: BTC fell to ~51k, its largest one-day drop in two years, after a US quantum-security / encryption warning; $2B+ liquidated; BTC below its realized price (~52.8k); a day of ETF inflows did not stop it. |
 | Read | A narrative shock plus leverage: forced selling overwhelms spot demand; sentiment stays fragile for days. |
 | Done | Shifted focus from finding entries to the core position's liquidation risk. |
 | Theory | §4.3 (fat tails), §4.7, Chapter 8. |
 
-## 1.1 Liquidation cascade (5 Dec 06:00–07:20)
+## 1.1 Liquidation cascade
 
 |  |  |
 |---|---|
-| Seen | BTC 50,600 → 41,689, ETH 1,551 → 1,322, SOL → 51.74 in about an hour, in two waves on the session's highest volume, during the Friday post-New-York-close window. |
+| Seen | 5 Dec 06:00–07:20: BTC 50,600 → 41,689, ETH 1,551 → 1,322, SOL → 51.74 in about an hour, in two waves on the session's highest volume, during the Friday post-New-York-close window. |
 | Read | Price ↓ with forced selling (long liquidations), not patient distribution; violent snap-backs after each wave are its signature. |
 | Done | Stop at 1,512 had already cut 2.5 ETH; no selling into the lows; margin plan prepared. |
 | Theory | §4.7 (OI × price), Chapter 6, Chapter 8 (capitulation). |
 
-## 1.2 Daily candle after capitulation (08:00 close, 5 Dec)
+## 1.2 Daily candle after capitulation
 
 |  |  |
 |---|---|
-| Seen | ETH −12% day with a lower wick to 1,322; BTC −14%; SOL −17%; SOL funding turned negative. |
+| Seen | 5 Dec, 08:00 close: ETH −12% day with a lower wick to 1,322; BTC −14%; SOL −17%; SOL funding turned negative. |
 | Read | Capitulation with rejection, not a clean hammer: confirmation must come from the next days. |
 | Done | No trade; watched for a green follow-through day. |
 | Theory | Chapter 7 (daily close is the verdict), Chapter 8. |
 
 ## Type 2 · Sweeps and reclaims
 
-## 2.0 Repeated tests weaken a floor (SOL ~64, 4–5 Dec)
+## 2.0 Repeated tests weaken a floor (SOL ~64)
 
 |  |  |
 |---|---|
-| Seen | SOL formed a double bottom at ~64.0, then tested it a third time; hours later it broke and fell to 60.27, later 51.74. |
+| Seen | 4–5 Dec: SOL formed a double bottom at ~64.0, then tested it a third time; hours later it broke and fell to 60.27, later 51.74. |
 | Read | Each test uses up buy orders at the level; the third test is weaker than the first. |
 | Done | Flagged the risk; no SOL position. |
 | Theory | Chapter 5, Q&A 'grind without a sweep'. |
@@ -98,11 +98,11 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 
 ## Type 3 · Structure turns and bottoms
 
-## 3.0 Higher low without a gate (ETH 1,549.85, 5 Dec 00:13)
+## 3.0 Higher low without a gate (ETH 1,549.85)
 
 |  |  |
 |---|---|
-| Seen | ETH made a higher low (1,549.85 vs 1,533.8) while BTC reclaimed 50,819. |
+| Seen | 5 Dec 00:13: ETH made a higher low (1,549.85 vs 1,533.8) while BTC reclaimed 50,819. |
 | Read | Constructive on its own; valid only while BTC held the gate. |
 | Done | Optional buy limit ~1,550, stop ~1,535; cancelled at 00:44 when BTC lost the gate (see 6.1). |
 | Theory | Chapter 5, §4.7. |
@@ -147,11 +147,11 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 
 ## Type 5 · Pattern failures and traps
 
-## 5.0 A read that was wrong (4 Dec, 19:15 SGT)
+## 5.0 A read that was wrong
 
 |  |  |
 |---|---|
-| Seen | The market was read as 'leans bullish'; it fell instead. |
+| Seen | 4 Dec, 19:15 SGT: The market was read as 'leans bullish'; it fell instead. |
 | Read | A lean is not a trade. Every read needs an invalidation level written next to it. |
 | Done | Acknowledged; from then on each read came with explicit invalidation levels. |
 | Theory | Chapter 30 (plans A, B, C). |
@@ -176,20 +176,20 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 
 ## Type 6 · Cross-asset and context reads
 
-## 6.0 ETH stronger than BTC and SOL (4 Dec)
+## 6.0 ETH stronger than BTC and SOL
 
 |  |  |
 |---|---|
-| Seen | ETH outperformed BTC and SOL on the day despite its size; BTC was the weakest major. |
+| Seen | 4 Dec: ETH outperformed BTC and SOL on the day despite its size; BTC was the weakest major. |
 | Read | Relative strength reflects flows and positioning, not size; it rotates within hours. BTC weakness still gates alt longs. |
 | Done | Used as context only. |
 | Theory | Q&A cross-asset. |
 
-## 6.1 BTC gate fails (5 Dec 00:44)
+## 6.1 BTC gate fails
 
 |  |  |
 |---|---|
-| Seen | ETH 1,551 with a higher low, but BTC broke 50,819 and its prior hour low. |
+| Seen | 5 Dec 00:44: ETH 1,551 with a higher low, but BTC broke 50,819 and its prior hour low. |
 | Read | An ETH long while BTC breaks down is a low-quality setup. |
 | Done | Planned buy at ~1,550 cancelled; hours later the crash began. |
 | Theory | §4.7, Chapter 9 (planned). |
@@ -214,11 +214,11 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 
 ## Type 7 · Range trading and de-risking in practice
 
-## 7.1 Selling pieces into range highs (4 Dec)
+## 7.1 Selling pieces into range highs
 
 |  |  |
 |---|---|
-| Seen | ETH ranging ~1,530–1,590; 2.5 ETH sold at 1,540, then limits at 1,560 (twice) and a reduce-only 1,585, filled on a push to ~1,577 and above. |
+| Seen | 4 Dec: ETH ranging ~1,530–1,590; 2.5 ETH sold at 1,540, then limits at 1,560 (twice) and a reduce-only 1,585, filled on a push to ~1,577 and above. |
 | Read | De-risking at the upper part of a range gets better prices than selling breakdowns; the cost is that some sells look early if price rises. |
 | Done | 40 → 30 ETH; liquidation 1,327 → ~1,241, out of the sweep zone. One limit placed without reduce-only (corrected). |
 | Theory | Chapter 19, Chapter 14, Case 1. |
@@ -234,11 +234,11 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 
 ## Type 8 · Trade reviews
 
-## 8.1 Test-trade review (3 Dec)
+## 8.1 Test-trade review
 
 |  |  |
 |---|---|
-| Seen | Trade export from the wallet app: 9 closing trades on 3 Dec, 1 win and 8 losses, net −91.72 USDC. |
+| Seen | 3 Dec: Trade export from the wallet app: 9 closing trades on 3 Dec, 1 win and 8 losses, net −91.72 USDC. |
 | Read | Many small trades without written setups during a volatile news day. |
 | Done | Reviewed entries against exits; the approach moved toward fewer trades with written setups, journal and playbook. |
 | Theory | Chapter 28 (journal), Chapter 29 (playbook). |

@@ -1,5 +1,11 @@
 # Changelog
 
+## v75 · 16 December 2026
+- Appendix C is now the trade log, in time order: the three years at a glance, accumulation (quarterly DCA from March 2024, reconstructed and labelled as such), the peak and the long slide, the crash, rebuilding, and the breakdown test. The plans sit in the phase where they were written, oldest first.
+- No dates in section titles: case, appendix and example headings now name the event; dates stay in the text and tables.
+- New Case 6: the breakdown test — sweep bids filled into the second leg down, the breakdown rule, the missed exit on the bounce, and the sweep-layer rules that came out of it.
+- Case 3 is now a three-year review; Section D's introduction tells the whole three-year story.
+
 ## v74 · 14 December 2026
 - New Chapter 35: holding a perp along a power curve — the sizing rule, the maths (equity floor, survival condition L0 < k + 1, leverage limit k + 1, link to constant leverage and CPPI), the return profile against spot and a fixed perp, the range cost (½·k·notional·σ²), how to run it as a staircase, pros and cons. Two new figures.
 - Self-custody is now Chapter 36; the outlook chapters are 37–38.

@@ -1,6 +1,6 @@
-# Case 3 · Two-year review: how the drawdown happened
+# Case 3 · Three-year review: how the drawdown happened
 
-The core was built over ~2 years, mostly by DCA adds and few reductions: 40 ETH perp at an average entry of ~3,000 and 800 SOL spot at ~180. Figures as of 6 Dec 2026 (ETH ~1,395, SOL ~58.6); funding paid over the two years is not included, so the true capital figure is higher.
+The core was built by quarterly DCA from March 2024 to August 2025, with no reductions: 40 ETH perp at an average entry of ~3,000 and 800 SOL spot at ~180 (the quarter-by-quarter record is in Appendix C). It was then held, untouched, from the August 2025 high through the decline. Figures as of 6 Dec 2026 (ETH ~1,395, SOL ~58.6); funding paid over the period is not included, so the true capital figure is higher.
 
 | Item | ETH (perp) | SOL (spot) | Total |
 |---|---|---|---|

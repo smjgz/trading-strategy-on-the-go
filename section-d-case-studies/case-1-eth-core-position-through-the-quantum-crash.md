@@ -1,8 +1,8 @@
-# Case 1 · ETH core position through the 4–5 Dec crash
+# Case 1 · ETH core position through the quantum crash
 
 ## Background
 
-- Long-term ETH perp on Hyperliquid (portfolio margin), originally opened around ~3,600.
+- Long-term ETH perp on Hyperliquid (portfolio margin), opened in March 2024 near ~3,600 and built by quarterly DCA to 40 ETH at ~3,000 by August 2025, then held without a trade (Appendix C).
 - 3 Dec: BTC fell to ~51k (largest one-day drop in two years) after a US quantum-security warning; ~$2B+ liquidated; BTC below its realized price (~52.8k).
 - Starting state: 40 ETH perp, liquidation ~1,327, inside the 1,310–1,360 sweep zone below the April 2025 low (~1,385–1,400). Problem: the obvious sweep would liquidate you.
 
@@ -24,7 +24,7 @@ Sources: TechFlow / CoinGlass, 3 Dec · TechFlow, 3 Dec ranking · Crypto Briefi
 
 ## The story in brief
 
-Going into 4 December the position was 40 ETH on the perp, built up slowly over two years, with a liquidation price near 1,327. That sat inside the 1,310–1,360 zone just below a major yearly low, exactly where a sharp move was most likely to sweep. The first decision was therefore not about direction at all: it was to move liquidation out of the zone the market was most likely to visit.
+Going into 4 December the position was 40 ETH on the perp, bought in small pieces through 2024–25 and then held for sixteen months of decline, with a liquidation price near 1,327. That sat inside the 1,310–1,360 zone just below a major yearly low, exactly where a sharp move was most likely to sweep. The first decision was therefore not about direction at all: it was to move liquidation out of the zone the market was most likely to visit.
 
 Over 4 December the position was cut in four pieces of 2.5 ETH into rallies at 1,540–1,585, taking it to 30 ETH. Early on 5 December a structural stop below 1,512 fired as the daily support broke, just before a liquidation cascade carried ETH through 1,350 to 1,322. Margin deposits of 3,000 and then 1,000 USDC rebuilt the buffer during the day. When the cycle low finally broke on its third test that evening, a disaster stop cut another 7.5 ETH near 1,285, leaving 20 ETH with liquidation at about 976. ETH printed its low at 1,242.66 within the hour.
 

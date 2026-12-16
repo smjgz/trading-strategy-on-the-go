@@ -17,7 +17,7 @@ ETH and SOL rarely hold a move that BTC refuses to join. BTC carries most of the
 - **Leadership:** who moves first matters. SOL leading a bounce shows risk appetite returning; BTC leading shows real money (ETFs, macro) returning. The best rallies have both.
 - **Relative strength:** ETH/BTC rising means ETH is outperforming. Compare % changes over the same window rather than eyeballing two charts with different scales.
 
-## Three gate events from 5–6 Dec
+## Three gate events from the crash
 
 | Time | ETH | BTC | Outcome |
 |---|---|---|---|

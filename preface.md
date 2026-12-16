@@ -10,7 +10,7 @@ It is written for two readers. The first is new to trading and wants a solid foo
 
 ## Why this book exists
 
-The author is a long-term holder of ETH and SOL who, over two years, built a leveraged ETH position one small purchase at a time. Each step looked modest. Then the market fell by more than two thirds, and in early December 2026 a crash pushed the position to within reach of liquidation. The choices that followed, what to cut, where to put stops, when to add margin, when to do nothing, had to be made in real time, often in the middle of the night, with incomplete information.
+The author is a long-term holder of ETH and SOL who, from early 2024, built a leveraged ETH position one small purchase at a time. Each step looked modest. Then the market fell by more than two thirds, and in early December 2026 a crash pushed the position to within reach of liquidation. The choices that followed, what to cut, where to put stops, when to add margin, when to do nothing, had to be made in real time, often in the middle of the night, with incomplete information.
 
 This book is what came out of that. It is not a story told afterwards, with the ending known. The chapters were written while the trades were open, and the rules in them were tested against what the market did next. Where a read was wrong, the book says so. Where a rule saved money, it shows how much, and where a mistake cost money, Case 3 measures it fairly.
 
@@ -42,8 +42,8 @@ It is not a signal service and it does not promise returns. Markets cannot be pr
 | Section A · Foundations | How crypto markets behave, their cautions and the on-chain future; spot and perpetual futures from zero; getting started from fiat to DeFi, with Hyperliquid and the book's tools; the core ideas of levels, sweeps, regimes, leverage and positioning | You are new, or want a refresher |
 | Section B · Skills | Chapters on market structure, risk, psychology, execution, leverage control, events, long-term holding, stop hunting, trading fundamentals and the outlook for crypto and its markets | You want to trade with a method |
 | Section C · The playbook | Rules and setup cards: when to enter, where the stop goes, when not to trade | You are about to place a trade |
-| Section D · Case studies | Real episodes reviewed in depth: a crash, the patterns it produced, and a two-year look back | You want to see the ideas under pressure |
-| Appendices | Formulas and checklists, questions and answers, and the trading diary behind the case studies | You need a number, an answer or the raw record |
+| Section D · Case studies | Real episodes reviewed in depth: a crash, the patterns it produced, a three-year look back, and the second leg down | You want to see the ideas under pressure |
+| Appendices | Formulas and checklists, questions and answers, and the trade log behind the case studies | You need a number, an answer or the raw record |
 
 ## How to read it
 

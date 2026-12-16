@@ -1,6 +1,6 @@
 # Chapter 15 · Order hygiene: lessons from real mistakes
 
-Most of the expensive moments in this book's diary were not bad market calls. They were orders that did something other than intended. Each lesson below happened at least once.
+Most of the expensive moments in this book's trade log were not bad market calls. They were orders that did something other than intended. Each lesson below happened at least once.
 
 | What happened | Why | The rule |
 |---|---|---|

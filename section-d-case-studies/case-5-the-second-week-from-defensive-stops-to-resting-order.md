@@ -53,7 +53,9 @@ After all four the 5 ETH core would have liquidation near 729, below the 2022 lo
 - The R1 add at 1,540 needs about 320 USDC more margin to meet the 25% rule: the first rotation profits fund it.
 - The order of operations is sell first: at the margin limit, a reduce-only sell above the range creates room; a bid that fills first breaks the rule.
 
-## The order set on 14 December
+## The order set after the reset
+
+As it stood on 14 December, the day the hourly watch was set up.
 
 | Order | Size | Price | Note |
 |---|---|---|---|
