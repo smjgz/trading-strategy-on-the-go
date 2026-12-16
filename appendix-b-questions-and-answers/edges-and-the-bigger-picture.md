@@ -22,7 +22,7 @@ Sort the inputs into three buckets. **Positioning** (liquidations, funding, fear
 
 ## Why does a huge holder like Michael Saylor's company just buy and hold instead of hiring a trading team?
 
-Because trading edges don't scale and holding is the product. At that size every order moves the market; selling realises taxable gains; shareholders buy the stock **for** the exposure, so selling would undercut the whole thesis; and missing a few big up-days costs more than the swings you dodge. The lesson for us is how the leverage is built: long-dated corporate financing with **no liquidation price** on the coins, so a 60% drawdown hurts but cannot force a sale. Perp margin is the opposite. The closer our structure gets to "no forced sale", the more buy-and-hold becomes viable.
+Because trading edges don't scale and holding is the product. At that size every order moves the market; selling realises taxable gains; shareholders buy the stock **for** the exposure, so selling would undercut the whole thesis; and missing a few big up-days costs more than the swings you dodge. The lesson for us is how the leverage is built: long-dated corporate financing with **no liquidation price** on the coins, so a 60% drawdown hurts but cannot force a sale. Perp margin is the opposite. The closer our structure gets to "no forced sale", the more buy-and-hold becomes viable. Chapter 36 compares the two in detail.
 
 ## Professionals use far more advanced models. Isn't price still almost a random walk?
 

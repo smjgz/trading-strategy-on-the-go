@@ -1,14 +1,14 @@
-# Chapter 36 · Self-custody in the post-quantum debate
+# Chapter 37 · Self-custody in the post-quantum debate
 
 The December sell-off was driven by fear that future quantum computers, perhaps helped by AI, could break the signatures that protect crypto wallets. The threat is real in the long run and the response is a slow migration, not a panic. This chapter covers what a holder can sensibly do. It is general guidance, not security advice for a specific setup.
 
-## 36.1 What is actually at risk
+## 37.1 What is actually at risk
 
 - Bitcoin and Ethereum wallets sign with elliptic-curve cryptography. A large enough quantum computer could, in principle, work out a private key from a public key. No such machine is known to exist today.
 - A public key is exposed once it appears on-chain. For many address types that happens when you first spend from the address; some older and some newer formats expose it from the start. On Ethereum, an account's public key can be recovered from any transaction it has sent.
 - So the coins most exposed in such a scenario are those in addresses whose public keys are already visible.
 
-## 36.2 Sensible habits now
+## 37.2 Sensible habits now
 
 - **Avoid address reuse** for long-term holdings: receive to a fresh address and move change to fresh addresses.
 - **Follow the migration plans** of the chains you hold. When post-quantum address types arrive, moving long-term holdings to them will be the main step.

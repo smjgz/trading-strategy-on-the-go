@@ -1,5 +1,9 @@
 # Changelog
 
+## v76 · 16 December 2026
+- New Chapter 36: treasury companies and the power curve — how a treasury company buys (the share-premium loop), what it did in the December 2026 bear market, same direction up and opposite behaviour down, the two cost profiles (trust versus rebalancing fees), treasury buying as a market signal, and what an individual can borrow. One new schematic figure.
+- Self-custody is now Chapter 37; the outlook chapters are 38–39 and stay last.
+
 ## v75 · 16 December 2026
 - Appendix C is now the trade log, in time order: the three years at a glance, accumulation (quarterly DCA from March 2024, reconstructed and labelled as such), the peak and the long slide, the crash, rebuilding, and the breakdown test. The plans sit in the phase where they were written, oldest first.
 - No dates in section titles: case, appendix and example headings now name the event; dates stay in the text and tables.
