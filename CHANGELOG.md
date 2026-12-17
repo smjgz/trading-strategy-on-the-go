@@ -1,5 +1,8 @@
 # Changelog
 
+## v78 · 17 December 2026
+- Chapter 30, new section "When a setup fails for everyone: edges that decay and edges that don't": alpha decay under cheap automation, a table of edge types and how fast each decays, the question "who is forced to trade, when, and at what price?", and why leverage takes away an individual's time-horizon edge.
+
 ## v77 · 17 December 2026
 - Chapter 16, new section 16.10: visible stops in a thin, transparent market (all stops and liquidation prices can be read on-chain), hunting versus harvesting, six alternatives to the tick stop (no-near-stop sizing, close-based exits, a private exit bot, resting bids and offers, bought puts, a wide margin buffer), and the caution that closes can be faked too.
 
