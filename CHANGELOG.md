@@ -1,5 +1,8 @@
 # Changelog
 
+## v77 · 17 December 2026
+- Chapter 16, new section 16.10: visible stops in a thin, transparent market (all stops and liquidation prices can be read on-chain), hunting versus harvesting, six alternatives to the tick stop (no-near-stop sizing, close-based exits, a private exit bot, resting bids and offers, bought puts, a wide margin buffer), and the caution that closes can be faked too.
+
 ## v76 · 16 December 2026
 - New Chapter 36: treasury companies and the power curve — how a treasury company buys (the share-premium loop), what it did in the December 2026 bear market, same direction up and opposite behaviour down, the two cost profiles (trust versus rebalancing fees), treasury buying as a market signal, and what an individual can borrow. One new schematic figure.
 - Self-custody is now Chapter 37; the outlook chapters are 38–39 and stay last.

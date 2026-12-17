@@ -2,7 +2,7 @@
 
 **Learning to trade crypto and DeFi while trading: market structure, risk and psychology, built from real trades**
 
-*Semaj G with Claude · 14 December 2026 · Version 76*
+*Semaj G with Claude · 14 December 2026 · Version 77*
 
 ![Cover](images/cover.png)
 

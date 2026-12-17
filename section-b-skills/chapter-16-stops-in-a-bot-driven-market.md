@@ -123,4 +123,23 @@ Sweeps have a depth limit. Pushing price through a level costs the sweeper money
 
 A stop at the bottom of a wick is as bad an exit as liquidation: both act on a single tick. The aim is never to be forced out by a tick, only by a close.
 
+## 16.10 Visible stops in a thin market, and what to use instead
+
+In thin crypto markets the large, fast players do not need to guess where stops are. On a fully on-chain exchange such as Hyperliquid, every position, liquidation price and trigger order can be read by anyone, and explorers display them. The biggest visible stop of all is a trader's own liquidation price.
+
+Whether a given sweep is deliberate hunting or simple harvesting matters less than it seems. A large buyer needs sellers; a cluster of stops is a block of forced sellers at a known price. Either way, a resting stop at an obvious level becomes the liquidity someone else trades against, and it fills near the low that then reverses. In a market like this the classic stop-loss tends to hand money to the side that is better placed.
+
+| Instead of… | Use… | Why it resists a sweep |
+|---|---|---|
+| A stop just under a low | A size small enough to need no near stop (crash-only stops, power curve: Chapter 35) | Nothing close to sweep |
+| A tick-triggered stop | An exit on a candle close: daily for core positions, 4-hour plus a failed retest for trades | A wick cannot trigger a close |
+| A visible resting trigger | A private exit bot on your own machine that watches closes and only then sends a market order (agent key, no withdrawal rights) | Nothing sits on the book to be read |
+| Being the stop | Being the bid: resting buys 1–3% under obvious lows, resting sells above obvious highs (Chapter 17) | You become the liquidity and are paid for it |
+| A stop as insurance | A bought put option (Chapter 27) | It sets the maximum loss with no trigger to sweep |
+| A liquidation price close by | A wide margin buffer (20% or more) | The largest visible stop stays out of reach |
+
+A caution: closes can be faked too. In the December 2026 second leg a four-hour close confirmed a breakdown that turned out to be one more sweep of a triple-tested low (Case 6). The stronger filter is a close below the level followed by a failed retest from below. It gives up some price on real breakdowns, but at roughly nine sweeps to one breakdown that is a cost worth paying.
+
+Combined, the idea is simple: take near stops off short-term trades, size those trades so their only stop is beyond the daily overshoot band, let a private rule handle close-based exits, and keep the only visible orders as resting bids and offers, the orders that are paid when a sweep happens.
+
 > **In one line.** Treat a level as a zone, decide on closes, keep hard stops outside the zone, and let other people's stops be the liquidity you buy from.
