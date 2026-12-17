@@ -32,23 +32,23 @@ It is not a signal service and it does not promise returns. Markets cannot be pr
 |---|---|
 | Start easy | Chapter 1 describes how the market behaves, Chapter 2 explains spot and perps from zero, and Chapter 3 walks from a bank account to DeFi step by step, with the tools to use |
 | Avoid traps | The common traps in Chapter 3, the no-trade list in Section C, and the real mistakes measured in Case 3 |
-| Trade with risk guards | Sizing from the stop (Chapter 19), leverage control (Chapter 23), the core rules and setup cards of Section C, and the pre-trade checklist in Appendix A |
-| Make fewer mistakes | The trade journal and psychology (Chapter 28), what to do when setups fail (Chapter 30), and case studies that show each lesson under real pressure |
+| Trade with risk guards | Sizing from the stop (Chapter 20), leverage control (Chapter 24), the core rules and setup cards of Section C, and the pre-trade checklist in Appendix A |
+| Make fewer mistakes | The trade journal and psychology (Chapter 29), what to do when setups fail (Chapter 31), and case studies that show each lesson under real pressure |
 
 ## How the book is organised
 
 | Part | What it covers | Read it when |
 |---|---|---|
 | Section A · Foundations | How crypto markets behave, their cautions and the on-chain future; spot and perpetual futures from zero; getting started from fiat to DeFi, with Hyperliquid and the book's tools; the core ideas of levels, sweeps, regimes, leverage and positioning | You are new, or want a refresher |
-| Section B · Skills | Chapters on market structure, risk, psychology, execution, leverage control, events, long-term holding, stop hunting, trading fundamentals and the outlook for crypto and its markets | You want to trade with a method |
+| Section B · Skills | Chapters on market structure, past crypto cycles, risk, psychology, execution, leverage control, events, long-term holding, stop hunting, trading fundamentals and the outlook for crypto and its markets | You want to trade with a method |
 | Section C · The playbook | Rules and setup cards: when to enter, where the stop goes, when not to trade | You are about to place a trade |
 | Section D · Case studies | Real episodes reviewed in depth: a crash, the patterns it produced, a three-year look back, and the second leg down | You want to see the ideas under pressure |
 | Appendices | Formulas and checklists, questions and answers, and the trade log behind the case studies | You need a number, an answer or the raw record |
 
 ## How to read it
 
-- **New to trading:** read Chapters 1–4 first, then Chapters 5, 19 and 28 (structure, sizing, psychology). Trade small or on paper until the Section C checklist feels natural.
-- **Already trading:** skim Section A, then go to Chapters 23 (leverage control) and 24 (cost of carry), and build your own version of the playbook in Section C.
+- **New to trading:** read Chapters 1–4 first, then Chapters 5, 20 and 29 (structure, sizing, psychology). Trade small or on paper until the Section C checklist feels natural.
+- **Already trading:** skim Section A, then go to Chapters 24 (leverage control) and 25 (cost of carry), and build your own version of the playbook in Section C.
 - **Setting up:** Chapter 3 covers the path from a bank account to DeFi and the two companion tools, [walletinvent.ar.io](https://walletinvent.ar.io) for your wallet and trading and [cryptoinvent.ar.io](https://cryptoinvent.ar.io) for charts.
 - **Under pressure:** go straight to the pre-trade checklist in Appendix A and the core rules in Section C.
 

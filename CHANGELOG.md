@@ -1,5 +1,9 @@
 # Changelog
 
+## v79 · 17 December 2026
+- New Chapter 9: three crypto cycles told as stories — the ICO boom and bust (2017–18), free money and leverage (2020–22), and Wall Street's cycle (2023–26) — each with the way up, the top, the way down and the bottom, their triggers and reasons; a table of the shared plot; a checklist for reading where you are in a cycle; and scenarios for the next cycle with the signals that would confirm each. One new figure (drawdowns and months to the low).
+- Chapters 9–39 are renumbered 10–40; all cross-references updated. The outlook chapters (39–40) stay last.
+
 ## v78 · 17 December 2026
 - Chapter 30, new section "When a setup fails for everyone: edges that decay and edges that don't": alpha decay under cheap automation, a table of edge types and how fast each decays, the question "who is forced to trade, when, and at what price?", and why leverage takes away an individual's time-horizon edge.
 

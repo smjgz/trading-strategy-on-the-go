@@ -44,7 +44,7 @@ The two ranges look alike in the moment; context helps. A range after a 70% cras
 
 - BTC leads, alts follow with higher beta (SOL fell and bounced harder than ETH on 5 Dec).
 - Crypto bear markets have historically meant 70–85% drawdowns; ETH at −72% fits a deep bear phase.
-- Treat the 4-year halving cycle as a loose pattern, not a rule.
+- Treat the 4-year halving cycle as a loose pattern, not a rule (Chapter 9 tells the last three cycles as stories).
 
 > **ETH on 5 Dec:** late markdown with a likely capitulation at the weekly cycle low. Most likely next: a range between ~1,322 and ~1,550–1,600, possibly for weeks. Wrong if daily closes break below 1,322. Implication: range tactics for trading pieces, staged buybacks as each phase confirms.
 

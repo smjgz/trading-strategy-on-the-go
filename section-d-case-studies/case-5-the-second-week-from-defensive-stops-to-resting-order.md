@@ -1,6 +1,6 @@
 # Case 5 · The second week: from defensive stops to resting orders
 
-The week of 8–14 December 2026 tested the plan from Case 4 and changed how the core is protected. The market lesson is general (Chapters 16 and 17); this case is the personal record of what it cost and what changed.
+The week of 8–14 December 2026 tested the plan from Case 4 and changed how the core is protected. The market lesson is general (Chapters 17 and 18); this case is the personal record of what it cost and what changed.
 
 ## Refilling the 7.5 ETH
 
@@ -31,7 +31,7 @@ Measured against holding with no stops, the stops of the first two weeks cost ab
 
 ## The weekend exception
 
-On Friday 11 December, with 27.5 ETH and liquidation 23.7% below price, the 25% weekend rule called for about 500 USDC of extra margin. The decision was to accept the gap, on the view that the quantum narrative was exhausted and ETH was showing relative strength, with written triggers to deposit if ETH lost 1,435 or stayed below about 1,487 by Friday evening. The P3 stop then fired in the 04:00 sweep, which cut the position to 25 ETH and left the buffer at about 25%. At the worst moment, as the 1,418 stop fired with 27.5 ETH, the buffer was about 21%; at the 1,410.55 low, with 25 ETH, about 23%. Reviewed on Monday: the exception worked, for a stated reason with triggers, and it stays an exception (Chapter 33.3).
+On Friday 11 December, with 27.5 ETH and liquidation 23.7% below price, the 25% weekend rule called for about 500 USDC of extra margin. The decision was to accept the gap, on the view that the quantum narrative was exhausted and ETH was showing relative strength, with written triggers to deposit if ETH lost 1,435 or stayed below about 1,487 by Friday evening. The P3 stop then fired in the 04:00 sweep, which cut the position to 25 ETH and left the buffer at about 25%. At the worst moment, as the 1,418 stop fired with 27.5 ETH, the buffer was about 21%; at the 1,410.55 low, with 25 ETH, about 23%. Reviewed on Monday: the exception worked, for a stated reason with triggers, and it stays an exception (Chapter 34.3).
 
 ## The stop reset
 

@@ -34,7 +34,7 @@ Written on 8 December, after the debate in Case 4. It replaced the first plan ab
 
 ## The plan after the stop reset
 
-Written on 14 December, after the second week (Case 5; theory in Chapters 16 and 17). It replaced the stop, refill and intraday parts of the plan above; the rebuild steps R1–R4 there still apply, each funded by earned margin.
+Written on 14 December, after the second week (Case 5; theory in Chapters 17 and 18). It replaced the stop, refill and intraday parts of the plan above; the rebuild steps R1–R4 there still apply, each funded by earned margin.
 
 | Item | Plan |
 |---|---|
