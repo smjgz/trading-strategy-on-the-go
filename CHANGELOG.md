@@ -2,6 +2,7 @@
 
 ## v80 · 19 December 2026
 - New Chapter 10: five years of regimes in numbers. Every day from January 2021 to 18 December 2026 is labelled bull trend, range, bear trend or crash for BTC, ETH and SOL with one written, causal rule (50- and 200-day averages, the 50-day slope, a volatility-scaled crash trigger, five-day confirmation), using Binance daily candles. It covers how much time each regime takes, how long episodes last, volatility, daily range and correlation by regime, what follows each regime, daily sweeps versus breakouts and what came next, what the labels cannot do, where the market stood on 18 December, and a regime-to-tactics table with a weekly checklist. Four new figures.
+- Chapter 10, new section 10.8: where a long-only holder makes and loses money. Each day's return is credited to the regime known at the previous close: bull runs make the money, ranges after a bull and a few crash-trigger days give most of it back, and the bear label arrives after the worst; with a phase-by-phase table of a net-long trader's job and the common retail mistake, and a caution against reading it as a timing system. One new figure.
 - Chapters 10–40 are renumbered 11–41; all cross-references updated. A stale reference in Chapter 9 now points to the mechanics of a bottom (Chapter 12).
 - Case 6: a short afterword (the stop, the sweep to 1,303.73, and both flex sells filling). Appendix C: new rows for 16–19 December and an updated plan.
 

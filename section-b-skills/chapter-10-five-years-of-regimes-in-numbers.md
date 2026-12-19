@@ -109,7 +109,59 @@ The labels are built from 50- and 200-day averages, so they describe the last fe
 
 **Where the market stood on 18 December 2026.** All three coins were labelled bear: ETH for 7 days, SOL 8, BTC 4. ETH closed at 1,516 against a 50-day average of 1,768 and a 200-day of 2,043; BTC at 45,742 against 60,901 and 69,055. A push through a short-term range top, such as ETH above 1,520 that weekend, happens inside this daily picture; it does not change it. Because the 50-day average keeps falling while the high prices of October drop out of it, the bear label would last into early February 2027 even if ETH simply held 1,570 (late January at 1,800, mid-February at 1,500). That would be a leg of about 55 days, at the long end of the typical 34–54. The most likely next label, from the table in 10.5, is a range.
 
-## 10.8 Using it
+## 10.8 Where a long-only holder makes and loses money
+
+Most retail traders are net long: they own coins, or hold leveraged longs, and almost never short. So a fair question is whether they simply have to wait for a bull market to make money. To answer it, imagine holding one coin every day from July 2021 and credit each day's gain or loss to the regime label known at the previous close: the label you would have seen when deciding whether to keep holding.
+
+![Figure 10.5. Growth of one coin held only on the days of each regime (log scale), by the label at the previous close. Before fees and funding.](../images/regime_longonly.png)
+
+*Figure 10.5. Growth of one coin held only on the days of each regime (log scale), by the label at the previous close. Before fees and funding.*
+
+| Days labelled … | BTC | ETH | SOL |
+|---|---|---|---|
+| Bull trend | +42% | +52% | +564% |
+| Range | +4% | −76% | −73% |
+| Bear trend | +35% | +73% | +28% |
+| Crash | −25% | +35% | +4% |
+| Whole period, held throughout | +48% | −17% | +136% |
+
+The regime results multiply together to give the whole period: for ETH, 1.52 × 0.24 × 1.73 × 1.35 ≈ 0.83, a 17% loss. Read the table as a map of where a holder's money was made and where it was given back.
+
+## Lesson 1 · The money is made in a few bull runs
+
+Almost all of SOL's gain came on bull days, and most of it in two runs of about four and six months (Figure 10.2). A net-long trader who sells the core early in a bull, or trades in and out of it, risks missing the few weeks that pay for everything else. In a bull trend the main job is to stay in, at full planned size.
+
+## Lesson 2 · The money is lost in the range after a bull, and in a handful of days
+
+Range days cost a long ETH or SOL holder about three-quarters of the position. Two things drive it. First, the ranges that follow a bull are tops being built: held through them, ETH lost 74% and SOL 84%, while the other ranges, mostly bases after bear legs, cost ETH 10% and earned SOL 68%. (BTC did not show this split: its ranges were roughly flat either way.) Second, crashes start from ranges. The day that triggers a crash is still counted under the range label, because the crash is only known at that day's close, and those 6–7 days alone cost BTC 22%, ETH 45% and SOL 58%.
+
+| Range days held | BTC | ETH | SOL |
+|---|---|---|---|
+| Ranges after a bull (tops forming) | +9% | −74% | −84% |
+| Other ranges (mostly bases after a bear leg) | −5% | −10% | +68% |
+| Of all range days: the 6–7 crash-trigger days | −22% | −45% | −58% |
+
+This is the arithmetic that hurts retail most. A 76% loss needs a 317% gain to get back to even, so losing less in the bad phases is worth more than catching every good day. Leverage makes it worse: the crash-trigger days are exactly the days that liquidate leveraged longs, and a liquidated position is not there for the next bull run.
+
+## Lesson 3 · By the time a bear is obvious, the worst is often over
+
+Bear-labelled days were *positive* for all three coins. The label needs the 50-day average to fall below the 200-day and keep falling, which takes weeks, so it arrives after the top-building range and the crash have done their damage. What follows are sharp bear-market rallies. The common retail pattern, fully long through the top and then selling in despair once the bear is plain to see, does both things at the wrong time.
+
+## So, do net-long traders have to wait for the bull?
+
+For profit, largely yes: with a long-only book, the bull runs are where the gains come from. But the difference between traders who come out ahead and those who do not is decided mostly outside the bull, by how little they give back. Put another way: make the money in the bull; outside it, lose as little as possible and stay alive with enough size to be there for the next one.
+
+| Phase | A net-long trader's job | Common retail mistake |
+|---|---|---|
+| Bull trend | Hold the core at full planned size; buy pullbacks | Selling early, or trading the core away |
+| Range after a bull | Cut leverage; take profit into the range top; widen the margin buffer | Adding on every dip, with leverage, because 'it's still a bull' |
+| Crash | Survive: no new longs for a week; expect all coins to fall together | Being liquidated on the trigger day |
+| Bear trend | Hold the reduced core; sell rallies, rebuild slowly on sweeps of the low | Capitulating late, near the low |
+| Range after a bear (the base) | Rebuild along the power curve (Chapter 37); be patient | Giving up from boredom just before the next bull |
+
+> **Do not read Figure 10.5 as a strategy.** It is tempting: skipping range days would have turned ETH's −17% into about +250%. But it is one sample, measured after the fact on one set of thresholds, before fees, funding and the whipsaw of switching in and out. Its lesson is about risk, which part of a cycle to fear, not a timing system (Chapter 23).
+
+## 10.9 Using it
 
 | Daily regime | What tends to work | What to avoid |
 |---|---|---|
