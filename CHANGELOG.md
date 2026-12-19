@@ -1,5 +1,10 @@
 # Changelog
 
+## v80 · 19 December 2026
+- New Chapter 10: five years of regimes in numbers. Every day from January 2021 to 18 December 2026 is labelled bull trend, range, bear trend or crash for BTC, ETH and SOL with one written, causal rule (50- and 200-day averages, the 50-day slope, a volatility-scaled crash trigger, five-day confirmation), using Binance daily candles. It covers how much time each regime takes, how long episodes last, volatility, daily range and correlation by regime, what follows each regime, daily sweeps versus breakouts and what came next, what the labels cannot do, where the market stood on 18 December, and a regime-to-tactics table with a weekly checklist. Four new figures.
+- Chapters 10–40 are renumbered 11–41; all cross-references updated. A stale reference in Chapter 9 now points to the mechanics of a bottom (Chapter 12).
+- Case 6: a short afterword (the stop, the sweep to 1,303.73, and both flex sells filling). Appendix C: new rows for 16–19 December and an updated plan.
+
 ## v79 · 17 December 2026
 - New Chapter 9: three crypto cycles told as stories — the ICO boom and bust (2017–18), free money and leverage (2020–22), and Wall Street's cycle (2023–26) — each with the way up, the top, the way down and the bottom, their triggers and reasons; a table of the shared plot; a checklist for reading where you are in a cycle; and scenarios for the next cycle with the signals that would confirm each. One new figure (drawdowns and months to the low).
 - Chapters 9–39 are renumbered 10–40; all cross-references updated. The outlook chapters (39–40) stay last.

@@ -20,16 +20,16 @@ Two habits follow from this. First, size every position as if a 30–50% fall ca
 
 ## 1.3 Cycles: stairs up, elevator down
 
-Crypto has moved in broad multi-year cycles: long climbs fed by new money, new narratives and rising leverage, followed by fast collapses when that leverage unwinds. Bitcoin's supply schedule (the issuance halving roughly every four years) and global liquidity, interest rates and risk appetite have all been linked to the rhythm, although no cycle repeats exactly. Within each cycle the shape is lopsided: prices tend to rise in steps and fall in a rush. Chapter 29 covers the emotions behind that shape, and Chapter 8 how to tell which phase you are in.
+Crypto has moved in broad multi-year cycles: long climbs fed by new money, new narratives and rising leverage, followed by fast collapses when that leverage unwinds. Bitcoin's supply schedule (the issuance halving roughly every four years) and global liquidity, interest rates and risk appetite have all been linked to the rhythm, although no cycle repeats exactly. Within each cycle the shape is lopsided: prices tend to rise in steps and fall in a rush. Chapter 30 covers the emotions behind that shape, and Chapter 8 how to tell which phase you are in.
 
 ## 1.4 What moves prices
 
 | Driver | How it shows up | What to watch |
 |---|---|---|
-| Liquidity and rates | Easy money lifts risk assets; tightening drains them | Central-bank decisions, the dollar (Chapter 19) |
+| Liquidity and rates | Easy money lifts risk assets; tightening drains them | Central-bank decisions, the dollar (Chapter 20) |
 | Flows | Exchange-traded funds, company treasuries and large holders buying or selling | Net flows, stablecoin supply |
 | Leverage | Crowded positions get forced out in cascades | Funding, open interest, liquidation clusters (Chapter 6) |
-| Bitcoin's lead | Most coins follow BTC, usually with bigger swings | BTC structure first (Chapter 10) |
+| Bitcoin's lead | Most coins follow BTC, usually with bigger swings | BTC structure first (Chapter 11) |
 | Supply | Token unlocks, emissions and large holders releasing coins | Unlock calendars, circulating vs total supply |
 | News and regulation | Sudden repricing on laws, hacks, listings or security scares | Event calendars; react to the close, not the headline |
 

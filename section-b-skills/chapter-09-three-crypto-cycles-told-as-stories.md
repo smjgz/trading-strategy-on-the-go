@@ -28,7 +28,7 @@ Chapter 8 describes cycles in the abstract. This chapter tells three of them as 
 
 ## 9.3 Cycle three: Wall Street's cycle (2023–2026)
 
-**The way up.** US spot bitcoin ETFs were approved in January 2024 and drew tens of billions of dollars; ether ETFs followed in July. The April 2024 halving cut supply again. After the US election in November 2024, a crypto-friendly government, a stablecoin law in 2025 and a wave of listed treasury companies buying BTC and ETH with new shares (Chapter 37) added fresh buyers. The new buyer class was traditional finance. A tariff shock in April 2025 sent ETH back to about $1,385 before the final run: ETH to $4,946 in August 2025, BTC to about $126,000 in early October 2025.
+**The way up.** US spot bitcoin ETFs were approved in January 2024 and drew tens of billions of dollars; ether ETFs followed in July. The April 2024 halving cut supply again. After the US election in November 2024, a crypto-friendly government, a stablecoin law in 2025 and a wave of listed treasury companies buying BTC and ETH with new shares (Chapter 38) added fresh buyers. The new buyer class was traditional finance. A tariff shock in April 2025 sent ETH back to about $1,385 before the final run: ETH to $4,946 in August 2025, BTC to about $126,000 in early October 2025.
 
 **The top.** Leverage told the story. Open interest in ETH futures had grown from about $23 billion at the start of 2025 to nearly $60 billion. On 10 October 2025 a threat of 100% US tariffs on China set off the largest liquidation in crypto history: more than $19 billion of leveraged positions closed in a day, about nine times any earlier record, with 70% of it in forty minutes. The top was in four days before it.
 
@@ -62,10 +62,10 @@ Two patterns stand out. First, the drawdowns are getting slightly smaller as the
 | Sentiment | Extreme fear fading | Extreme greed | Extreme fear |
 | Price action | Sweeps of the lows get bought; ranges | Parabolic moves; dips bought instantly | Bounces sold; new lows |
 
-- **Follow the forced seller.** Ask who still has to sell (leveraged traders, lenders, issuers, treasuries below their coin value). A bottom needs that list to be empty (Chapter 31).
+- **Follow the forced seller.** Ask who still has to sell (leveraged traders, lenders, issuers, treasuries below their coin value). A bottom needs that list to be empty (Chapter 12).
 - **Watch the money before the chart.** Every cycle's turn lined up with a change in rates or liquidity.
 - **Expect the base to be long and dull.** After both earlier lows, prices went sideways for months. The base is where patient money is made, and where leveraged traders get bored and swept.
-- **Sell into the signs of the top, not the top itself.** Record open interest, extreme funding and a new buyer class that cannot afford losses are the time to scale down (Chapter 36).
+- **Sell into the signs of the top, not the top itself.** Record open interest, extreme funding and a new buyer class that cannot afford losses are the time to scale down (Chapter 37).
 - **Treat the four-year rhythm loosely.** The halving cycle has rhymed, but the 2025–26 bear is already longer than the last two; liquidity now matters more than the calendar.
 
 ## 9.6 What the next cycle might look like
@@ -78,6 +78,6 @@ Nobody knows the date, so think in scenarios and the signals that would confirm 
 | A deeper final leg | More hikes, an AI-equity bust, a forced sale by a large treasury, or a real quantum incident | New lows on high volume; a large holder selling; a drawdown closer to the −77% to −84% of past cycles |
 | A fast V-shaped recovery (least likely) | An early end to tightening or a large new buyer | BTC reclaiming key levels on rising volume with falling funding; big weekly ETF inflows |
 
-What might drive the next way up: the end of the hiking cycle and eventual rate cuts; a settled path to quantum-resistant signatures, which would remove an overhang; stablecoins and tokenised assets turning into everyday infrastructure (Chapter 39); and the next halving, expected around 2028, whose earlier counterparts were preceded by recoveries about a year before. Each cycle so far has had a new buyer class; the next one may be payments, tokenised finance, or AI agents that hold and spend crypto.
+What might drive the next way up: the end of the hiking cycle and eventual rate cuts; a settled path to quantum-resistant signatures, which would remove an overhang; stablecoins and tokenised assets turning into everyday infrastructure (Chapter 40); and the next halving, expected around 2028, whose earlier counterparts were preceded by recoveries about a year before. Each cycle so far has had a new buyer class; the next one may be payments, tokenised finance, or AI agents that hold and spend crypto.
 
 > **In one line.** Every cycle rises on a new buyer and cheap money, tops on leverage, falls on forced selling, and bottoms quietly when the forced sellers are gone. Size for the fall, accumulate in the base, and scale down when everyone is sure.

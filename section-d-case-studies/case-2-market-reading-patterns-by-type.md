@@ -58,7 +58,7 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 | Seen | The 07:00 close above 1,400 was followed by a deeper sweep to 1,322.17 (BTC 41,689). |
 | Read | First reclaims after a cascade often fail; the low is retested. |
 | Done | Nothing bought, so nothing lost; margin plan moved up the priority list. |
-| Theory | Card 1 'do not take if', Chapter 31. |
+| Theory | Card 1 'do not take if', Chapter 32. |
 
 ## 2.3 Floor sweep and snap back (17:00–18:12)
 
@@ -67,7 +67,7 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 | Seen | ETH broke the 1,395–1,400 floor to 1,378.00, closed ~1,392, then snapped back to ~1,411. |
 | Read | One close beyond an edge is a warning; without acceptance it was a sweep. 1,378 matched the morning's 1,377.85. |
 | Done | Buyback cancelled by the close rule; no new trade. |
-| Theory | Chapter 5 (acceptance), Chapter 31. |
+| Theory | Chapter 5 (acceptance), Chapter 32. |
 
 ## 2.4 Both edges swept in one hour (18:30–19:00)
 
@@ -85,7 +85,7 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 | Seen | ETH wicked to 1,360.07 below the 1,364 floor and closed back above (~1,374), after lower highs 1,424 → ~1,410 → ~1,405; BTC tested ~43,000 for a third time. |
 | Read | A sweep of the floor, but weaker than a clean reclaim: highs falling and BTC repeatedly testing support (see 2.0). |
 | Done | Card 1 zone reached, but skipped: BTC gate weak, and a perp buy at ~1,375 would leave liquidation ~18% away. |
-| Theory | Card 1, Chapter 31, Core rules (hard rule 1). |
+| Theory | Card 1, Chapter 32, Core rules (hard rule 1). |
 
 ## 2.6 Third test breaks the cycle low (ETH 1,264, 20:55)
 
@@ -94,7 +94,7 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 | Seen | After sweeps at 1,350 and 1,322 in the morning and 1,312 at 20:30, ETH broke through to 1,264.20 with BTC breaking its day low (41,147.6). |
 | Read | A level defended twice can fail on the third test, especially with lower highs and BTC breaking too (see 2.0, 2.5). |
 | Done | Disaster stop (7.5 ETH below 1,285) filled; liquidation moved to 976.28 (~23.5% away). No buying into the break. |
-| Theory | Chapter 31, Core position rules, Q&A 'disaster stop'. |
+| Theory | Chapter 32, Core position rules, Q&A 'disaster stop'. |
 
 ## Type 3 · Structure turns and bottoms
 
@@ -123,7 +123,7 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 | Seen | BTC retested 41,689 with a wick to 41,714 and held; a second wick to ~43,000 was bought; bounce highs falling 44,800 → 44,250. |
 | Read | Higher low is constructive; falling highs under the MAs mean the bounce is fading. Range ~41.7k–44.8k. |
 | Done | No trade; BTC gate not confirming. |
-| Theory | Chapter 5, Chapter 10 (BTC gate, planned). |
+| Theory | Chapter 5, Chapter 11 (BTC gate, planned). |
 
 ## Type 4 · Compression patterns
 
@@ -154,7 +154,7 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 | Seen | 4 Dec, 19:15 SGT: The market was read as 'leans bullish'; it fell instead. |
 | Read | A lean is not a trade. Every read needs an invalidation level written next to it. |
 | Done | Acknowledged; from then on each read came with explicit invalidation levels. |
-| Theory | Chapter 31 (plans A, B, C). |
+| Theory | Chapter 32 (plans A, B, C). |
 
 ## 5.1 Triangle fails down despite negative funding (17:00–18:00)
 
@@ -163,7 +163,7 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 | Seen | BTC rejected 45,400; ETH dropped through the floor on a volume spike while funding was negative on all three. |
 | Read | Funding shows positioning, not timing. Failed pattern traps the breakout buyers. |
 | Done | Plan B: no trade; journal row marked Skipped (rules followed). |
-| Theory | Chapter 6, Chapter 31. |
+| Theory | Chapter 6, Chapter 32. |
 
 ## 5.2 Breakout pokes that never closed (12:25, 13:05, 14:00, 15:30, 16:30)
 
@@ -172,7 +172,7 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 | Seen | Wicks to 1,411, 1,415.9, 1,417.9, 1,419 and 1,418.96, each closed back inside. |
 | Read | Stops above the ceiling being hunted; no acceptance. |
 | Done | Close rule kept us out of every poke. |
-| Theory | Chapter 5, Chapter 15 (touch vs close). |
+| Theory | Chapter 5, Chapter 16 (touch vs close). |
 
 ## Type 6 · Cross-asset and context reads
 
@@ -192,7 +192,7 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 | Seen | 5 Dec 00:44: ETH 1,551 with a higher low, but BTC broke 50,819 and its prior hour low. |
 | Read | An ETH long while BTC breaks down is a low-quality setup. |
 | Done | Planned buy at ~1,550 cancelled; hours later the crash began. |
-| Theory | §4.7, Chapter 10 (planned). |
+| Theory | §4.7, Chapter 11 (planned). |
 
 ## 6.2 Leadership and relative strength
 
@@ -210,7 +210,7 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 | Seen | The crash came Friday 5–6 pm New York time (after US stocks and CME closed); evening weekend wicks on thin books. |
 | Read | Thin liquidity amplifies cascades and sweeps. |
 | Done | Margin buffer and disaster stop prioritised before thin hours. |
-| Theory | Chapter 32 (danger windows), Q&A planned short. |
+| Theory | Chapter 33 (danger windows), Q&A planned short. |
 
 ## Type 7 · Range trading and de-risking in practice
 
@@ -221,7 +221,7 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 | Seen | 4 Dec: ETH ranging ~1,530–1,590; 2.5 ETH sold at 1,540, then limits at 1,560 (twice) and a reduce-only 1,585, filled on a push to ~1,577 and above. |
 | Read | De-risking at the upper part of a range gets better prices than selling breakdowns; the cost is that some sells look early if price rises. |
 | Done | 40 → 30 ETH; liquidation 1,327 → ~1,241, out of the sweep zone. One limit placed without reduce-only (corrected). |
-| Theory | Chapter 20, Chapter 15, Case 1. |
+| Theory | Chapter 21, Chapter 16, Case 1. |
 
 ## 7.2 Whipsaw worry ('it feels like buy high, sell low')
 
@@ -241,4 +241,4 @@ Every market read from the 3–5 Dec sessions, grouped by pattern type. Each ent
 | Seen | 3 Dec: Trade export from the wallet app: 9 closing trades on 3 Dec, 1 win and 8 losses, net −91.72 USDC. |
 | Read | Many small trades without written setups during a volatile news day. |
 | Done | Reviewed entries against exits; the approach moved toward fewer trades with written setups, journal and playbook. |
-| Theory | Chapter 29 (journal), Chapter 30 (playbook). |
+| Theory | Chapter 30 (journal), Chapter 31 (playbook). |

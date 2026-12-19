@@ -57,7 +57,7 @@ Hyperliquid is a blockchain built for trading. Its core runs a fully on-chain or
 - **Getting funds in:** deposit USDC from a supported network through the official app, or bridge it in. Your trading account is tied to your wallet address; there is no sign-up.
 - **Trading:** perps on major coins and many smaller ones, with cross or isolated margin, all the order types from Chapter 2, and reduce-only stops and take-profits.
 - **Funding:** settled every hour rather than every 8 hours. Check whether a rate is quoted per hour or per 8 hours before comparing it with other venues.
-- **Transparency:** open interest, funding and large positions are public, which is why positioning data plays such a large part in Chapters 6 and 10.
+- **Transparency:** open interest, funding and large positions are public, which is why positioning data plays such a large part in Chapters 6 and 11.
 - **Risks:** it is still a young system. Treat it like any DeFi protocol: size for the possibility of a bug, an outage or a sharp price spike on a thin market, and keep a stop well above your liquidation price.
 
 Always reach Hyperliquid through its official address, saved as a bookmark, and confirm the site before connecting your wallet.
@@ -74,10 +74,10 @@ Most early losses come from a short list of avoidable mistakes, not from bad mar
 | Unlimited approvals | A contract you approved months ago empties the token | Approve only what you need; revoke old approvals |
 | Leaving everything on an exchange | Withdrawals freeze or the exchange fails | Keep only trading money there; move the rest to self-custody |
 | Too much leverage | A normal daily move liquidates the position | Start at 1–2×; know the liquidation price before entering (Chapter 2) |
-| No stop, or a stop moved away | One trade wipes out weeks of gains | Stop placed with the entry, reduce-only, never widened (Chapter 20) |
+| No stop, or a stop moved away | One trade wipes out weeks of gains | Stop placed with the entry, reduce-only, never widened (Chapter 21) |
 | Chasing pumps and averaging down | Buying the top, then adding to a loser | Trade from a written setup; no adds to a losing trade (Section C) |
-| Ignoring funding and fees | A position that goes nowhere still bleeds | Check funding before holding a perp for days (Chapter 25) |
-| Revenge trading | Trying to win back a loss straight away, bigger | A daily loss limit (for example −2R or three losses), then stop for the day (Chapter 29) |
+| Ignoring funding and fees | A position that goes nowhere still bleeds | Check funding before holding a perp for days (Chapter 26) |
+| Revenge trading | Trying to win back a loss straight away, bigger | A daily loss limit (for example −2R or three losses), then stop for the day (Chapter 30) |
 
 ## 3.7 Tools used in this book
 
@@ -100,7 +100,7 @@ Two free web apps accompany this book, and the author uses both every day. They 
 | AI Suggest | A rule-based market read for the chart you are looking at: trend, levels, liquidation warnings and trade ideas at 1.5R or better |
 | Verifiable releases | A signed static build that checks its own updates before using them |
 
-How it fits this book: the onboarding path in this chapter ends in a wallet like this one, the execution rules of Chapter 15 map onto its order screens, and AI Suggest applies the trade-idea logic of Section C (entry, stop, target and R) to any market.
+How it fits this book: the onboarding path in this chapter ends in a wallet like this one, the execution rules of Chapter 16 map onto its order screens, and AI Suggest applies the trade-idea logic of Section C (entry, stop, target and R) to any market.
 
 > Open it at [walletinvent.ar.io](https://walletinvent.ar.io). Start with a watch-only address and a small test transaction before moving real funds.
 
@@ -121,6 +121,6 @@ How it fits this book: the onboarding path in this chapter ends in a wallet like
 | News and levels | A news panel per coin and a technical-analysis popup with levels and buy and sell ideas |
 | Works like an app | Install it to the home screen; it runs from the device and updates itself only after verifying a signed release |
 
-How it fits this book: Chapter 5 (structure), Chapter 6 (volume, open interest and funding) and Chapter 10 (BTC as the gate) all read straight off its charts. A simple daily setup is BTC, ETH and SOL on the wall, the 1H view for timing and the 1D view for context, with ETH/BTC as a ratio card.
+How it fits this book: Chapter 5 (structure), Chapter 6 (volume, open interest and funding) and Chapter 11 (BTC as the gate) all read straight off its charts. A simple daily setup is BTC, ETH and SOL on the wall, the 1H view for timing and the 1D view for context, with ETH/BTC as a ratio card.
 
 > Open it at [cryptoinvent.ar.io](https://cryptoinvent.ar.io) and add it to your home screen for one-tap access.
