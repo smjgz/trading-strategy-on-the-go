@@ -1,4 +1,4 @@
-# Chapter 34 · A trading routine on the go
+# Chapter 35 · A trading routine on the go
 
 Good decisions come from a fixed routine more than from screen time. The routine below fits a busy day: a few minutes in the morning, quick checks at hourly closes only when a setup is near, and a short weekly review. Everything else is alerts.
 

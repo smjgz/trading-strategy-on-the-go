@@ -1,4 +1,4 @@
-# Chapter 32 · Building your trading playbook
+# Chapter 33 · Building your trading playbook
 
 A playbook is a short list of setups you trade, each written as a one-page card with exact rules. If a trade does not match a card, you do not take it. The journal then scores each card, so the playbook improves with evidence rather than feelings.
 

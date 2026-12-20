@@ -1,4 +1,4 @@
-# Chapter 33 · When setups fail
+# Chapter 34 · When setups fail
 
 ## Failure is part of the plan
 
@@ -14,9 +14,9 @@ Traders who positioned for the pattern are trapped; their stops beyond the oppos
 | Fake-out (sweep) | Pokes beyond, closes back inside | Level held, range continues |
 | Failure | Fake-outs on one side, then a close through the other | Resolved the opposite way |
 
-![Figure 33.1. The 5 Dec ascending triangle (schematic): repeated ceiling sweeps, then a floor sweep and a snap back. No trigger fired, so no trade.](../images/triangle_schematic.png)
+![Figure 34.1. The 5 Dec ascending triangle (schematic): repeated ceiling sweeps, then a floor sweep and a snap back. No trigger fired, so no trade.](../images/triangle_schematic.png)
 
-*Figure 33.1. The 5 Dec ascending triangle (schematic): repeated ceiling sweeps, then a floor sweep and a snap back. No trigger fired, so no trade.*
+*Figure 34.1. The 5 Dec ascending triangle (schematic): repeated ceiling sweeps, then a floor sweep and a snap back. No trigger fired, so no trade.*
 
 ## Scenario planning: write plans A, B and C
 
@@ -48,7 +48,7 @@ Edges that come from someone else being forced to trade decay much more slowly, 
 | Taking unwanted risk | Providing liquidity in a panic, holding through extreme fear | Slowly: easy to code, hard to keep doing |
 | Survival | Sizing that avoids ruin (Chapters 22 and 23) | No; not a return edge, but it decides who stays to collect the others |
 
-The practical shift is to change the question. Instead of asking which pattern predicts the price, ask who is forced to trade, when, and at what price. Examples are visible in advance: stop pools under well-tested lows, extreme funding, days of ETF outflows, central-bank dates that unwind carry trades, and treasury companies whose shares trade below the value of their coins (Chapter 39).
+The practical shift is to change the question. Instead of asking which pattern predicts the price, ask who is forced to trade, when, and at what price. Examples are visible in advance: stop pools under well-tested lows, extreme funding, days of ETF outflows, central-bank dates that unwind carry trades, and treasury companies whose shares trade below the value of their coins (Chapter 40).
 
 An individual's own edge usually sits in the slow-decaying rows: no client money, no deadline, a long view, and the willingness to hold. Leverage is what takes it away, because a liquidation price makes the holder one of the forced sellers. The more of a position sits where nobody can force a sale, the more of that edge is kept.
 

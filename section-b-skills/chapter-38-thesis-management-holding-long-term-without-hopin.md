@@ -1,4 +1,4 @@
-# Chapter 37 · Thesis management: holding long-term without hoping
+# Chapter 38 · Thesis management: holding long-term without hoping
 
 "I will hold until the industry changes" is a sound stance only if "changes" is written down in advance. Otherwise every drawdown becomes a debate with yourself, and price ends up deciding what you believe. A thesis needs three parts: why you hold, what would prove it wrong, and how often you check.
 
@@ -36,4 +36,4 @@ Keep the layers separate. A crash is a position problem, not automatically a the
 1. Three or more, or one decisive event: reduce the holding itself, in steps, on strength rather than at a low.
 1. Re-entry needs the signals to reverse, not just price to rise.
 
-> **Your turn.** The long-term thesis card in Section C still has draft "wrong if" items. Choose your three to five signals and thresholds; they become the monthly review checklist in Chapter 34's routine.
+> **Your turn.** The long-term thesis card in Section C still has draft "wrong if" items. Choose your three to five signals and thresholds; they become the monthly review checklist in Chapter 35's routine.

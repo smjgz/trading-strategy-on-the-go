@@ -131,7 +131,7 @@ Whether a given sweep is deliberate hunting or simple harvesting matters less th
 
 | Instead of… | Use… | Why it resists a sweep |
 |---|---|---|
-| A stop just under a low | A size small enough to need no near stop (crash-only stops, power curve: Chapter 38) | Nothing close to sweep |
+| A stop just under a low | A size small enough to need no near stop (crash-only stops, power curve: Chapter 39) | Nothing close to sweep |
 | A tick-triggered stop | An exit on a candle close: daily for core positions, 4-hour plus a failed retest for trades | A wick cannot trigger a close |
 | A visible resting trigger | A private exit bot on your own machine that watches closes and only then sends a market order (agent key, no withdrawal rights) | Nothing sits on the book to be read |
 | Being the stop | Being the bid: resting buys 1–3% under obvious lows, resting sells above obvious highs (Chapter 20) | You become the liquidity and are paid for it |

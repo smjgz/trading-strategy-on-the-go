@@ -1,4 +1,4 @@
-# Chapter 31 · Psychology and the trade journal
+# Chapter 32 · Psychology and the trade journal
 
 | Bias | Feels like | Seen on 5 Dec |
 |---|---|---|
@@ -12,9 +12,9 @@
 
 A classic way to picture market psychology (popularised as the 'Wall Street Cheat Sheet') maps the emotions investors feel through a full cycle. The figure below is an original schematic of that idea. Use it as a mirror, not a map: the phases are only clear in hindsight, real cycles are messier (2022 had two capitulations), and the shape and duration vary. Cards 6 and 7 turn the two extremes into measurable scores.
 
-![Figure 31.1. Market cycle of emotions (schematic). Stairs up, elevator down: a slow climb, a short peak, a fast drop and a long base, ending in a rally nobody believes.](../images/market_cycle.png)
+![Figure 32.1. Market cycle of emotions (schematic). Stairs up, elevator down: a slow climb, a short peak, a fast drop and a long base, ending in a rally nobody believes.](../images/market_cycle.png)
 
-*Figure 31.1. Market cycle of emotions (schematic). Stairs up, elevator down: a slow climb, a short peak, a fast drop and a long base, ending in a rally nobody believes.*
+*Figure 32.1. Market cycle of emotions (schematic). Stairs up, elevator down: a slow climb, a short peak, a fast drop and a long base, ending in a rally nobody believes.*
 
 | If you feel… | Phase it matches | The urge | What the rules say |
 |---|---|---|---|

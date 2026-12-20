@@ -1,8 +1,8 @@
-# Chapter 35 · Trading while travelling
+# Chapter 36 · Trading while travelling
 
 This book was written on the go, and its last chapters were finished the day before a trip. Being away is a risk of its own: slow connections, odd hours, tiredness, and no chance to fix a mistake quickly. The answer is to make the position safe enough that it does not need you.
 
-## 35.1 Before you leave
+## 36.1 Before you leave
 
 1. **Orders that work alone.** Every protective order is reduce-only and in place; every bracket is checked as linked (Chapter 18).
 1. **Cancel what you cannot manage.** Entries that would need a decision after filling are cancelled.
@@ -12,7 +12,7 @@ This book was written on the go, and its last chapters were finished the day bef
 1. **The event calendar in your time zone.** A US Fed decision lands around 03:00 in Singapore.
 1. **Access.** Authenticator app and backup codes reachable, phone charged, a data plan that works where you are going.
 
-## 35.2 While away
+## 36.2 While away
 
 - Check at fixed times (for example after the 08:00 daily close), not on every notification.
 - No new tactical trades. Only act on alerts that have a written if-then.
