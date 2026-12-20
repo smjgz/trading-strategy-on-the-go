@@ -14,7 +14,7 @@ My core beliefs in DeFi are transparency, immutability, trust and fairness. It i
 | Action ladder | One signal: note it. Two: reduce leverage. Three or one decisive event: reduce the holding in steps, into strength. Losing an election never means selling everything at once. Re-elect only when the signals reverse. |
 | Defence priority | 1) Stop ladder (automatic). 2) Plan trims on structure breaks. 3) Last, and only with at least two supporting signals: sell part of the SOL spot to add margin to the ETH account. |
 | Survival rules | Because the position is leveraged: liquidation ≥20% away and below major sweep zones; stop ladder under the cycle low; nothing added before scheduled events. |
-| Vehicle | Spot is the purest long-term hold (no liquidation, no funding). Move the core toward spot over time; perp only within the leverage ceiling (Chapters 25 and 26). |
+| Vehicle | Spot is the purest long-term hold (no liquidation, no funding). Move the core toward spot over time; perp only within the leverage ceiling (Chapters 26 and 27). |
 | Size | Must survive a −70% to −80% drawdown, which every crypto cycle has produced. |
 
 ## Thesis signals: formulas with tunable parameters
