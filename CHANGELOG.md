@@ -1,5 +1,10 @@
 # Changelog
 
+## v85 · 20 December 2026
+- Section 31.7 rebuilt with three figures of app screens: the walletinvent.ar.io home screen and Create Perp Position (with AI Suggest and the TWAP / Scale panel); a position with its open orders; and market reading and pairs (the cryptoinvent.ar.io chart page, AI Suggest, Create Pair Trade).
+- All balances, positions, orders and account names in the walletinvent.ar.io screenshots replaced with a consistent sample account.
+- The chart screenshot is now correctly credited to cryptoinvent.ar.io.
+
 ## v84 · 20 December 2026
 - Chapter 31: new section 31.7, "The trading screens in walletinvent.ar.io", with two figures of real app screenshots (market page with chart tools; AI Suggest market read; perp position panel; open orders with grouped stop-loss and take-profit) and a feature table covering market and limit orders, TWAP, scale orders, + PAIR, Swap with Pair, SL/TP management, AI Suggest, lending and the HLP vault.
 - The wallet app is now named walletinvent.ar.io throughout the book.
