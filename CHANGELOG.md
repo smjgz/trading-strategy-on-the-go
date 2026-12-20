@@ -1,5 +1,8 @@
 # Changelog
 
+## v82 · 20 December 2026
+- Chapter 40 (self-custody in the post-quantum debate) rewritten and expanded: why secp256k1 elliptic-curve signatures fall to Shor's algorithm (2026 resource estimates of about 1,200–1,450 logical qubits; long- and short-exposure attacks); why lattice (ML-DSA, FN-DSA/Falcon) and hash-based (SLH-DSA, XMSS) signatures avoid the weakness; a cost table of key and signature sizes against today's 64-byte signatures, plus fees, gas, hardware-wallet and coordination costs; and the mid-term goal of running elliptic-curve and post-quantum signatures in parallel (hybrid), with the phase path through BIP-360/361, Ethereum's Hegotá target and NIST IR 8547's 2030/2035 dates. New Figure 40.1 and a sources line.
+
 ## v81 · 20 December 2026
 - New Chapter 11: calendar cycles at three scales, tested on Binance daily candles (January 2021 to 18 December 2026) with a shuffle test and graded solid, lean or noise. Weekly cycle: weekends trade at half the range and about 55–60% of the volume; the weekday return pattern is mostly noise; weekend moves do not carry into Monday. The weekend in each macro picture: weak Sundays after Saturday bounces in bear regimes. Monthly cycle: a lean for the first three days of the month; options-expiry Fridays pin rather than swing. Yearly cycle: month-of-year medians and hit rates (December up 3 times in 15), the late-December weakness and early-January rebound, and why Q1 follows liquidity rather than the calendar. A summary table and how to apply it in late December 2026. Four new figures.
 - Chapters 11–41 are renumbered 12–42; all cross-references and the Section B table updated.
