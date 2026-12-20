@@ -61,13 +61,13 @@ Assume a year in which a Nasdaq-100 style index rises 10%, and $10,000 of exposu
 - **Funding is the hidden price of a perp held for months.** For a long-term holding, compare the funding you pay with what owning the asset costs. The same logic decides how to hold crypto long-term (Chapters 27 and 39).
 - **Spare USDC can work.** Margin you do not need can be lent on HyperCore or kept in spot, which narrows the gap with the ETF, but it adds lending risk.
 
-## 31.6 Getting started with Wallet Inventario
+## 31.6 Getting started with walletinvent.ar.io
 
 ![Figure 31.1. Funding a Hyperliquid account: USDC is moved to HyperEVM with Circle's burn-and-mint transfer, then into HyperCore, then to the perps account you want to trade.](../images/hl_flow.png)
 
 *Figure 31.1. Funding a Hyperliquid account: USDC is moved to HyperEVM with Circle's burn-and-mint transfer, then into HyperCore, then to the perps account you want to trade.*
 
-Wallet Inventario (walletinvent.ar.io) is the wallet used throughout this book (section 3.7). It is watch-only: it builds each transaction, and you sign it on a separate device, the Vault app, a hardware signer or a Keystone, by QR code or USB. The whole path below happens inside it.
+walletinvent.ar.io is the wallet used throughout this book (section 3.7). It is watch-only: it builds each transaction, and you sign it on a separate device, the Vault app, a hardware signer or a Keystone, by QR code or USB. The whole path below happens inside it.
 
 | Step | In the app | Notes |
 |---|---|---|
@@ -83,6 +83,31 @@ Wallet Inventario (walletinvent.ar.io) is the wallet used throughout this book (
 - **Bridges are public.** They do not separate the sending wallet from the receiving one; anyone can link them on an explorer.
 - **Mind the hours.** Before holding a stock perp over a weekend or an earnings date, size it for a gap, keep the liquidation far away, and prefer resting orders to tight stops (Chapter 19).
 
-> **In one line.** A stock perp gives you the price, 24/7, with leverage and an easy short, in exchange for funding, liquidation risk and no shareholder rights. Own the shares to hold a business; use the perp to trade, hedge or react, and fund it in a few signed steps from any USDC chain.
+## 31.7 The trading screens in walletinvent.ar.io
 
-Sources: Nansen, HIP-3 explained · The Block, HIP-3 share of volume · HIP-3 open interest, Nov 2026 · DefiLlama, trade[XYZ] markets · Circle, CCTP on HyperCore · Direct stocks vs perps · Wallet Inventario help
+Once the account is funded, everything in this chapter can be done from the same app: read the market, plan the trade, place it, and manage it. The screenshots below are from the app itself.
+
+![Figure 31.2. Left: the market page, with price, supply and market data, and a chart with timeframes, candles or line, MA20, MA50 and Bollinger Bands, drawing tools, a compare overlay, and volume and funding panes. Right: AI Suggest, a rule-based market read: trend on three timeframes, volume against average, distance from VWAP, funding in context, how far your liquidation price sits beyond the key lows, and graded support and resistance zones.](../images/wi_chart_ai.jpg)
+
+*Figure 31.2. Left: the market page, with price, supply and market data, and a chart with timeframes, candles or line, MA20, MA50 and Bollinger Bands, drawing tools, a compare overlay, and volume and funding panes. Right: AI Suggest, a rule-based market read: trend on three timeframes, volume against average, distance from VWAP, funding in context, how far your liquidation price sits beyond the key lows, and graded support and resistance zones.*
+
+![Figure 31.3. Left: a perp position with one-tap Close / Change, Swap with Pair and Add SL/TP, and the full margin picture: liquidation price, margin used, funding since open, USDC held by positions and open orders, and what is free to trade or withdraw. Right: open orders, with stop-loss and take-profit pairs grouped together, each one editable or cancellable.](../images/wi_position_orders.jpg)
+
+*Figure 31.3. Left: a perp position with one-tap Close / Change, Swap with Pair and Add SL/TP, and the full margin picture: liquidation price, margin used, funding since open, USDC held by positions and open orders, and what is free to trade or withdraw. Right: open orders, with stop-loss and take-profit pairs grouped together, each one editable or cancellable.*
+
+| Feature | What it does | When it helps |
+|---|---|---|
+| + PERP: market and limit | Opens a long or short with a chosen leverage, cross or isolated margin, and optional take-profit and stop | Every trade; resting limits are how you buy wicks rather than chase (Chapter 20) |
+| + PERP: TWAP | Splits a large order into small slices executed over a set time | Building or cutting a position without moving a thin book, for example at weekends or in stock perps after hours |
+| + PERP: scale orders | Spreads limit orders evenly across a price range | Layering bids through a wick zone instead of guessing one price |
+| + PAIR | Opens an offsetting long and short together | Relative-value trades such as ETH against BTC, or a stock perp against its index, with less market direction |
+| Swap with Pair | Moves an existing position from one coin to another in one step | Rotating exposure, for example ETH to SOL, without being flat in between |
+| Add SL/TP and open orders | Attaches a stop and target as a linked pair; edit or cancel any order | Keeping order hygiene tidy (Chapter 18) |
+| AI Suggest | A rule-based market read with trade ideas; tapping an idea fills the order form | A second opinion on trend, levels and liquidation distance before you act; not financial advice |
+| Lending and HLP vault | Lends spare USDC on HyperCore, or deposits into Hyperliquid's market-making vault (4-day lock) | Putting margin you do not need to work, with the extra risks noted in 31.5 |
+
+> **In one line.** Fund once, then read, plan, place and manage the trade from one screen, with every transaction still signed on a separate device.
+
+> **The chapter in one line.** A stock perp gives you the price, 24/7, with leverage and an easy short, in exchange for funding, liquidation risk and no shareholder rights. Own the shares to hold a business; use the perp to trade, hedge or react, and fund it in a few signed steps from any USDC chain.
+
+Sources: Nansen, HIP-3 explained · The Block, HIP-3 share of volume · HIP-3 open interest, Nov 2026 · DefiLlama, trade[XYZ] markets · Circle, CCTP on HyperCore · Direct stocks vs perps · walletinvent.ar.io help

@@ -1,5 +1,9 @@
 # Changelog
 
+## v84 · 20 December 2026
+- Chapter 31: new section 31.7, "The trading screens in walletinvent.ar.io", with two figures of real app screenshots (market page with chart tools; AI Suggest market read; perp position panel; open orders with grouped stop-loss and take-profit) and a feature table covering market and limit orders, TWAP, scale orders, + PAIR, Swap with Pair, SL/TP management, AI Suggest, lending and the HLP vault.
+- The wallet app is now named walletinvent.ar.io throughout the book.
+
 ## v83 · 20 December 2026
 - New Chapter 31: trading crypto and stock perps on Hyperliquid. How HyperCore, HyperEVM, native perps and HIP-3 builder markets fit together; what is particular to crypto perps there (hourly funding, public positions, 24/7 book); what changes for stock perps (the underlying market closes, gaps at the open, leverage caps, builder and oracle risk, corporate events); a full comparison of a stock perp with owning the shares; an illustrative holding-cost table (ETF vs perp at 1x and 5x); and a step-by-step funding path with Wallet Inventario (walletinvent.ar.io): Circle CCTP bridge to HyperEVM, gas, move to HyperCore, fund the crypto or xyz perps account, trade. New Figure 31.1.
 - Chapters 31–42 are renumbered 32–43; cross-references and the Section B table updated.

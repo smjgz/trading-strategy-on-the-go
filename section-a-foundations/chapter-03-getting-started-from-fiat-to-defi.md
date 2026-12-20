@@ -83,9 +83,9 @@ Most early losses come from a short list of avoidable mistakes, not from bad mar
 
 Two free web apps accompany this book, and the author uses both every day. They run in the browser on phone or desktop and are hosted on the permanent web (ar.io / Arweave). The next two pages introduce them; each app's own site has its latest manual and help.
 
-## Wallet Inventario · [walletinvent.ar.io](https://walletinvent.ar.io)
+## [walletinvent.ar.io](https://walletinvent.ar.io)
 
-**A multi-chain wallet and trading companion that keeps your keys away from the internet.** Wallet Inventario shows your Bitcoin, EVM and Solana addresses as one portfolio, and lets you send, swap, bridge and trade on Hyperliquid from the same screen. It never holds your keys: every transaction is signed elsewhere, by the companion Vault app on a separate device (by scanning QR codes), or by a hardware signer.
+**A multi-chain wallet and trading companion that keeps your keys away from the internet.** walletinvent.ar.io shows your Bitcoin, EVM and Solana addresses as one portfolio, and lets you send, swap, bridge and trade on Hyperliquid from the same screen. It never holds your keys: every transaction is signed elsewhere, by the companion Vault app on a separate device (by scanning QR codes), or by a hardware signer.
 
 ![Figure 3.1. Left: a portfolio view combining a Solana, a Base and a Bitcoin address. Right: the HyperEVM view with the HyperCore account (portfolio margin) showing an open ETH long, spot and lending balances, and the order buttons. Mock-ups in the app's style with sample figures, not a real account.](../images/mock_wallet.png)
 
@@ -94,7 +94,7 @@ Two free web apps accompany this book, and the author uses both every day. They 
 | Feature | What it gives you |
 |---|---|
 | Portfolio across chains | Bitcoin, EVM chains and Solana addresses in one view, watch-only |
-| Signing kept separate | The Vault app on another device, Ledger, Keystone or the Inventario Hardware Signer |
+| Signing kept separate | The Vault app on another device, Ledger, Keystone or a dedicated hardware signer |
 | Swaps and bridges | Built-in swap and bridge modules, including moving USDC between chains |
 | Hyperliquid trading | Perps and spot from the wallet, with stops and take-profits, using the official Hyperliquid interfaces |
 | AI Suggest | A rule-based market read for the chart you are looking at: trend, levels, liquidation warnings and trade ideas at 1.5R or better |
