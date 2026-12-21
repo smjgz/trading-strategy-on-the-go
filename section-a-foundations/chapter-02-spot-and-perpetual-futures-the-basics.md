@@ -70,7 +70,7 @@ A perp has no expiry, so something must keep its price close to spot. That somet
 | +0.05% per 8h (crowded longs) | 1.00 USDC per 8h, 3.00 per day | ≈ 1,095 USDC, ≈ 55% of the position |
 | −0.01% per 8h (crowded shorts) | longs **receive** 0.20 per 8h | ≈ 219 USDC earned |
 
-Funding is charged on the position value, not on your margin, so with leverage it is a much larger share of your own money: 11% a year on the position is 44% a year on the margin at 4×. Chapter 27 covers this cost in detail. Funding is also information: a high positive rate means longs are crowded (Chapter 6).
+Funding is charged on the position value, not on your margin, so with leverage it is a much larger share of your own money: 11% a year on the position is 44% a year on the margin at 4×. Chapter 30 covers this cost in detail. Funding is also information: a high positive rate means longs are crowded (Chapter 7).
 
 ## 2.6 Fees
 
@@ -113,14 +113,14 @@ Leverage is not only about size; it is about how much room you leave. Consider 1
 - **Perp, 1,000 margin (2×):** the same fall costs the same −800, and the position survives (liquidation ≈ 1,020).
 - **Perp, 500 margin (4×):** liquidated at ≈ 1,531. If ETH then recovers to 2,400, spot is up 400; the 4× perp shows −500 forever.
 
-The hidden danger is that leverage changes with price. A position opened at a modest leverage becomes far more leveraged as the price falls, because the debt stays the same while the collateral shrinks. Chapter 26 shows how a position that was 1.3× near 5,000 became about 4× near 1,500. Plan the leverage you would have **at a crash price**, not at today's price.
+The hidden danger is that leverage changes with price. A position opened at a modest leverage becomes far more leveraged as the price falls, because the debt stays the same while the collateral shrinks. Chapter 29 shows how a position that was 1.3× near 5,000 became about 4× near 1,500. Plan the leverage you would have **at a crash price**, not at today's price.
 
 ## 2.10 A starter checklist
 
 1. Start with spot, or with perps at 1–2× and very small size, until you have a written plan and a journal.
 1. Know your liquidation price before you enter, and keep it far beyond any level the market could plausibly sweep.
 1. Place the stop and the take-profit with the entry, both reduce-only. Never move a stop further away.
-1. Size from the stop: decide how much you are willing to lose (for example 0.5–1% of the account), then size the position so the stop costs exactly that (Chapter 22).
+1. Size from the stop: decide how much you are willing to lose (for example 0.5–1% of the account), then size the position so the stop costs exactly that (Chapter 23).
 1. Check funding before holding a perp for days. Persistent positive funding is a cost and a crowding signal.
 1. Use isolated margin for experiments, so one bad idea cannot endanger everything else.
 1. Avoid trading thin hours (weekends, after the US close) with high leverage; cascades start there.

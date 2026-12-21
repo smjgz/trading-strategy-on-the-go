@@ -37,6 +37,6 @@ Then ETH held 1,350 three times (1,352.12, 1,352.22, 1,350.02) while BTC made a 
 
 The 1,343 stop fired late on 16 December, about −$115 on the pair, and the position went back to 25 ETH. The next morning ETH swept to 1,303.73, below the stop, and ran to 1,442.67 the same day; BTC went from 42,489 to 45,850. The stop had sold the 2 ETH within a day of the low. The flex sells then did what they were built for: 1.25 sold at 1,502 on an overnight wick to 1,508.48 and was bought back at 1,422 on a dip before the Bank of Japan decision (+$100); the second 1.25 sold at 1,520 as ETH pushed through the top of its range toward 1,579, and the buy-back was placed on the retest.
 
-Chapter 10 puts that week in its daily context: on 18 December all three coins were still labelled bear, with ETH about 14% under its 50-day average. A push through a range top inside a daily bear is a reason to refill the flex layer on the retest, not proof that the trend has turned.
+Chapter 12 puts that week in its daily context: on 18 December all three coins were still labelled bear, with ETH about 14% under its 50-day average. A push through a range top inside a daily bear is a reason to refill the flex layer on the retest, not proof that the trend has turned.
 
 > **The one-line lesson.** In a severe downturn the edge is not being right about the bottom. It is that every order already knows its own exit, before it fills.

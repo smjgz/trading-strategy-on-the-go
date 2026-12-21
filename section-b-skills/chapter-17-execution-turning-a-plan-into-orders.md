@@ -68,7 +68,7 @@ Use a close-based stop for normal management and a hard exchange stop further ou
 |---|---|---|---|
 | TWAP | Splits a large order into small slices over a set time | Size that would move a thin book; building or cutting a core | The price can move away during the run |
 | Scale order | Spreads limit orders evenly across a price range | Laddering into a sweep zone | Each slice must meet the minimum order value |
-| Bracket (entry, stop, target) | Exits are created only when the entry fills | Any trade with a defined plan | Edits can break the link (Chapter 18) |
+| Bracket (entry, stop, target) | Exits are created only when the entry fills | Any trade with a defined plan | Edits can break the link (Chapter 19) |
 | Trailing stop | The stop follows price at a set distance | Protecting a trend trade | A tight trail gets swept in a range |
 
 ## 17.10 Maker or taker: a decision table

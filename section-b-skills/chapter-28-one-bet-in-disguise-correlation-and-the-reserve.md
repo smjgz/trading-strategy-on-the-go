@@ -14,7 +14,7 @@ A common plan keeps a reserve to protect a perp: for example a spot holding of a
 
 ## 28.2 Sizing the stable part
 
-- Work out how much margin would move liquidation below the floor (Chapter 26 has the formula: Δliq per 1,000 USDC ≈ 1,000 ÷ (N × (1 − mm))).
+- Work out how much margin would move liquidation below the floor (Chapter 29 has the formula: Δliq per 1,000 USDC ≈ 1,000 ÷ (N × (1 − mm))).
 - Hold at least that much as stablecoin, not as another crypto asset. Example: with 23 ETH, each 1,000 USDC moves liquidation by about 44.
 - Count total crypto exposure, not just the perp: perp notional plus all crypto spot. That is the real size of the bet.
 - Diversification inside crypto still helps over a cycle (different assets lead at different times), but it is not crash protection.
@@ -39,7 +39,7 @@ On BTC's ten worst days since 2021, BTC fell 13.1% on average, ETH 15.6% and SOL
 - **Shared margin.** Traders hold several positions against one collateral pool. A loss on one forces sales of the others.
 - **Shared holders.** Funds, ETFs and retail accounts that own one coin usually own the others; when they cut risk, they sell all of them.
 - **Shared liquidity.** Market makers widen quotes everywhere at once, so every book thins together.
-- **Shared story.** A macro shock or a crypto-wide narrative (Chapter 14) hits the whole asset class.
+- **Shared story.** A macro shock or a crypto-wide narrative (Chapter 15) hits the whole asset class.
 
 ## 28.5 What diversification inside crypto actually does
 

@@ -39,7 +39,7 @@ The chart shows the whole life of a trend. From late August to 21 September ETH 
 | 15 Oct | Lower low | 2,318 | Trend changed: the last higher low (2,359) was broken |
 | 21 Oct, 4 Nov | Lower highs | 2,527, 2,450 | Every bounce sold earlier |
 | 23 Nov | Lower high | 1,845 | The level that has to be reclaimed for the daily trend to turn |
-| 5 Dec | Lower low | 1,243 | Capitulation low (Chapter 13) |
+| 5 Dec | Lower low | 1,243 | Capitulation low (Chapter 6) |
 
 ## 5.7 How to mark swings consistently
 
@@ -56,11 +56,11 @@ The chart shows the whole life of a trend. From late August to 21 September ETH 
 | Change of character (CHoCH) | The first sign the trend is ending | A close above the last lower high | A close below the last higher low |
 | Confirmation | The new trend shows both swings | A higher low, then a higher high | A lower high, then a lower low |
 
-A change of character is a warning, not yet a new trend. After 5 December, ETH's first test of a turn on the daily chart is a close above 1,845. On lower timeframes the turn came earlier: the break above the 1,520–1,530 range top on 19 December, which ran to 1,590. Lower timeframes turn first; whether the turn reaches the daily chart is the question Chapter 7 answers.
+A change of character is a warning, not yet a new trend. After 5 December, ETH's first test of a turn on the daily chart is a close above 1,845. On lower timeframes the turn came earlier: the break above the 1,520–1,530 range top on 19 December, which ran to 1,590. Lower timeframes turn first; whether the turn reaches the daily chart is the question Chapter 8 answers.
 
 ## 5.9 Ranges inside trends
 
-- **A range has edges, not swings.** When highs and lows stop progressing, draw the zone that holds the last two or three highs and the zone that holds the lows. Treat each edge as a zone of about the recent sweep depth (Chapter 19), not as a line.
+- **A range has edges, not swings.** When highs and lows stop progressing, draw the zone that holds the last two or three highs and the zone that holds the lows. Treat each edge as a zone of about the recent sweep depth (Chapter 20), not as a line.
 - **The middle of a range is noise.** Structure signals near the middle are weak; signals at the edges carry the information.
 - **A range breaks the way the higher timeframe points, more often than not.** A range after a long decline that breaks down is a continuation; one that breaks up first has to reclaim the last lower high to change the trend.
 
@@ -70,7 +70,7 @@ A change of character is a warning, not yet a new trend. After 5 December, ETH's
 |---|---|---|
 | Labelling every wiggle | Too many swings, every candle looks like a trend change | A fixed pivot rule on one timeframe |
 | Trading the first lower low as a reversal sign in an uptrend | Uptrends make shallow pullbacks that undercut a low by a wick | Wait for a close below the last higher low |
-| Ignoring the timeframe | A 15-minute higher high inside a daily downtrend is a bounce | Read structure top-down (Chapter 7) |
+| Ignoring the timeframe | A 15-minute higher high inside a daily downtrend is a bounce | Read structure top-down (Chapter 8) |
 | Drawing levels at exact prices | Sweeps overshoot by 0.5–4% | Draw zones, decide on closes |
 
 > **Supporting log (5 Dec):** crash (LL) → sweeps of the cycle low → lower highs 1,434 / 1,420 / 1,408 with rising lows → repeated tests of 1,411–1,418. See Case 1.

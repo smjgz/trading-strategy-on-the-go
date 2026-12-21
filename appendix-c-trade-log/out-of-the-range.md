@@ -1,6 +1,6 @@
 # Out of the range
 
-16–19 December: the sweep-layer stop fires, the low is swept again, and the flex sells fill on wicks into the range top and then a push through it (Case 6, Chapter 10).
+16–19 December: the sweep-layer stop fires, the low is swept again, and the flex sells fill on wicks into the range top and then a push through it (Case 6, Chapter 12).
 
 | When | Action | Price | ETH left | Liquidation after |
 |---|---|---|---|---|
@@ -22,5 +22,5 @@ Updated on 19 December. It keeps the plan above, with the sweep-layer rules from
 | Core | Unchanged: crash stops 5 each at 1,253 / 1,193 / 1,107 / 1,031; 5 ETH never stopped. |
 | Flex | Both sells filled (1,502 bought back at 1,422; 1,520 awaiting its buy-back). Bids: 1.25 at 1,528 (buy-back) and 1.25 at 1,470 (power-curve add). Move the add up to ~1,505 if BTC closes a day above 46,500; sell the add on a bounce if ETH closes a day below 1,480. Wicks do not count. |
 | Sweep layer | Empty. New bids only with a take-profit at the swept level, sized so a filled-then-stopped bid keeps the buffer ≥ ~18%. |
-| Regime | Daily label bear for BTC, ETH and SOL (Chapter 10); the range-top break is a shorter-timeframe move inside it. |
+| Regime | Daily label bear for BTC, ETH and SOL (Chapter 12); the range-top break is a shorter-timeframe move inside it. |
 | Margin rules | Liquidation ≥20% always, ≥25% offline and at weekends. |

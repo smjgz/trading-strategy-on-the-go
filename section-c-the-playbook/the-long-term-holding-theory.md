@@ -10,7 +10,7 @@ Everything else in Section C serves this. It was finalised on 8 December 2026, a
 1. **Maintain the margin actively.** Liquidation at least 20% away; the chain rechecked after every fill and every big move; funding drift watched. When a check fails, shrink into a bounce before the market forces it. A partial reduction you schedule is a premium; a liquidation is a penalty.
 1. **Two time frames.** The cycle trend decides add, hold or de-risk; the daily wave decides the prices; intraday trades keep you close to the market and never touch the core.
 1. **Rebuild in small pieces.** Past reductions are bought back 2.5 ETH at a time at support, each with a stop below the zone.
-1. **Belief has a review, not a deadline.** Conviction sets direction; only the 'wrong if' list changes it (Chapters 42 and 14).
+1. **Belief has a review, not a deadline.** Conviction sets direction; only the 'wrong if' list changes it (Chapters 41 and 15).
 1. **Survive first.** An account still holding exposure when the cycle turns can buy back the upside; a liquidated one cannot.
 
 ## Placing the ladder at structure

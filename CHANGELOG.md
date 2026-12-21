@@ -123,3 +123,13 @@
 - New Chapter 34 "Measuring performance: ratios, drawdowns and scenario analysis": CAGR and volatility drag; Sharpe, Sortino, Calmar, Ulcer and other ratios with real BTC/ETH/SOL values; how uncertain a Sharpe ratio is; drawdown anatomy (peak, trough, recovery, underwater time); VaR, Expected Shortfall and fat tails; historical replay, hypothetical shocks, reverse stress tests and Monte Carlo paths; a one-page scenario report. Seven figures.
 - New Chapter 35 "Portfolio management basics: several assets, VaR and risk profiles": weights and exposure, volatility and correlation, portfolio volatility worked step by step, VaR three ways with crisis and horizon adjustments, risk contributions and risk parity, rebalancing, risk profiling (capacity, tolerance, need) with a questionnaire, four profiles tested since 2021, profile limits and a monthly routine. Four figures.
 - Old Chapters 34–45 renumbered 36–47; the Section B table and the reading guide updated.
+
+## v90 · 21 Dec 2026
+- Section B reorganised into eight parts so each chapter builds on the one before:
+  - Reading the market (5–9): structure, then why structure works (moved up from 13), volume and funding, timeframes, BTC as the gate.
+  - Cycles and the big picture (10–15): cycles and regimes, the three cycles as stories, regimes in numbers, calendar cycles, macro and flows, narratives.
+  - Market mechanics and execution (16–22): execution algorithms (TWAP, VWAP) now sit right after the execution chapter.
+  - Risk and money (23–30): performance measures now follow sizing, expectancy and small samples.
+  - Instruments and systematic trading (31–34); The trader (35–40); Holding long-term (41–44); Outlook (45–46).
+- Merged the old "Risk management: exposure, VaR and stress tests" chapter into the portfolio chapter, now Chapter 27 "Portfolio risk: exposure, VaR, stress tests and risk profiles". One worked portfolio runs through it, with new delta-and-beta and stress-test sections on real 2021–2026 moves, combined limits and a weekly and monthly routine.
+- All chapter, section and figure references across the book updated.
