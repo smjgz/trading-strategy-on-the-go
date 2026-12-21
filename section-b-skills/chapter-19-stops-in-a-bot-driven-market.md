@@ -142,4 +142,33 @@ A caution: closes can be faked too. In the December 2026 second leg a four-hour 
 
 Combined, the idea is simple: take near stops off short-term trades, size those trades so their only stop is beyond the daily overshoot band, let a private rule handle close-based exits, and keep the only visible orders as resting bids and offers, the orders that are paid when a sweep happens.
 
+## 19.11 Who moves price in a range, and when that stops
+
+Is a ranging market simply bot-driven and focused on stop hunting? Mostly yes, with one change of words: in a range, price is driven by liquidity, and stop orders are the easiest liquidity there is. Whether a given move is deliberate hunting depends on intent, which nobody can see from a chart. For trading, the behaviour is what counts, and the behaviour is the same either way.
+
+- **Nobody is in control.** In a trend, buyers or sellers with a view set the direction. In a range neither side commits, so most of the volume comes from market makers and short-term algorithms whose job is to trade around levels, not to hold a view.
+- **Stops are resting market orders.** A cluster of stops under an obvious low is volume that is certain to fill. An algorithm that needs to fill a large order, or that simply earns from volatility, is drawn to those clusters, whether or not anyone sets out to target them.
+- **Liquidations feed themselves.** On an on-chain exchange every liquidation price is public. When price reaches a cluster, forced selling pushes it further, which reaches the next cluster, until the pool runs out and price snaps back. That cascade is the long wick.
+- **The signs are recognisable.** Wicks on both sides within one day, volume spiking at the extremes rather than building through the move, funding near zero (no crowded side is being punished), and quick recoveries after each sweep.
+
+ETH on 20 and 21 December 2026 showed all four: a run to 1,583 and a fall to 1,508 inside one day, the heaviest volume right at both turns, funding of about +0.003% and repeated recoveries of 20–30 points within hours. BTC in the same days showed the limit of the explanation: it closed a day back below the 46,483 level it had broken out of, and stayed under the week's 47,880 high. That was weak demand, not a sweep, and it is what an alt rally without BTC usually runs into (Chapter 12).
+
+|  | Range | Trend |
+|---|---|---|
+| Who sets the price | Market makers and short-term algorithms around levels | Buyers or sellers with a view and size |
+| What a resting stop is | Liquidity for someone else's fill | Usually just an exit |
+| A break of a level | Mostly sweeps; roughly nine to one in the December 2026 count (19.6) | Mostly real; the ratio can be even or worse |
+| What pays | Resting bids under lows and sells over highs | Holding with the trend; adding on retests |
+| What gets punished | Near stops and chasing breaks | Fading the move and catching falling prices |
+
+- **Not every move is a hunt.** Flows and macro still move markets. When a sweep turns into a close beyond the level, and the retest from the other side fails, it is no longer a sweep.
+- **Ranges end.** The range is the regime in which stop hunting dominates. When a trend starts, the same tactics are run over: resting bids keep filling all the way down, and resting sells cap a rally that does not come back. Chapter 10 sets out how to tell the regimes apart.
+
+1. **Judge levels on daily closes, not wicks.** A rule such as 'exit if a day closes below 1,480' cannot be triggered by a tick.
+1. **Do not put stops where everyone does:** just under obvious lows or round numbers.
+1. **Rest bids inside the zone where those stops are triggered.** A bid at 1,490, below the obvious 1,500 and a 1,508 low, sits where a sweep would hand it the fill.
+1. **Size for the depth of the wick.** When daily swings run about 5%, keep the liquidation buffer several times that, so a sweep cannot reach the largest stop of all.
+
+In a range, assume every obvious level will be tested, and let a daily close tell a sweep from a break.
+
 > **In one line.** Treat a level as a zone, decide on closes, keep hard stops outside the zone, and let other people's stops be the liquidity you buy from.

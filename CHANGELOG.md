@@ -1,5 +1,8 @@
 # Changelog
 
+## v86 · 21 December 2026
+- Chapter 19: new section 19.11, "Who moves price in a range, and when that stops": why ranges are liquidity-driven (no side in control, stops as resting market orders, self-feeding liquidations), the four signs, the 20–21 December ETH and BTC example, a range-versus-trend table, where the explanation stops, and four working rules.
+
 ## v85 · 20 December 2026
 - Section 31.7 rebuilt with three figures of app screens: the walletinvent.ar.io home screen and Create Perp Position (with AI Suggest and the TWAP / Scale panel); a position with its open orders; and market reading and pairs (the cryptoinvent.ar.io chart page, AI Suggest, Create Pair Trade).
 - All balances, positions, orders and account names in the walletinvent.ar.io screenshots replaced with a consistent sample account.
