@@ -69,4 +69,14 @@ The curve loses less than the fixed perp on the way down, is never liquidated ne
 - It does not fit a market expected to range for years, an account that cannot afford the funding, or a trader who will not execute the step-downs.
 - Spot holding is the simplest alternative: no floor needed, no funding, no curve to follow, and no convexity either.
 
+## 39.8 Common mistakes when running a curve
+
+| Mistake | What happens | Fix |
+|---|---|---|
+| Adding below the curve because price feels cheap | Size grows into a falling market; liquidation rises | Adds only at or above the planned step |
+| Skipping a planned cut | The position is too big for the price; the next fall costs more | Cuts are orders, placed in advance |
+| Steps too close together | Fees and whipsaw cost more than the curve earns | Steps at least one normal daily range apart |
+| Ignoring funding | The rent erodes the margin the curve relies on | Include funding in the yearly cost estimate |
+| Recomputing the curve after every move | The plan becomes a mood | Change the curve only at the monthly review |
+
 > **In one line.** Let size follow price: shrink on the way down to protect a floor, grow on the way up to capture the trend, and treat the range cost as the known price of that convexity.

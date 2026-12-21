@@ -80,3 +80,34 @@ liq ≈ (N·p − E) / (N·(1 − mm))        effective leverage(p) ≈ p / (p �
 - Funding shows the crowded side; the crowd is fuel for the opposite move.
 - BTC is the gate for alts: an ETH long setup is weaker while BTC is breaking down.
 - Relative strength (ETH/BTC, ETH/SOL) shows which coin leads a move.
+
+## 4.8 Twelve terms used throughout the book
+
+| Term | Meaning |
+|---|---|
+| Notional | The full value of a position: size × price |
+| Equity | Account value including unrealised profit and loss |
+| Effective leverage | Notional ÷ equity; rises as price falls on a long |
+| Liquidation price | The price at which the venue closes the position because equity has run out |
+| Buffer | Distance from price to liquidation, in percent |
+| 1R | The amount risked on a trade, from entry to stop |
+| Sweep | A move through a level that closes back inside it |
+| Close | The final price of a candle; the book decides on closes, not touches |
+| Reduce-only | An order flag that can shrink a position but never open or grow one |
+| Funding | The periodic payment between longs and shorts on a perp |
+| Regime | Trend, range, capitulation or crash: the market's current mode (Chapter 10) |
+| Power curve | Holding more as price rises and less as it falls, along a planned path (Chapter 39) |
+
+## 4.9 The ideas together, on one chart
+
+ETH in December 2026 uses almost every idea in this chapter. After a two-month downtrend (lower highs and lower lows), ETH capitulated on 5 December: the heaviest volume of the quarter, a long lower wick to 1,243 and funding turning negative. The regime moved from trend to capitulation, then range. Inside the range, levels behaved as zones: lows near 1,400 and 1,300 were swept and reclaimed several times, highs near 1,520 likewise. On 19 December a close above the range top was a breakout; whether it holds depends on the retest, and on BTC, which failed back below its own breakout level two days later.
+
+| Idea | Where it showed |
+|---|---|
+| Zones, not lines | 1,400–1,425 and 1,300–1,310 held as areas, with wicks through them |
+| Sweeps and reclaims | Repeated pokes under the lows, closed back inside within hours |
+| Fat tails | A 13% day for BTC on 4 December, many times a normal day |
+| Regimes | Downtrend → capitulation → range → attempted breakout |
+| Entries | Bids resting in the sweep zones filled at better prices than buying the reclaim |
+| Leverage | A falling price raised effective leverage on every long without any new trade |
+| Cross-asset | ETH's breakout lost support when BTC closed back below 46,483 |

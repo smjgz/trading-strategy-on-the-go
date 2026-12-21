@@ -40,4 +40,61 @@ A week with a small body and long wicks on both sides reads as indecision, not r
 
 A week of sweeps, one regime, ten level breaks: useful working numbers, not laws. Keep logging every sweep, breakdown and rotation; the numbers become trustworthy only as the count grows across different regimes.
 
+## 37.9 Margin arithmetic on one card
+
+| Quantity | Formula (long, cross margin) | Example: 10 ETH, entry 1,500, equity 4,000 |
+|---|---|---|
+| Notional | Size × price | 15,000 |
+| Effective leverage | Notional ÷ equity | 3.75× |
+| Liquidation (approx.) | (Notional − equity) ÷ (size × (1 − maintenance)) | 11,000 ÷ 9.8 ≈ 1,122 |
+| Buffer | (Price − liquidation) ÷ price | about 25% |
+| Liquidation move per 1,000 USDC added | 1,000 ÷ (size × (1 − maintenance)) | about 102 |
+| Liquidation move per 1 ETH sold | Recompute with size − 1 at the sale price | about −45 at 1,500 |
+
+The maintenance margin used here is 2%; it differs by venue and position size. The approximation ignores funding and fees, which is why the real liquidation price drifts a little each day (Chapter 27).
+
+## 37.10 Records for later
+
+- Export trade history and funding payments monthly; venues keep them, but not always in a usable form or forever.
+- Keep the journal and the exports together, with the month in the file name.
+- Rules on how trading gains, funding and staking are taxed differ by country and change; keep records good enough for an adviser to work from.
+
+## 37.11 Venue risk is part of the position
+
+| Risk | Example | Mitigation |
+|---|---|---|
+| Platform failure or freeze | Withdrawals paused during stress | Keep only working margin on any one venue |
+| Smart-contract or bridge bug | Funds stuck or lost in transit | Use established bridges; test with small amounts |
+| Oracle error | A wrong price triggers liquidations | Wide buffers on newer or thinner markets |
+| Rule changes | Leverage limits or fees changed overnight | Read venue announcements in the weekly review |
+
+## 37.12 Checking an app's numbers
+
+A wallet or dashboard app shows the venue's data through its own calculations. One example from December 2026: a wallet showed a 'held' amount that seemed to count margin twice. The venue's rules explained it: it holds the larger of the margin used and a minimum share of the position's value, plus margin for resting orders. The app was right and the first reading was wrong.
+
+1. Write down the numbers that look wrong, with the time.
+1. Compare with the venue's own interface or explorer at the same moment.
+1. Read the venue's documentation for how the number is defined.
+1. Only then decide whether the issue is the app, the reading or the position.
+
+## 37.13 The lessons on one page
+
+| Lesson | Rule it became | Chapter |
+|---|---|---|
+| Stops at obvious levels were swept again and again | Decide on closes; stops beyond the whole sweep zone | 19 |
+| Bids at the edge of a band missed by a few points | Bid in the middle of the band | 20 |
+| Funding and fees moved liquidation with no trade | Recompute liquidation weekly | 27 |
+| A reserve in another coin fell with the position | Keep the reserve in stablecoins | 28 |
+| One good outcome tempted a rule change | Change rules only on samples | 24 |
+| An app number looked wrong | Check the venue before acting | 37 |
+| Alt rallies faded when BTC failed | Check BTC's level before adding | 12 |
+
+## 37.14 Three questions before breaking any rule
+
+1. **What is the worst outcome if I am wrong,** in money and in buffer, and is it inside the hard limits?
+1. **What will tell me I am wrong,** and is that written as an order or an alert, not as a hope?
+1. **Would I make the same exception for someone else's account,** on the evidence I have now?
+
+If any answer is unclear, the rule stands. Most exceptions that end well were small, written and short; most that end badly were none of those.
+
 > **In one line.** Count every cost, check margin at the fill price, review each exception, and keep counting until the numbers deserve trust.

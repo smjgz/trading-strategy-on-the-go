@@ -49,4 +49,26 @@ The individual's version has one real advantage: its cost is known in advance an
 1. **Buy back on confirmation, as they do.** Treasury buying restarts when the premium returns; the perp layer's buy-backs start when price confirms a new trend and earned margin can fund them.
 1. **Choose your currency of cost knowingly.** Paying in rebalancing fees is a choice to stay solvent and flexible; paying in trust or in liquidation is not.
 
+## 40.6 Reading a treasury company's numbers
+
+| Measure | Formula | Example | Meaning |
+|---|---|---|---|
+| Coin value held | Coins × price | 100,000 ETH × 1,500 = 150 million | What the company owns |
+| Market value | Shares × share price | 180 million | What the market pays for the company |
+| mNAV | Market value ÷ coin value | 1.2 | A 20% premium: new shares buy more coins per share |
+| Coins per share | Coins ÷ shares | Rising when issuing at mNAV above 1 | The number holders care about |
+| Debt and preferred | Face value and yearly cash cost | Interest and dividends due | What could force a sale if the premium disappears |
+
+If the share price fell so that the market value were 120 million against the same 150 million of coins, mNAV would be 0.8. Issuing shares then lowers coins per share, so buying stops. If the company also owed 10 million a year in cash, it would have to find that from other income, new debt, or eventually by selling coins.
+
+## 40.7 Risks in the model
+
+| Risk | How it shows | Signal to watch |
+|---|---|---|
+| Premium collapse | mNAV falls toward or below 1 | Weekly mNAV; size of new purchases |
+| Cash obligations | Interest and dividends due in cash | Cash reserves compared with a year of obligations |
+| Refinancing | Bonds due when the coin price is low | Maturity dates |
+| Concentration | A few companies hold a large share of supply | Their combined holdings against daily volume |
+| Index or rule changes | Removal from indices, accounting changes | Announcements from index providers and regulators |
+
 > **In one line.** A treasury company and a power-curve perp both buy as price rises; only the one without a liquidation price can afford to hold on the way down. Everyone pays to hold through a bear market. Pick the cost you can see and cap.

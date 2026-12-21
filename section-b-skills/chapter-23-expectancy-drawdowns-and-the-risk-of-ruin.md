@@ -48,4 +48,52 @@ Chapter 24 showed that a good setup with a 45% win rate still has a real chance 
 
 The Kelly formula gives the fraction of capital that maximises long-run growth for a known edge. In trading the edge is never known precisely, and Kelly sizing produces brutal drawdowns even when it is right. Most practitioners use a quarter of Kelly or less. Its real lesson is qualitative: betting more than your edge justifies lowers long-run growth, even when each bet has a positive expectancy.
 
+## 23.6 What a real edge looks like over time
+
+![Figure 23.1. Simulated: twenty accounts trading the same setup (45% winners paying 2R, 1% of equity risked per trade) for 200 trades. Every account ends higher, but the paths differ widely, and each one has flat or losing stretches of dozens of trades.](../images/ch23_equity.png)
+
+*Figure 23.1. Simulated: twenty accounts trading the same setup (45% winners paying 2R, 1% of equity risked per trade) for 200 trades. Every account ends higher, but the paths differ widely, and each one has flat or losing stretches of dozens of trades.*
+
+The simulation shows what expectancy feels like from the inside. The edge is +0.35R per trade, a good one, and still the typical account spends long periods going nowhere. The same setup, run with different risk per trade over 20,000 simulated accounts of 200 trades each, gives this:
+
+| Risk per trade | Typical worst drawdown | Bad case (1 in 20) | Chance of a 50% drawdown |
+|---|---|---|---|
+| 1% | −9% | −15% | about 0% |
+| 2% | −18% | −29% | about 0% |
+| 5% | −40% | −59% | about 18% |
+| 10% | −67% | −86% | about 94% |
+
+At 10% risk the average account still ends far higher on paper, but almost every one of them first loses half its value. In practice few people keep following a system through that, and a real edge is never as certain as a simulated one. The Kelly fraction for this setup is 17.5% (win rate − loss rate ÷ payoff = 0.45 − 0.55 ÷ 2); a quarter of that is about 4%, and 1–2% leaves room for the edge being smaller than it looks.
+
+## 23.7 Costs per trade, in R
+
+|  | Gross | Fees and slippage | Funding | Net |
+|---|---|---|---|---|
+| Stop 1% away, held 1 day | +0.35R | about −0.10R | about −0.03R | +0.22R |
+| Stop 0.4% away, held 1 day | +0.35R | about −0.25R | about −0.08R | +0.02R |
+| Stop 5% away, held 2 weeks | +0.35R | about −0.02R | about −0.08R | +0.25R |
+
+Costs are fixed in price terms, so they eat a bigger share of R when the stop is tight. The figures assume a round trip of about 0.1% of notional and funding of +0.01% per 8 hours; a tight-stop scalper pays the most for the same edge.
+
+## 23.8 Other measures worth tracking
+
+| Measure | Formula | Useful because |
+|---|---|---|
+| Profit factor | Gross profit ÷ gross loss | Above 1.3–1.5 after costs is a workable edge |
+| Payoff ratio | Average win ÷ average loss | Shows whether the edge comes from size of wins or frequency |
+| Maximum adverse excursion (MAE) | How far a trade went against you before the exit | If winners rarely go more than 0.5R against, stops may be too wide |
+| Maximum favourable excursion (MFE) | How far a trade went in your favour before the exit | If losers often reached +1R first, the exits need work |
+| Time in drawdown | Share of days below the previous equity high | Sets realistic expectations for patience |
+
+## 23.9 Drawdown rules that decide in advance
+
+| Drawdown from the equity high | Action |
+|---|---|
+| −5% | Normal. Check that the rules are being followed; no change |
+| −10% | Halve risk per trade until a new equity high |
+| −15% | Stop new trades for a week; review every trade since the high |
+| −20% | Stop trading the setups involved until a review shows why |
+
+The point is not that these exact numbers are right. It is that the decision is made when calm, so a drawdown triggers a procedure instead of a mood.
+
 > **In one line.** A positive average is worthless if a normal bad run can end the account: keep risk per trade small enough to survive the streaks the maths says will come.

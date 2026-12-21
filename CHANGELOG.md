@@ -1,5 +1,11 @@
 # Changelog
 
+## v87 · 21 December 2026
+- Every chapter now runs to at least three pages. Deeper sections, worked examples and tables added to Chapters 1, 4–8, 12–18, 20–25, 27–29 and 32–43.
+- 14 new figures: swing structure, volume climax, weekly vs daily, drawdowns since 2021, rolling beta to BTC and rolling correlation (all from daily Binance data), sweep depth of ETH daily wicks, a narrative arc and an order-book depth chart (schematic), size against stop distance, simulated equity curves, exact binomial odds for 20 trades, funding carry, and hedge payoffs.
+- New worked examples include: reading swings on ETH Aug–Dec 2026, the December 2026 bottom step by step with a scoring sheet, walking an order book, round-trip costs, a three-step bid ladder, event sizing, account-to-order sizing, drawdowns by risk per trade, confidence intervals for win rates, a stable-reserve calculation, basis and cash-and-carry, a failed breakout read in real time, complete playbook cards, a trip stress test, a treasury company's mNAV, and outlook scenarios and watch lists.
+- Section headings numbered in every chapter.
+
 ## v86 · 21 December 2026
 - Chapter 19: new section 19.11, "Who moves price in a range, and when that stops": why ranges are liquidity-driven (no side in control, stops as resting market orders, self-feeding liquidations), the four signs, the 20–21 December ETH and BTC example, a range-versus-trend table, where the explanation stops, and four working rules.
 

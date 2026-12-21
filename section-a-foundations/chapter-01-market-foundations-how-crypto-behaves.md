@@ -65,4 +65,17 @@ Hyperliquid itself shows the direction: alongside crypto it lists perpetual mark
 
 For a trader, the lesson is encouraging. Market structure, sizing, leverage control and discipline do not care whether the chart is bitcoin, a tokenised bond or a stock perp. As more of the financial world moves on-chain and trades around the clock with leverage, the risk guards in this book matter more, not less.
 
+## 1.7 A first week in this market: what to expect
+
+| You will see | What it usually is | What to do |
+|---|---|---|
+| A 5% move in an hour | Ordinary volatility, often a sweep of a nearby level | Nothing, unless a plan says otherwise; check the close |
+| Different prices on two apps | Different venues, index prices or delays | Use the price of the venue where your orders sit |
+| Funding paid or received every hour or eight hours | The cost or income of holding a perp (Chapter 27) | Count it like a fee |
+| A coin up 40% in a day | Thin supply, news or a squeeze | Do not chase; the same can happen downward |
+| Messages offering help with your wallet | Almost always a scam | Never share a seed phrase; support never asks for one |
+| A quiet weekend turning sharp on Sunday night | Thin books meeting the Asian open | Size for weekends before Friday evening |
+
+None of this needs an immediate response. The habit that protects beginners best is to decide in advance what would make you act, write it down, and treat everything else as noise.
+
 > **Key idea.** Crypto is fast, leveraged, always open and still young. Respect that character, protect against its particular risks, and the skills you build here will carry over to every asset that follows it on-chain.

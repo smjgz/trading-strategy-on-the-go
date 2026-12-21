@@ -82,4 +82,17 @@ A stress test asks a concrete question: if this happened, what would I lose, and
 1. Compare with the limits; act on any breach before thin hours.
 1. Write the numbers in the journal so their trend is visible.
 
+## 25.8 A weekly risk sheet, filled in
+
+| Item | Value | Limit | Status |
+|---|---|---|---|
+| Total crypto exposure (perp notional + spot) | 25,000 USDC on 10,000 equity | ≤ 3× equity | 2.5× · OK |
+| BTC-equivalent exposure (beta-adjusted) | about 27,500 USDC | — | For information |
+| Liquidation buffer | 38% | ≥ 25% at weekends | OK |
+| One-day 95% VaR (historical) | about 1,650 USDC | ≤ 25% of equity | OK |
+| Stress: −30% crypto in one day | Ladder fires; equity about −50% | No liquidation | OK, but uncomfortable |
+| Stable reserve | 0 USDC outside the account | ≥ one stress loss in reserve | Short: plan for the next inflow |
+
+The numbers are an example. The habit is to write the same six lines every week, so a change in any of them is visible before it becomes an emergency.
+
 > **In one line.** Know your real exposure in one number, use VaR for ordinary bad days and stress tests for disasters, and set limits that force action before the market does.

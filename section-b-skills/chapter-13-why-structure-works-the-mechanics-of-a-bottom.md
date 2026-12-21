@@ -46,4 +46,30 @@ Both, at different scales.
 
 The net effect: levels matter more as zones and less as exact prices. Structure read on closes, at the daily timeframe and above, with stops outside the sweep zone, still works; structure read on single wicks and one-minute candles is mostly noise now.
 
+## 13.6 The December 2026 bottom, step by step
+
+| Step | Date (UTC) | ETH | Volume (Binance, USD bn) | Reading |
+|---|---|---|---|---|
+| Selling climax | 5 Dec | Low 1,243.20, close 1,329.78 | 2.56 | Three times average volume; long lower wick |
+| Automatic rally | 6–9 Dec | Highs 1,518 and 1,542 | 0.5–0.9 | Shorts covering; sets the line to clear |
+| Secondary test | 8 Dec | Low 1,407 | 0.52 | Higher low on light volume |
+| Second, deeper test | 16 Dec | Low 1,304.55 | 0.50 | Still above the climax low, on a fifth of its volume |
+| Sign of strength | 19 Dec | Close about 1,565, above 1,542 | higher | Higher high: the turn on the daily chart |
+| Retest | 21 Dec | Back to about 1,508 | lighter | The breakout under test; BTC had failed its own |
+
+Two details matter. The second test went much deeper than the first, but it held above the climax on very light volume, which still counts as a higher low: sellers were thin. And the sign of strength is only as good as its retest. A close back below about 1,480 on the daily chart would turn the move into another range high rather than the start of a markup.
+
+## 13.7 Is a bottom forming? A scoring sheet
+
+| Evidence | Point if true |
+|---|---|
+| A climax: volume at least 2.5× the 20-day average with a long lower wick | 1 |
+| Funding negative or near zero after the climax | 1 |
+| Open interest down sharply from its peak (leverage flushed) | 1 |
+| At least one test that holds above the climax low on lower volume | 1 |
+| A daily close above the automatic-rally high | 1 |
+| BTC showing the same steps at the same time | 1 |
+
+Zero to two: no bottom yet, only a bounce. Three to four: a base is forming; range tactics and small, staged buy-backs. Five to six: the turn is confirmed on the daily chart; the next test is the weekly chart (Chapter 7). In mid-December 2026 ETH scored five of six; the missing point was BTC, whose own breakout failed on 21 December.
+
 > **In one line.** A bottom is the point where forced selling runs out: a climax, a rally, a test that holds higher, then a break of the rally high. Read it in zones and on closes.

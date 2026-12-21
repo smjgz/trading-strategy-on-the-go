@@ -26,4 +26,70 @@ Most of the expensive moments in this book's trade log were not bad market calls
 1. Stops total = position − unstopped core.
 1. Liquidation is still at least 20% away and below the lowest stop by at least 10%.
 
+## 18.3 A taxonomy of order errors
+
+| Error | Example | Guard |
+|---|---|---|
+| Unit | Typing a dollar amount into a field measured in coins | Read the unit next to the size field before every order |
+| Side | A sell placed as a buy while closing | Say the order aloud: 'sell 1.25 ETH, reduce-only, at 1,520' |
+| Market | The stock perp on one builder exchange instead of another, or spot instead of perp | Check the full market name, including its prefix |
+| Leverage | Changing leverage for a new order changes it for the whole position | Change leverage only on purpose, and re-check liquidation after |
+| Margin mode | Isolated chosen where cross was meant, or the reverse | Know which mode each position uses; write it in the plan |
+| Stale order | A bid from an old plan fills after the plan has changed | Cancel orders when the plan that created them changes |
+| Event | Orders left resting through a data release or a weekend without a review | Review all open orders before events and before going offline |
+
+## 18.4 The order inventory
+
+Once a week, and before any trip, list every open order with the reason it exists. An order without a reason is cancelled.
+
+| Order | Purpose | Plan it belongs to | Still valid? | Action |
+|---|---|---|---|---|
+| BUY 1.25 @ 1,490 | Wick buy in the uptrend | Power-curve add with a close-based exit | Yes, while the trend holds | Keep |
+| Close 5.0 below 1,031 | Crash stop | Survival ladder | Yes | Keep |
+| SELL 1.25 @ 1,620 | Range-top sell | Old range plan | No, the range broke | Cancel |
+
+## 18.5 Automation hygiene
+
+- **Use an agent key with trading rights only,** never one that can withdraw funds, and keep it on one machine.
+- **Test with minimum size** on the real venue before running any script with real size.
+- **Build in a kill switch:** one command that cancels all orders and stops the script.
+- **Log every order the script sends** with the reason, so a strange fill can be traced.
+- **Set limits in the code:** maximum order size, maximum position, maximum orders per minute.
+
+## 18.6 When a mistake happens
+
+1. **Stop placing orders.** Do not try to trade your way out of an error.
+1. **Measure the exposure now:** position size, liquidation price, open orders.
+1. **Fix the exposure first,** back to what the plan intended, even at a small cost.
+1. **Then find the cause** and add a line to the table at the top of this chapter.
+1. **Record the cost in the journal** as an execution error, separate from market losses.
+
+## 18.7 Pre-flight checks by order type
+
+| Order | Check before sending | Check after it shows |
+|---|---|---|
+| Entry limit | Price on the right side of the market (a buy below price); post-only if you want maker | It rests, not filled at once by accident |
+| Market entry | Size unit; slippage cap | Average fill against your decision price |
+| Stop | Reduce-only; trigger below price for a long; size = the piece it protects | It appears in the right bracket or group |
+| Take-profit | Reduce-only; size; not ahead of an unfilled entry | It closes only the intended piece |
+| Leverage change | It applies to the whole position | New liquidation price |
+| Cancel | The right order (several may look alike) | The rest of the bracket still exists |
+
+## 18.8 Labels and notes
+
+- **Keep a written order list** next to the venue's: order, size, price, purpose, the plan it belongs to. When the app is slow or shows something odd, the list says what should be there.
+- **Use the journal's setup name** in the note field when the venue allows it, so fills can be matched to plans.
+- **Record every change:** time, old price, new price, reason. Most hygiene mistakes start with an edit nobody wrote down.
+
+## 18.9 When the app and the venue disagree
+
+Wallet and dashboard apps read the venue's data and present it their own way. If a number looks wrong, such as a balance that moves without a trade or an order missing from a list, check the venue's own interface or explorer before acting. A display difference is an app question; a real difference is a position question. Fix the position only after you know which it is.
+
+| Symptom | Likely cause | Check |
+|---|---|---|
+| Balance changes with no trade | Unrealised profit and loss and funding are included | Compare with the venue's account value |
+| 'Held' larger than margin used | The venue reserves a minimum share of notional, plus margin for open orders | Read the venue's margin rules |
+| An order missing | Rate limit or a failed refresh | Reload once; check the explorer |
+| Liquidation price differs | Different formula or stale price | Use the venue's figure |
+
 > **In one line.** The order you placed is the trade you have, not the one you intended: check it every time.

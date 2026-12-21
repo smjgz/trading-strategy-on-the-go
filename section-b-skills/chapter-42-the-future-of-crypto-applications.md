@@ -37,6 +37,60 @@ The 2026 quantum scare pushed the major chains to publish concrete upgrade plans
 
 Watch usage, not headlines: stablecoin supply and transfer volume, tokenized assets on-chain, fees paid by users, active developers and on-chain trading volume. These change slowly, so check them monthly, alongside the thesis signals in Chapter 38.
 
+## 42.8 Where value goes: usage is not the same as token value
+
+A network can be widely used while its token captures little of that use. Whether usage reaches the token depends on how the system is designed.
+
+| Mechanism | How value can reach the token | Example of the question to ask |
+|---|---|---|
+| Fees paid in the token | Users must buy the token to transact | Are fees rising in dollar terms, or only in transactions? |
+| Fee burn | Part of each fee is destroyed, reducing supply | Does the burn exceed new issuance over a year? |
+| Staking yield from real fees | Holders are paid from usage, not from new tokens | What share of the yield is fees, not inflation? |
+| Collateral demand | The token is used as collateral in DeFi and markets | How much is locked, and does it stay through drawdowns? |
+| Settlement in other assets | Users pay in stablecoins; the token is a by-product | Does usage need the token at all? |
+
+## 42.9 Other areas to watch
+
+| Area | What it is | What would show it working | Main risk |
+|---|---|---|---|
+| Payments and remittances | Stablecoins for cross-border transfers and merchant payments | Rising transfer volume from small, repeated payments | Rules on who may issue and hold |
+| Wallet experience | Smart accounts, passkeys, sponsored fees | Users who never see a seed phrase or a gas token | Recovery and custody trade-offs |
+| Physical infrastructure networks | Tokens that pay for shared hardware: storage, wireless, sensors | Paying customers, not only token rewards | Demand that exists only while rewards are high |
+| Prediction markets | Markets on events (Chapter 43) | Volume outside sports and elections | Regulation by country |
+| On-chain identity and credentials | Proofs of age, residence or membership without sharing data | Use by services that are not crypto-native | Privacy and adoption |
+
+## 42.10 Three scenarios to 2030
+
+| Scenario | What happens | Signposts that it is unfolding |
+|---|---|---|
+| Broad adoption | Stablecoins and tokenized assets become ordinary plumbing; open networks carry a large share | Stablecoin supply at new highs; tokenized funds used as collateral; fees from non-trading use rising |
+| Absorbed | Banks and large platforms adopt the technology on closed systems; public networks grow slowly | Growth concentrated in permissioned chains; public-chain fees flat |
+| Stalled | Regulation, failures or a long bear market slow everything | Shrinking stablecoin supply for several quarters; developers leaving |
+
+None of these is a forecast. The point is to know in advance which data would move the odds, and to check it on the same monthly schedule as the thesis card (Chapter 38).
+
+## 42.11 Questions to ask of any new application
+
+1. **Who pays, and for what?** Fees from real users are the strongest sign of use; rewards paid in new tokens are the weakest.
+1. **Would it work without the token?** If not, why does the token need to exist?
+1. **Where does custody sit?** In the user's wallet, a company, or a contract that can be upgraded by a few keys?
+1. **What happens in a crash?** Do users stay, and does the system keep working when prices fall 70%?
+1. **Who could switch it off?** A regulator, a company, a bridge, a price feed?
+
+## 42.12 Turning the outlook into a watch list
+
+| Theme | One number to watch | How often |
+|---|---|---|
+| Stablecoins | Total supply and transfer volume | Monthly |
+| Tokenized assets | Value of tokenized treasuries and funds on-chain | Monthly |
+| On-chain markets | Share of global perp volume on on-chain venues | Quarterly |
+| Agent payments | Payments by software agents in stablecoins | Quarterly |
+| Security | Progress of post-quantum upgrades on the chains you hold | Quarterly |
+
+Five numbers, checked on a schedule, say more about where the industry is going than a daily feed of headlines. They also connect directly to the thesis cards in Chapter 38.
+
+Outlook chapters age quickly. The numbers above were current at the end of 2026; the questions and the watch list are meant to stay useful after the numbers have changed.
+
 Sources: DefiLlama stablecoins · Binance Research, tokenization · Coinpaprika, RWA market size · Cointelegraph, Bernstein RWA · ForkLog, perp DEX share · Crypto Briefing, x402 · RZLT, agentic payments
 
 > **In one line.** Follow usage, not stories: stablecoins, tokenized assets, on-chain markets and agent payments are where the industry is being tested for real.

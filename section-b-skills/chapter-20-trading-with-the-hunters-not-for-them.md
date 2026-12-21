@@ -45,4 +45,61 @@ A long-term holder can split the position in two: a core that stays still and a 
 - **Check margin at the fill price,** not at today's price.
 - **Offline rule.** Before sleep or a flight: a liquidation buffer of 25% or more and crash stops in place. Resting bids and sells may stay on; they are the orders that work while you sleep.
 
+## 20.6 How deep sweeps go
+
+![Figure 20.1. ETH daily candles in 2025 and 2026: how far each day's low reached below the candle's body. Half of all days wicked at least 1.2% below the body, one in four at least 2%, one in ten at least 3%, and about one in thirty more than 5%.](../images/ch20_wicks.png)
+
+*Figure 20.1. ETH daily candles in 2025 and 2026: how far each day's low reached below the candle's body. Half of all days wicked at least 1.2% below the body, one in four at least 2%, one in ten at least 3%, and about one in thirty more than 5%.*
+
+A ladder is only as good as its depths. The daily lower wick is a rough but honest measure of how far a typical intraday flush reaches before buyers return. On ETH in 2025 and 2026, the median day wicked 1.2% below its body, the 75th percentile 2.0%, the 90th 3.0% and the 97th 5.1%. Wicks under an obvious level tend to be at the deeper end, because that is where the stops are.
+
+| Bid depth below an obvious low | Days a wick reaches it (all days) | Role in a ladder |
+|---|---|---|
+| About 1% | About half | Small first piece; fills often, gains little |
+| About 2% | About one in four | Main piece |
+| About 3% | About one in ten | Largest piece; best price, rarest fill |
+| 5% and beyond | About one in thirty | Not a bid: this is where the stop belongs |
+
+## 20.7 Worked example: a three-step bid ladder
+
+ETH has an obvious low at 1,500 (a round number and a recent swing). The plan is to add 2.25 ETH if a sweep comes, with a stop beyond the whole zone and an exit decided on closes.
+
+| Order | Price | Depth | Size | Fills when |
+|---|---|---|---|---|
+| Bid 1 | 1,488 | −0.8% | 0.50 ETH | Most sweeps of 1,500 |
+| Bid 2 | 1,470 | −2.0% | 0.75 ETH | A normal sweep |
+| Bid 3 | 1,455 | −3.0% | 1.00 ETH | A deep sweep |
+| Average if all fill | 1,467.33 |  | 2.25 ETH |  |
+| Hard stop (reduce-only, 2.25 ETH) | 1,410 | −6.0% |  | Only a real breakdown |
+
+If all three fill and the stop is hit, the loss is 2.25 × (1,467.33 − 1,410) ≈ 129 USDC. If only the first fills and price recovers to the range top at 1,560, the gain is 0.5 × 72 = 36 USDC; with all three filled, 2.25 × 92.67 ≈ 209 USDC. Putting more size deeper raises the reward exactly where a sweep is most likely to have finished. A close-based exit sits above the hard stop: a daily close below 1,450 closes the ladder at the next bounce, whatever the hard stop has done.
+
+## 20.8 Sell ladders above highs
+
+The same logic runs upward, with two changes: up-sweeps are usually shallower (20.2), and the orders are reduce-only, so they can never open a short by accident.
+
+| Order | Depth above an obvious high | Size (share of the flexible part) |
+|---|---|---|
+| Sell 1 | +0.3% | 25% |
+| Sell 2 | +0.8% | 35% |
+| Sell 3 | +1.5% | 40% |
+
+Each filled sell gets a matching buy-back bid lower in the range. A sell without a planned buy-back is a decision to hold less, which is fine, but it should be written as one.
+
+## 20.9 Keep score
+
+| Day | Level | Ladder | Deepest fill | Missed by | What followed |
+|---|---|---|---|---|---|
+| 1 | Range top | Sell just above it | Filled | — | Bought back 5% lower |
+| 2 | Breakout retest | Bid 0.1% above the level | None | 0.1% | The breakout ran 4% without it |
+| 3 | Second retest | Bid at the level | Filled | — | Price dipped 2% below it the next day |
+
+After twenty or thirty ladders the log shows where fills cluster and how often a bid missed by a few points. That is the evidence for moving the depths, in either direction. Chapter 24 explains why fewer than that proves little.
+
+## 20.10 When to stand aside
+
+- **Trend days:** volume keeps rising through the level, open interest rises on the way down, and BTC is breaking its own level. Bids fill and keep filling. Cancel the deeper bids once the first one fills on a day like that.
+- **News minutes:** books empty out (Chapter 21). A ladder resting through a release may fill all at once at the wick low, which is good, or all at once before a real repricing, which is not. Decide before the event.
+- **Margin:** every bid that fills adds exposure at the moment the buffer is thinnest. Check liquidation at the deepest fill, not at today's price.
+
 > **In one line.** Sit where the sweeps end: bids under the lows, sells over the highs, crash stops far away, and nothing in wick range.
