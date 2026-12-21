@@ -133,3 +133,6 @@
   - Instruments and systematic trading (31–34); The trader (35–40); Holding long-term (41–44); Outlook (45–46).
 - Merged the old "Risk management: exposure, VaR and stress tests" chapter into the portfolio chapter, now Chapter 27 "Portfolio risk: exposure, VaR, stress tests and risk profiles". One worked portfolio runs through it, with new delta-and-beta and stress-test sections on real 2021–2026 moves, combined limits and a weekly and monthly routine.
 - All chapter, section and figure references across the book updated.
+
+## v91 · 21 Dec 2026
+- New section 21.10 "When a sweep feels like a grind": the daily data still shows more long-wick days than usual (23% of ETH days since October 2026 against a 16% average), but the path into the wick is slower. Covers why (TWAP and iceberg selling, stops no longer clustered, thinner market-maker quotes), a table telling a fast sweep, a grind into a level and a grind through a level apart, and five rules: don't chase with a higher bid, spread bids in price and time, let the daily close decide, watch BTC's level, expect fewer and later fills. One figure. Old 21.10 is now 21.11.

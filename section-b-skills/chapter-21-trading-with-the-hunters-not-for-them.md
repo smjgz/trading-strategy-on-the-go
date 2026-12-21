@@ -96,7 +96,38 @@ Each filled sell gets a matching buy-back bid lower in the range. A sell without
 
 After twenty or thirty ladders the log shows where fills cluster and how often a bid missed by a few points. That is the evidence for moving the depths, in either direction. Chapter 25 explains why fewer than that proves little.
 
-## 21.10 When to stand aside
+## 21.10 When a sweep feels like a grind
+
+In quiet, thin markets the textbook sweep, a fast spike through a level and an equally fast snap back, is often replaced by something slower. Price steps down for hours in small lower highs, each bounce a little weaker, and touches the level late in the session. It feels like a breakdown in progress, and sometimes it is. On 21 December 2026, for example, ETH slid from 1,583 to 1,492 in about ten hours of small steps, with BTC drifting to its own level at the same time, instead of making one sharp wick.
+
+![Figure 21.2. Share of ETH days whose lower wick was more than half the day's range. The last quarter of 2026 had more long-wick days than usual, not fewer: the wicks are still there, but the path into them is slower.](../images/grind_wicks.png)
+
+*Figure 21.2. Share of ETH days whose lower wick was more than half the day's range. The last quarter of 2026 had more long-wick days than usual, not fewer: the wicks are still there, but the path into them is slower.*
+
+The daily data says the sweeps have not gone away. Since October 2026, 23% of ETH days ended with a lower wick longer than half the day's range, against an average of 16% since 2021, and the candle bodies were smaller than usual. What has changed is the shape inside the day. Three things slow the descent:
+
+- **Large sellers work orders over time.** TWAP and iceberg selling (Chapter 18) produces exactly this staircase: steady pressure, no single burst, small bounces that get sold.
+- **Stops are no longer clustered.** After months of sweeps many traders have widened stops, moved them below round numbers or replaced them with close-based exits (Chapter 20). With no dense pocket of stops just under a level, there is nothing to trigger a sudden cascade, so price drifts instead of dropping.
+- **Market makers quote less size.** In a falling, low-volume market they hold less inventory, so each sell order moves price a little and the book refills slowly. The move is made of many small steps rather than one large one.
+
+|  | Fast sweep | Grind into a level | Grind through a level (breakdown) |
+|---|---|---|---|
+| Path | One or two candles through the level | Hours of lower highs, small bounces sold | Same staircase, then no pause at the level |
+| Volume | Spike on the wick, then fades | Rises gradually, often heaviest near the low | Keeps rising after the level breaks |
+| Open interest | Drops sharply (stops and liquidations) | Flat or slightly lower | Rises: new shorts are joining |
+| BTC | Usually sweeps its own level too | Drifts to its level in step | Breaks its level and stays below |
+| Reclaim | Within the hour | Slow, often around a session change or the daily close | None; bounces fail below the level |
+| Daily candle | Long lower wick, close well off the low | Long lower wick if it reclaims by the close | Closes near the low, below the level |
+
+The practical answer is to judge the move by where it closes, not by how fast it travels:
+
+1. **Do not chase a grind with a higher bid.** Moving the bid up to catch a slow slide is buying the staircase, the exact thing the ladder is meant to avoid. If the first bid has not filled, leave it.
+1. **Spread the bids in price and in time.** A grind often fills the shallow bid late in the session and the deeper one the next day. A ladder of two or three bids (Section 21.7) handles both shapes; one bid tuned for a fast spike handles only one.
+1. **Let the close classify it.** A long lower wick back above the level at the daily close is a sweep that happened slowly; keep the fill. A close near the low and below the level is a breakdown; use the exit you wrote before the bid was placed.
+1. **Watch BTC's level at the same time.** A slow ETH grind while BTC holds its own level is usually absorption. The same grind while BTC loses its level is the trend-day case in the next section.
+1. **Expect fewer, later fills.** Grinds stop a few points short of the bid more often than spikes do. Log the misses (Section 21.9) before deciding the bids are in the wrong place.
+
+## 21.11 When to stand aside
 
 - **Trend days:** volume keeps rising through the level, open interest rises on the way down, and BTC is breaking its own level. Bids fill and keep filling. Cancel the deeper bids once the first one fills on a day like that.
 - **News minutes:** books empty out (Chapter 22). A ladder resting through a release may fill all at once at the wick low, which is good, or all at once before a real repricing, which is not. Decide before the event.
