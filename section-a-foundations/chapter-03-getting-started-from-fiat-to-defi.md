@@ -77,7 +77,7 @@ Most early losses come from a short list of avoidable mistakes, not from bad mar
 | No stop, or a stop moved away | One trade wipes out weeks of gains | Stop placed with the entry, reduce-only, never widened (Chapter 22) |
 | Chasing pumps and averaging down | Buying the top, then adding to a loser | Trade from a written setup; no adds to a losing trade (Section C) |
 | Ignoring funding and fees | A position that goes nowhere still bleeds | Check funding before holding a perp for days (Chapter 27) |
-| Revenge trading | Trying to win back a loss straight away, bigger | A daily loss limit (for example −2R or three losses), then stop for the day (Chapter 34) |
+| Revenge trading | Trying to win back a loss straight away, bigger | A daily loss limit (for example −2R or three losses), then stop for the day (Chapter 36) |
 
 ## 3.7 Tools used in this book
 

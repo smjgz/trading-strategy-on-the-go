@@ -96,7 +96,7 @@ liq ≈ (N·p − E) / (N·(1 − mm))        effective leverage(p) ≈ p / (p �
 | Reduce-only | An order flag that can shrink a position but never open or grow one |
 | Funding | The periodic payment between longs and shorts on a perp |
 | Regime | Trend, range, capitulation or crash: the market's current mode (Chapter 10) |
-| Power curve | Holding more as price rises and less as it falls, along a planned path (Chapter 41) |
+| Power curve | Holding more as price rises and less as it falls, along a planned path (Chapter 43) |
 
 ## 4.9 The ideas together, on one chart
 

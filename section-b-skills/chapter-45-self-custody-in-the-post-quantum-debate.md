@@ -1,8 +1,8 @@
-# Chapter 43 · Self-custody in the post-quantum debate
+# Chapter 45 · Self-custody in the post-quantum debate
 
 The December sell-off was driven by fear that future quantum computers, perhaps helped by AI, could break the signatures that protect crypto wallets. The threat is real in the long run and the response is a slow migration, not a panic. This chapter explains why today's wallet cryptography is vulnerable, how lattice-based and hash-based signatures avoid the weakness, what the switch costs, and why the sensible middle stage is to run old and new signatures side by side. It is general guidance, not security advice for a specific setup.
 
-## 43.1 What is actually at risk
+## 45.1 What is actually at risk
 
 Bitcoin and Ethereum wallets sign with elliptic-curve cryptography on the secp256k1 curve. A private key is a large secret number; the public key is a point on the curve obtained by "multiplying" a fixed starting point by that number. Going forward is easy; going back, from the public key to the private key, is the elliptic-curve discrete logarithm problem. For an ordinary computer it takes about 2^128 steps, far beyond any machine that will ever be built. That one-way property is the whole security of a wallet.
 
@@ -11,7 +11,7 @@ Bitcoin and Ethereum wallets sign with elliptic-curve cryptography on the secp25
 - **Long exposure.** A public key that is already visible on-chain can be attacked at leisure. For many address types it appears when you first spend from the address; Taproot outputs and very old pay-to-public-key outputs show it from the start; on Ethereum it can be recovered from any transaction the account has sent. About a third of all bitcoin sat in addresses with exposed public keys in late 2026, according to Glassnode data.
 - **Short exposure, or on-spend attacks.** Even an unused address reveals its public key the moment its owner spends. A fast enough quantum computer could derive the key while the transaction waits for a block and broadcast a competing one. Hiding the public key until spending therefore buys time, but only post-quantum signatures close this gap.
 
-## 43.2 Why elliptic curves fall and lattices do not
+## 45.2 Why elliptic curves fall and lattices do not
 
 Shor's algorithm works because the elliptic-curve problem hides a perfectly regular, repeating pattern: adding the starting point to itself over and over cycles through the curve with a fixed period. A quantum computer can measure that period directly, with a quantum Fourier transform, and the period gives away the private key. RSA falls for the same reason. Post-quantum signatures are built on problems with no such pattern.
 
@@ -23,9 +23,9 @@ Shor's algorithm works because the elliptic-curve problem hides a perfectly regu
 
 - **The noise is the defence.** In a lattice scheme the public key is built from equations of the form "matrix times secret plus a small error". Without the errors, ordinary algebra would recover the secret; with them, the best known classical and quantum attacks have to search an enormous space of nearby grid points. The errors destroy the clean periodic structure that Shor's algorithm needs, and decades of research have found no quantum shortcut beyond small constant-factor gains.
 - **Hash-based signatures rely on even less.** They assume only that the hash function cannot be reversed, which is the same assumption the blockchains already make for mining and addresses. That makes them the most conservative choice, at the price of large signatures. Ethereum's research favours hash-based schemes for its validators and accounts for this reason.
-- **Newer maths carries its own risk.** Lattice schemes have had about a decade of intensive public review, not the four decades behind elliptic curves. Some earlier post-quantum candidates were broken by ordinary computers during the NIST competition, and the December 2026 scare was partly about claimed theoretical weaknesses in post-quantum maths. This is the main reason for running both kinds of signature in parallel (43.4).
+- **Newer maths carries its own risk.** Lattice schemes have had about a decade of intensive public review, not the four decades behind elliptic curves. Some earlier post-quantum candidates were broken by ordinary computers during the NIST competition, and the December 2026 scare was partly about claimed theoretical weaknesses in post-quantum maths. This is the main reason for running both kinds of signature in parallel (45.4).
 
-## 43.3 What the switch costs
+## 45.3 What the switch costs
 
 | Signature scheme | Public key | Signature | Signature vs today |
 |---|---|---|---|
@@ -41,11 +41,11 @@ Shor's algorithm works because the elliptic-curve problem hides a perfectly regu
 - **Wallets and signers.** Keys and signatures tens of times larger need more memory on hardware wallets, slower signing on small chips, and several QR frames instead of one for air-gapped signers. Exchanges, custodians and banks must re-issue keys and change backup procedures, which is where most of the real-world time goes.
 - **The coordination cost.** Every holder must move coins to new addresses, and coins whose owners never do, including lost coins, raise a hard political question about whether they should eventually be frozen. That debate, not the maths, is why Bitcoin moves slowly.
 
-## 43.4 The mid-term goal: both signatures in parallel
+## 45.4 The mid-term goal: both signatures in parallel
 
-![Figure 43.1. The migration in phases. The middle stage, where a spend needs both an elliptic-curve and a post-quantum signature, protects against a quantum computer and against a flaw in the new maths at the same time.](../images/pq_migration.png)
+![Figure 45.1. The migration in phases. The middle stage, where a spend needs both an elliptic-curve and a post-quantum signature, protects against a quantum computer and against a flaw in the new maths at the same time.](../images/pq_migration.png)
 
-*Figure 43.1. The migration in phases. The middle stage, where a spend needs both an elliptic-curve and a post-quantum signature, protects against a quantum computer and against a flaw in the new maths at the same time.*
+*Figure 45.1. The migration in phases. The middle stage, where a spend needs both an elliptic-curve and a post-quantum signature, protects against a quantum computer and against a flaw in the new maths at the same time.*
 
 The safest path is not to jump from old cryptography to new, but to require both for a while. A hybrid account or output is spent only with a valid elliptic-curve signature **and** a valid post-quantum signature over the same transaction. An attacker then has to break both: a quantum computer defeats the first but not the second, and an unexpected flaw in the lattice maths defeats the second but not the first. Banks and internet standards are taking the same route with "composite" certificates and hybrid key exchange.
 
@@ -54,14 +54,14 @@ The safest path is not to jump from old cryptography to new, but to require both
 - **Phase 3, legacy sunset.** Bitcoin's BIP-361 (draft) sketches a pre-announced end to spending with old signatures, pushing holders to move. Outside crypto, the US standards body NIST finalised its plan in October 2026: quantum-vulnerable public-key algorithms are deprecated after 2030 and disallowed after 2035, with US federal systems moving signatures by the end of 2031.
 - **Phase 4, post-quantum only.** Once the new schemes have years of public scrutiny and the old ones are retired, the elliptic-curve half can be dropped to save space.
 
-## 43.5 Sensible habits now
+## 45.5 Sensible habits now
 
 - **Avoid address reuse** for long-term holdings: receive to a fresh address and move change to fresh addresses. It keeps public keys hidden until you spend.
 - **Follow the migration plans** of the chains you hold. When post-quantum or hybrid address types reach mainnet and your wallet supports them, moving long-term holdings to them will be the main step; prefer hybrid types while they exist.
 - **Do not jump to unaudited "quantum-safe" coins or wallets.** New signature code is where early bugs live. Wait for the chain's own release and for established wallet and hardware vendors to support it.
 - **Keep today's real risks first.** Phishing, malware, fake support and seed-phrase theft are far more likely than a quantum attack. A hardware wallet and a seed phrase kept offline protect against those now.
 - **Expect scams to use the fear.** 'Move your coins to this quantum-safe wallet now' messages are a predictable attack. Genuine migrations are announced by the chain's own developers and wallets, never by urgent DMs.
-- **Keep it in the thesis checklist.** Milestones such as Hegotá shipping or a Bitcoin post-quantum signature proposal reaching consensus remove an overhang; a practical attack on unmigrated cryptography would be a 'wrong if' signal (Chapters 41 and 15). A headline is neither.
+- **Keep it in the thesis checklist.** Milestones such as Hegotá shipping or a Bitcoin post-quantum signature proposal reaching consensus remove an overhang; a practical attack on unmigrated cryptography would be a 'wrong if' signal (Chapters 43 and 15). A headline is neither.
 
 > **In one line.** Elliptic curves fall to Shor's algorithm because their hidden pattern is regular; lattice and hash-based signatures avoid it at a cost of signatures tens of times larger. Until the new maths has aged, the safe middle stage is to require both, and a holder's job is to avoid address reuse, follow the chain's own migration, and ignore urgent 'quantum-safe' offers.
 

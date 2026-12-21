@@ -20,7 +20,7 @@ Two habits follow from this. First, size every position as if a 30–50% fall ca
 
 ## 1.3 Cycles: stairs up, elevator down
 
-Crypto has moved in broad multi-year cycles: long climbs fed by new money, new narratives and rising leverage, followed by fast collapses when that leverage unwinds. Bitcoin's supply schedule (the issuance halving roughly every four years) and global liquidity, interest rates and risk appetite have all been linked to the rhythm, although no cycle repeats exactly. Within each cycle the shape is lopsided: prices tend to rise in steps and fall in a rush. Chapter 34 covers the emotions behind that shape, and Chapter 8 how to tell which phase you are in.
+Crypto has moved in broad multi-year cycles: long climbs fed by new money, new narratives and rising leverage, followed by fast collapses when that leverage unwinds. Bitcoin's supply schedule (the issuance halving roughly every four years) and global liquidity, interest rates and risk appetite have all been linked to the rhythm, although no cycle repeats exactly. Within each cycle the shape is lopsided: prices tend to rise in steps and fall in a rush. Chapter 36 covers the emotions behind that shape, and Chapter 8 how to tell which phase you are in.
 
 ## 1.4 What moves prices
 

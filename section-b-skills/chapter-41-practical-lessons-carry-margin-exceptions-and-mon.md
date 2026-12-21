@@ -1,14 +1,14 @@
-# Chapter 39 · Practical lessons: carry, margin, exceptions and monitoring
+# Chapter 41 · Practical lessons: carry, margin, exceptions and monitoring
 
-## 39.1 Funding is a rent that never stops
+## 41.1 Funding is a rent that never stops
 
 A perp position pays or receives funding every few hours for as long as it is open. At a modest +0.005% per 8 hours, a 37,000 USDC position pays about 5–6 USDC a day: small next to a stop-out, but it never stops, and it rises exactly when the market is euphoric. Count it in the cost of holding, check it at every review, and note when it turns negative: then longs are being paid to hold, which usually means the crowd has turned bearish (Chapter 27).
 
-## 39.2 Resting orders reserve margin
+## 41.2 Resting orders reserve margin
 
 On most venues, including Hyperliquid, a resting buy reserves margin as soon as it is placed. With a few bids open, the withdrawable balance can fall to zero. That is useful information: if the venue refuses a new order, the margin limit is enforcing itself. Read the withdrawable figure as free room, and the liquidation price at the fill price as the real test.
 
-## 39.3 Exceptions to your own rules
+## 41.3 Exceptions to your own rules
 
 1. **Write the exception before acting:** which rule, by how much, and why now.
 1. **Attach triggers that end it:** a price, a time or an event at which you return to the rule.
@@ -17,30 +17,30 @@ On most venues, including Hyperliquid, a resting buy reserves margin as soon as 
 
 Case 5 has a worked example: a weekend margin rule relaxed from 25% to about 24%, with written triggers, reviewed on the Monday.
 
-## 39.4 Relative strength and the rotation temptation
+## 41.4 Relative strength and the rotation temptation
 
 In a risk-off move the higher-beta coin usually falls further, and the ratio between two coins can move several percent in a day. Swapping the weak coin for the strong one mid-move is a bet on mean reversion before any sign of it, and it moves money into the bigger-wick asset just before thin hours. Count total exposure, including coins held outside the trading account, as one position: in a hard flush they fall together (Chapter 28).
 
-## 39.5 When macro replaces the narrative
+## 41.5 When macro replaces the narrative
 
 In December 2026 the quantum-security story faded as concrete upgrade plans arrived, but the selling did not stop: sticky US inflation and a stock sell-off took over the next day. The narrative was the spark; leverage and macro were the fuel. When one story ends, check what else is moving risk assets before concluding the pressure is gone (Chapters 14 and 15).
 
-## 39.6 Reading a weekly candle
+## 41.6 Reading a weekly candle
 
 A week with a small body and long wicks on both sides reads as indecision, not reversal: buyers defended the low and sellers defended the high. BTC's week to 14 December 2026 was one: the first green week after nine red ones, but with a spike high near 51,100 and a sweep low near 45,600. A losing streak ending is a change of tone; the sign of strength is a close above the level that capped the range.
 
-## 39.7 Monitoring without handing over keys
+## 41.7 Monitoring without handing over keys
 
 - A scheduled check that compares prices with written order levels and sends a phone alert is cheap and useful. It should only read and report: it never holds a key or places an order.
 - Its limits: web prices can lag by minutes, an hourly check can miss a fast wick, and its levels go stale unless they are updated each time an order changes.
 - A close-based stop bot on a server you control, using an agent key that can trade but not withdraw, can automate 'decide on closes' while you sleep. Build and test it before trusting it with size.
 - A dashboard that refreshes too often can hit an exchange's rate limit. A 'could not read orders' message after many quick refreshes is usually that, not a problem with the wallet.
 
-## 39.8 Small samples, again
+## 41.8 Small samples, again
 
 A week of sweeps, one regime, ten level breaks: useful working numbers, not laws. Keep logging every sweep, breakdown and rotation; the numbers become trustworthy only as the count grows across different regimes.
 
-## 39.9 Margin arithmetic on one card
+## 41.9 Margin arithmetic on one card
 
 | Quantity | Formula (long, cross margin) | Example: 10 ETH, entry 1,500, equity 4,000 |
 |---|---|---|
@@ -53,13 +53,13 @@ A week of sweeps, one regime, ten level breaks: useful working numbers, not laws
 
 The maintenance margin used here is 2%; it differs by venue and position size. The approximation ignores funding and fees, which is why the real liquidation price drifts a little each day (Chapter 27).
 
-## 39.10 Records for later
+## 41.10 Records for later
 
 - Export trade history and funding payments monthly; venues keep them, but not always in a usable form or forever.
 - Keep the journal and the exports together, with the month in the file name.
 - Rules on how trading gains, funding and staking are taxed differ by country and change; keep records good enough for an adviser to work from.
 
-## 39.11 Venue risk is part of the position
+## 41.11 Venue risk is part of the position
 
 | Risk | Example | Mitigation |
 |---|---|---|
@@ -68,7 +68,7 @@ The maintenance margin used here is 2%; it differs by venue and position size. T
 | Oracle error | A wrong price triggers liquidations | Wide buffers on newer or thinner markets |
 | Rule changes | Leverage limits or fees changed overnight | Read venue announcements in the weekly review |
 
-## 39.12 Checking an app's numbers
+## 41.12 Checking an app's numbers
 
 A wallet or dashboard app shows the venue's data through its own calculations. One example from December 2026: a wallet showed a 'held' amount that seemed to count margin twice. The venue's rules explained it: it holds the larger of the margin used and a minimum share of the position's value, plus margin for resting orders. The app was right and the first reading was wrong.
 
@@ -77,7 +77,7 @@ A wallet or dashboard app shows the venue's data through its own calculations. O
 1. Read the venue's documentation for how the number is defined.
 1. Only then decide whether the issue is the app, the reading or the position.
 
-## 39.13 The lessons on one page
+## 41.13 The lessons on one page
 
 | Lesson | Rule it became | Chapter |
 |---|---|---|
@@ -89,7 +89,7 @@ A wallet or dashboard app shows the venue's data through its own calculations. O
 | An app number looked wrong | Check the venue before acting | 37 |
 | Alt rallies faded when BTC failed | Check BTC's level before adding | 12 |
 
-## 39.14 Three questions before breaking any rule
+## 41.14 Three questions before breaking any rule
 
 1. **What is the worst outcome if I am wrong,** in money and in buffer, and is it inside the hard limits?
 1. **What will tell me I am wrong,** and is that written as an order or an alert, not as a hope?

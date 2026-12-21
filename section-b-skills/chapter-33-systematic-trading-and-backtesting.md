@@ -10,7 +10,7 @@ A systematic strategy is one where rules decide everything: when to enter, how m
 | Strength | Uses context no rule captures | Discipline with judgement on exceptions | Consistent, fast, never tired |
 | Weakness | Mood, fatigue, inconsistency | Can drift from the rules | Breaks when the market or the code does |
 | Can be backtested | No | Partly | Yes |
-| This book | Context reading (Section B) | Playbook cards (Chapter 35) | Close-based exit bots, alerts (Chapters 19 and 39) |
+| This book | Context reading (Section B) | Playbook cards (Chapter 37) | Close-based exit bots, alerts (Chapters 19 and 41) |
 
 ## 33.2 The pipeline
 
@@ -151,6 +151,8 @@ A grid looks like a money machine in a range: steady small profits and nothing l
 | Calmar ratio | Yearly return ÷ worst drawdown | Return per unit of pain |
 | Turnover and time in market | Trades per year; share of days invested | Cost sensitivity and exposure |
 
+Chapter 34 explains each of these measures in depth, with their weaknesses and real values for BTC, ETH and SOL.
+
 ## 33.13 A credible backtest, step by step
 
 1. **Write the rule and its reason before looking at results.** A rule without a reason is a pattern search.
@@ -178,7 +180,7 @@ Live results always trail the backtest a little: costs are higher, fills worse, 
 | Alerts at plan levels | Yes | Cheap, reliable, removes screen time |
 | Close-based exits (Chapter 19) | Yes, carefully | Removes visible stops; needs a tested bot and an agent key |
 | Execution: TWAP, ladders | Yes, using the venue's tools | Built in, tested by many users |
-| Power-curve steps and rebalancing (Chapter 41) | Yes, with limits | Mechanical by design |
+| Power-curve steps and rebalancing (Chapter 43) | Yes, with limits | Mechanical by design |
 | A trend or volatility-sizing rule on a core holding | Possibly | Slow, few trades, testable |
 | Fast signals, market making, arbitrage | Rarely | Competes with professionals on speed and cost |
 

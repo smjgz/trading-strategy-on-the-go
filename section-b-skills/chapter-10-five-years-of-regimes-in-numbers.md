@@ -157,7 +157,7 @@ For profit, largely yes: with a long-only book, the bull runs are where the gain
 | Range after a bull | Cut leverage; take profit into the range top; widen the margin buffer | Adding on every dip, with leverage, because 'it's still a bull' |
 | Crash | Survive: no new longs for a week; expect all coins to fall together | Being liquidated on the trigger day |
 | Bear trend | Hold the reduced core; sell rallies, rebuild slowly on sweeps of the low | Capitulating late, near the low |
-| Range after a bear (the base) | Rebuild along the power curve (Chapter 41); be patient | Giving up from boredom just before the next bull |
+| Range after a bear (the base) | Rebuild along the power curve (Chapter 43); be patient | Giving up from boredom just before the next bull |
 
 > **Do not read Figure 10.5 as a strategy.** It is tempting: skipping range days would have turned ETH's −17% into about +250%. But it is one sample, measured after the fact on one set of thresholds, before fees, funding and the whipsaw of switching in and out. Its lesson is about risk, which part of a cycle to fear, not a timing system (Chapter 24).
 
@@ -165,7 +165,7 @@ For profit, largely yes: with a long-only book, the bull runs are where the gain
 
 | Daily regime | What tends to work | What to avoid |
 |---|---|---|
-| Bull trend | Buy pullbacks and closed breakouts; let the core run; add along the power curve (Chapter 41) | Shorting new highs; selling the core on the first range |
+| Bull trend | Buy pullbacks and closed breakouts; let the core run; add along the power curve (Chapter 43) | Shorting new highs; selling the core on the first range |
 | Range | Trade the edges with a take-profit inside the range; size small; expect about a month | Treating a range after a bull as a pause; refilling the core on a sweep of the low |
 | Bear trend | Sell into rallies; buy sweeps of the low only for the bounce; keep the margin buffer wide | Calling the bottom with size; tight stops inside bear-market bounces |
 | Crash | Cut leverage, widen buffers, wait 7 days after the last trigger; expect everything to move together | New longs in the first week; relying on diversification across coins |

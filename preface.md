@@ -33,22 +33,23 @@ It is not a signal service and it does not promise returns. Markets cannot be pr
 | Start easy | Chapter 1 describes how the market behaves, Chapter 2 explains spot and perps from zero, and Chapter 3 walks from a bank account to DeFi step by step, with the tools to use |
 | Avoid traps | The common traps in Chapter 3, the no-trade list in Section C, and the real mistakes measured in Case 3 |
 | Trade with risk guards | Sizing from the stop (Chapter 22), leverage control (Chapter 26), the core rules and setup cards of Section C, and the pre-trade checklist in Appendix A |
-| Make fewer mistakes | The trade journal and psychology (Chapter 34), what to do when setups fail (Chapter 36), and case studies that show each lesson under real pressure |
+| Make fewer mistakes | The trade journal and psychology (Chapter 36), what to do when setups fail (Chapter 38), and case studies that show each lesson under real pressure |
 | Trade by rules | Execution algorithms such as TWAP and VWAP (Chapter 32), and systematic strategies with honest backtesting (Chapter 33) |
+| Manage a whole portfolio | Sharpe, Calmar, drawdowns and scenario analysis (Chapter 34), and VaR across several assets with risk profiling (Chapter 35) |
 
 ## How the book is organised
 
 | Part | What it covers | Read it when |
 |---|---|---|
 | Section A · Foundations | How crypto markets behave, their cautions and the on-chain future; spot and perpetual futures from zero; getting started from fiat to DeFi, with Hyperliquid and the book's tools; the core ideas of levels, sweeps, regimes, leverage and positioning | You are new, or want a refresher |
-| Section B · Skills | Chapters on market structure, past crypto cycles, five years of market regimes in numbers, weekly, monthly and yearly calendar cycles, risk, psychology, execution, execution algorithms and backtesting, leverage control, events, long-term holding, stop hunting, trading fundamentals and the outlook for crypto and its markets | You want to trade with a method |
+| Section B · Skills | Chapters on market structure, past crypto cycles, five years of market regimes in numbers, weekly, monthly and yearly calendar cycles, risk, psychology, execution, execution algorithms and backtesting, performance measures, portfolio VaR and risk profiles, leverage control, events, long-term holding, stop hunting, trading fundamentals and the outlook for crypto and its markets | You want to trade with a method |
 | Section C · The playbook | Rules and setup cards: when to enter, where the stop goes, when not to trade | You are about to place a trade |
 | Section D · Case studies | Real episodes reviewed in depth: a crash, the patterns it produced, a three-year look back, and the second leg down | You want to see the ideas under pressure |
 | Appendices | Formulas and checklists, questions and answers, and the trade log behind the case studies | You need a number, an answer or the raw record |
 
 ## How to read it
 
-- **New to trading:** read Chapters 1–4 first, then Chapters 5, 22 and 34 (structure, sizing, psychology). Trade small or on paper until the Section C checklist feels natural.
+- **New to trading:** read Chapters 1–4 first, then Chapters 5, 22 and 36 (structure, sizing, psychology). Trade small or on paper until the Section C checklist feels natural.
 - **Already trading:** skim Section A, then go to Chapters 26 (leverage control) and 27 (cost of carry), and build your own version of the playbook in Section C.
 - **Setting up:** Chapter 3 covers the path from a bank account to DeFi and the two companion tools, [walletinvent.ar.io](https://walletinvent.ar.io) for your wallet and trading and [cryptoinvent.ar.io](https://cryptoinvent.ar.io) for charts.
 - **Thinking of automating:** read Chapters 32 and 33 before writing a bot; a backtest that is not tested out of sample usually describes the past.

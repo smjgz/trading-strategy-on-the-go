@@ -1,8 +1,8 @@
-# Chapter 37 · A trading routine on the go
+# Chapter 39 · A trading routine on the go
 
 Good decisions come from a fixed routine more than from screen time. The routine below fits a busy day: a few minutes in the morning, quick checks at hourly closes only when a setup is near, and a short weekly review. Everything else is alerts.
 
-## 37.1 Daily routine (about 10 minutes)
+## 39.1 Daily routine (about 10 minutes)
 
 1. **Survival first:** liquidation distance (≥20%), leverage vs cap (Leverage monitor), disaster stop in place.
 1. **Map:** one line per timeframe (W / D / 4h / 1h). Note the daily close (08:00 SGT) and what changed.
@@ -10,19 +10,19 @@ Good decisions come from a fixed routine more than from screen time. The routine
 1. **Plans A, B, C** for the day, each with a trigger judged on a close.
 1. **Alerts:** set price alerts at each trigger and at the leverage-cap price. Then close the app.
 
-## 37.2 During the day: alerts, not watching
+## 39.2 During the day: alerts, not watching
 
 - When an alert fires, wait for the setup's candle close before deciding.
 - Read the setup card, check the pre-placement list, place orders with reduce-only exits, log the trade.
 - If no alert fires, there is nothing to do. Most days are like that.
 
-## 37.3 Danger windows: check before, not during
+## 39.3 Danger windows: check before, not during
 
 - Friday after the New York close and weekends (thin books; the 5 Dec crash came then).
 - Major scheduled news (rate decisions, inflation data) and the first minutes after it.
 - Before these: confirm the margin buffer, the disaster stop and the alerts; then step away.
 
-## 37.4 Weekly review (about 30 minutes, at the weekend)
+## 39.4 Weekly review (about 30 minutes, at the weekend)
 
 1. **Regime:** run the weekly regime checklist (Chapter 8); update the map.
 1. **Journal:** close out trades, fill in MAE/MFE, mark rules followed; read the Stats sheet.
@@ -30,13 +30,13 @@ Good decisions come from a fixed routine more than from screen time. The routine
 1. **Leverage:** recompute the band trigger prices and refresh the alerts.
 1. **Book:** add the week's lessons, Q&A and a framed chart of the key move.
 
-## 37.5 Monthly
+## 39.5 Monthly
 
 - Thesis check for the long-term core (the thesis card's 'wrong if' signals).
 - Spot vs perp mix: step a long-term holding toward spot when cash or bounces allow.
 - Rule changes only if the journal shows evidence over 20–30 trades.
 
-## 37.6 A week on the calendar
+## 39.6 A week on the calendar
 
 | Day | Fixed tasks | Time |
 |---|---|---|
@@ -49,7 +49,7 @@ Good decisions come from a fixed routine more than from screen time. The routine
 
 About two hours a week is enough for a swing-trading routine. More screen time rarely improves decisions; it mostly adds trades.
 
-## 37.7 Designing alerts
+## 39.7 Designing alerts
 
 | Alert | Example | If it fires |
 |---|---|---|
@@ -61,7 +61,7 @@ About two hours a week is enough for a swing-trading routine. More screen time r
 
 Each alert needs a written 'if it fires' line. An alert without one is a notification, and notifications produce trades nobody planned.
 
-## 37.8 The morning note
+## 39.8 The morning note
 
 Three lines, written once, read whenever an alert fires:
 
@@ -69,38 +69,38 @@ Three lines, written once, read whenever an alert fires:
 - **Plans:** 'A: the 1,480–1,495 pullback zone holds; exit on a daily close below 1,480. B: close above 1,590, buy the retest. C: below 1,425, trend broken, no adds.'
 - **Safety:** 'Buffer 28%; crash ladder in place; next event: none today.'
 
-## 37.9 Trading from a phone
+## 39.9 Trading from a phone
 
 - Use a watch-only app for reading and a separate signer for orders, so a misplaced tap cannot send a transaction.
 - Turn the screen to landscape for charts, and check the timeframe label before reading a candle.
 - Confirm the order summary line by line: market, side, size unit, price, reduce-only (Chapter 18).
 - Keep a written order list in a notes app, so you can check what should be open when the network is slow.
 
-## 37.10 What to drop from the routine
+## 39.10 What to drop from the routine
 
 - Watching 1-minute charts without a trigger nearby.
 - Reading every headline; one summary a day is enough (Chapter 14).
 - Checking the account balance more than once a day.
 - Changing rules during the week; changes wait for the Saturday review.
 
-## 37.11 The monthly review in detail
+## 39.11 The monthly review in detail
 
 | Block | Questions | Output |
 |---|---|---|
-| Thesis (20 min) | Did any 'wrong if' signal move? (Chapter 40) | One line per signal: OK / watch / firing |
+| Thesis (20 min) | Did any 'wrong if' signal move? (Chapter 42) | One line per signal: OK / watch / firing |
 | Positions (10 min) | Spot versus perp mix; average funding paid; where is the power-curve step? | Next step and its price |
 | Cards (15 min) | Expectancy per card; rules followed; regime fit | Status changes, if the sample justifies them |
 | Costs (5 min) | Fees, funding and slippage as a share of equity | One number, compared with last month |
 | Next month (10 min) | Events, trips, expected regime | Calendar entries and pre-set reminders |
 
-## 37.12 When the routine breaks
+## 39.12 When the routine breaks
 
 - **Missed the morning check:** do it later in full; do not trade first and check after.
 - **An alert fired while you were busy:** if the close has passed, the trigger is stale. Wait for the next setup.
 - **Too many alerts in a week:** the levels are too close to price. Move them to the plan's real decision points.
 - **Checking far more than planned:** a sign of a position that is too large for comfort. Reduce it until the routine is enough.
 
-## 37.13 A week with a major event
+## 39.13 A week with a major event
 
 | Day | Adjustment |
 |---|---|

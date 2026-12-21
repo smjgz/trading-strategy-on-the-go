@@ -24,7 +24,7 @@ Traders talk about "weak weekends", "red Decembers" and "Q1 rallies" as if the c
 | Sat | 1.9% / 3.1% / 4.8% | 0.54× | 53% | +0.15% |
 | Sun | 2.8% / 3.9% / 5.7% | 0.63× | 52% | +0.27% |
 
-- **Solid: the weekend is half a market.** Saturday trades at about 55% of normal volume and half the normal range; Sunday a little more as Asia and US futures reopen. The cause is mechanical: spot ETFs, CME futures, banks and most fiat on-ramps are closed, and many desks are offline. Thinner books mean a given order moves price further, which is why the book's margin rule asks for a wider buffer at weekends (Chapter 39).
+- **Solid: the weekend is half a market.** Saturday trades at about 55% of normal volume and half the normal range; Sunday a little more as Asia and US futures reopen. The cause is mechanical: spot ETFs, CME futures, banks and most fiat on-ramps are closed, and many desks are offline. Thinner books mean a given order moves price further, which is why the book's margin rule asks for a wider buffer at weekends (Chapter 41).
 - **Noise, at most a lean: the weekday return pattern.** Thursday was the weakest day for BTC and ETH and Wednesday the strongest. Thursday alone passes the shuffle test for BTC and ETH (p ≈ 0.01–0.02, not for SOL), but the whole seven-day pattern does not convincingly (p ≈ 0.07 for BTC and ETH, 0.8 for SOL). Wednesdays include US Fed decisions, which may explain part of it; do not build a strategy on day-of-week returns.
 - **Noise: weekend moves do not carry into Monday.** Monday went the same way as the weekend about half the time (47–50%). After the biggest quarter of weekend moves, Monday reversed slightly more often than not (54–56%), a small lean against chasing a weekend breakout before Monday's volume confirms it.
 

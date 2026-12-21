@@ -1,8 +1,8 @@
-# Chapter 38 · Trading while travelling
+# Chapter 40 · Trading while travelling
 
 This book was written on the go, and its last chapters were finished the day before a trip. Being away is a risk of its own: slow connections, odd hours, tiredness, and no chance to fix a mistake quickly. The answer is to make the position safe enough that it does not need you.
 
-## 38.1 Before you leave
+## 40.1 Before you leave
 
 1. **Orders that work alone.** Every protective order is reduce-only and in place; every bracket is checked as linked (Chapter 18).
 1. **Cancel what you cannot manage.** Entries that would need a decision after filling are cancelled.
@@ -12,14 +12,14 @@ This book was written on the go, and its last chapters were finished the day bef
 1. **The event calendar in your time zone.** A US Fed decision lands around 03:00 in Singapore.
 1. **Access.** Authenticator app and backup codes reachable, phone charged, a data plan that works where you are going.
 
-## 38.2 While away
+## 40.2 While away
 
 - Check at fixed times (for example after the 08:00 daily close), not on every notification.
 - No new tactical trades. Only act on alerts that have a written if-then.
 - No signing on public Wi-Fi; no new apps or links from messages, especially ones that mention urgent 'migrations' or security problems.
 - Tired, rushed or emotional: do nothing. The orders already in place are the plan.
 
-## 38.3 Key times where you are going
+## 40.3 Key times where you are going
 
 | Event (UTC) | Singapore | Tokyo | London (winter) | New York (winter) |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@ This book was written on the go, and its last chapters were finished the day bef
 
 Add one hour where daylight saving applies. Writing the two or three times that matter in local time before the trip saves a lot of mental arithmetic when tired.
 
-## 38.4 The 24-hour test, worked
+## 40.4 The 24-hour test, worked
 
 A trader leaves with 10 ETH long at 1,500, 4,000 USDC of equity, liquidation near 1,120 and crash stops of 2.5 ETH each at 1,300, 1,250, 1,200 and 1,150.
 
@@ -43,7 +43,7 @@ A trader leaves with 10 ETH long at 1,500, 4,000 USDC of equity, liquidation nea
 
 The test passes when the worst plausible day ends with the plan's orders, not the exchange's liquidation engine. If it does not pass, reduce size or add margin before leaving, not from the airport.
 
-## 38.5 Security on the road
+## 40.5 Security on the road
 
 - **Never travel with the written seed phrase.** The signer travels; the backup stays home, in a safe place.
 - **Protect the phone number.** Ask your carrier for a SIM-change lock; use an authenticator app, not SMS, for exchange logins.
@@ -51,14 +51,14 @@ The test passes when the worst plausible day ends with the plan's orders, not th
 - **Assume shoulder-surfing.** No PINs or balances on screen in public places.
 - **Plan for a lost phone:** know how to freeze exchange accounts and revoke agent keys from another device.
 
-## 38.6 Coming back
+## 40.6 Coming back
 
 1. Read what filled while you were away and why.
 1. Re-size every stop to the position that now exists.
 1. Restore normal buffers and alerts; remove travel-only orders.
 1. Write one line in the journal about what the trip setup did well or badly.
 
-## 38.7 Three trip profiles
+## 40.7 Three trip profiles
 
 | Trip | Positions | Orders | Checks |
 |---|---|---|---|
@@ -66,7 +66,7 @@ The test passes when the worst plausible day ends with the plan's orders, not th
 | A week abroad | Trim to a buffer of 30% or more | Crash ladder; resting bids only if safe after filling | Once a day; skip if tired |
 | Long flight or no connection for a day | Buffer of 30–35% | Crash ladder only | Before boarding and after landing |
 
-## 38.8 A one-page trip plan
+## 40.8 A one-page trip plan
 
 | Item | Fill in before leaving |
 |---|---|
@@ -78,7 +78,7 @@ The test passes when the worst plausible day ends with the plan's orders, not th
 | If the phone is lost | Steps to freeze accounts and revoke keys from another device |
 | Return checklist | 36.6 |
 
-## 38.9 If something goes wrong while away
+## 40.9 If something goes wrong while away
 
 | Situation | Do | Do not |
 |---|---|---|
@@ -89,7 +89,7 @@ The test passes when the worst plausible day ends with the plan's orders, not th
 
 The common thread is that the plan made at home, calm and rested, is better than a decision made in an airport. The trip plan exists so that nothing important needs deciding while away.
 
-## 38.10 What to pack
+## 40.10 What to pack
 
 | Item | Why |
 |---|---|

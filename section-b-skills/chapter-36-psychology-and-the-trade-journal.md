@@ -1,4 +1,4 @@
-# Chapter 34 · Psychology and the trade journal
+# Chapter 36 · Psychology and the trade journal
 
 | Bias | Feels like | Seen on 5 Dec |
 |---|---|---|
@@ -8,13 +8,13 @@
 | Recency | Last move = future | After the crash everything looks bearish |
 | Action bias | Must do something | 'Buy now?' during compression |
 
-## 34.1 The market cycle of emotions
+## 36.1 The market cycle of emotions
 
 A classic way to picture market psychology (popularised as the 'Wall Street Cheat Sheet') maps the emotions investors feel through a full cycle. The figure below is an original schematic of that idea. Use it as a mirror, not a map: the phases are only clear in hindsight, real cycles are messier (2022 had two capitulations), and the shape and duration vary. Cards 6 and 7 turn the two extremes into measurable scores.
 
-![Figure 34.1. Market cycle of emotions (schematic). Stairs up, elevator down: a slow climb, a short peak, a fast drop and a long base, ending in a rally nobody believes.](../images/market_cycle.png)
+![Figure 36.1. Market cycle of emotions (schematic). Stairs up, elevator down: a slow climb, a short peak, a fast drop and a long base, ending in a rally nobody believes.](../images/market_cycle.png)
 
-*Figure 34.1. Market cycle of emotions (schematic). Stairs up, elevator down: a slow climb, a short peak, a fast drop and a long base, ending in a rally nobody believes.*
+*Figure 36.1. Market cycle of emotions (schematic). Stairs up, elevator down: a slow climb, a short peak, a fast drop and a long base, ending in a rally nobody believes.*
 
 | If you feel… | Phase it matches | The urge | What the rules say |
 |---|---|---|---|
@@ -27,20 +27,20 @@ A classic way to picture market psychology (popularised as the 'Wall Street Chea
 
 Why the shape is lopsided: leverage builds slowly and unwinds in hours; at the top the marginal buyer is gone; after a crash, every rally meets holders selling to break even; losses weigh about twice as much as gains; and a recovery needs new money and a new narrative, while a crash needs one shock. On 5–6 Dec 2026 the market was between capitulation and the start of the long base.
 
-## 34.2 Process vs outcome
+## 36.2 Process vs outcome
 
 Grade each trade on process (rules followed?) separately from outcome. A rule-breaking win is the most dangerous result because it teaches you to break rules.
 
-## 34.3 Journal fields
+## 36.3 Journal fields
 
 Before: setup, thesis, trigger, entry, stop, targets, size, 1R, context, emotion. After: exit, result in R, MAE/MFE, rules followed, one lesson.
 
-## 34.4 Review and circuit breakers
+## 36.4 Review and circuit breakers
 
 - Review weekly; compute stats per setup every 20–30 trades. 5 trades say little, 30 give a first signal, 100 give confidence.
 - Daily loss limit (e.g. −2R or 3 losses), no trading tired or emotional, no revenge trades, never move a stop further away, cut size after a big win.
 
-## 34.5 The state you trade in
+## 36.5 The state you trade in
 
 Most bad trades are made in a bad state, not with a bad method. A short check before any order catches most of them. One version is HALT: am I Hungry, Angry, Lonely or Tired? Add two crypto-specific ones: have I just looked at my P&L, and am I trading in the hour after a big loss or a big win? Any yes means no new position, only risk-reducing actions.
 
@@ -53,11 +53,11 @@ Most bad trades are made in a bad state, not with a bad method. A short check be
 | Averaging down without a plan | 'It's cheaper now' | Size grows exactly when the idea is failing | Adds only from a written ladder with its own stop |
 | Overtrading in a range | Boredom | Fees and small losses (Chapter 16) | A daily trade limit |
 
-## 34.6 The pre-mortem
+## 36.6 The pre-mortem
 
 Before an entry, imagine it is a week later and the trade lost. Write the most likely reason in one line. If the reason is something you can check now, such as BTC below its level or an event tonight, check it. If the reason is 'I took it because I was bored', do not take the trade. The exercise takes a minute and removes a surprising share of bad entries.
 
-## 34.7 A journal entry, filled in
+## 36.7 A journal entry, filled in
 
 | Field | Example |
 |---|---|
@@ -72,7 +72,7 @@ Before an entry, imagine it is a week later and the trade lost. Write the most l
 | Rules followed | Yes |
 | One lesson | Second target was above a known sell zone; first target was right |
 
-## 34.8 The weekly review, in questions
+## 36.8 The weekly review, in questions
 
 1. Which trades followed the cards, and which did not? What did the rule-breaks cost or earn?
 1. Which emotion appears most often in the 'before' field this week?
@@ -80,7 +80,7 @@ Before an entry, imagine it is a week later and the trade lost. Write the most l
 1. What did the market do that no card covers? Is it a new card or a no-trade situation?
 1. What one change, if any, will be tested next week, and how will it be judged?
 
-## 34.9 Habits outside the screen
+## 36.9 Habits outside the screen
 
 - **Sleep before size.** Decisions made after a short night are measurably worse; the plan made the evening before is the safer one.
 - **Notifications:** price alerts at decision levels only. A phone that buzzes on every percent turns noise into action.
