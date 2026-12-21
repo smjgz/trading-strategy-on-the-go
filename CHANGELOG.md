@@ -113,3 +113,8 @@
 ## v62 · 7 December 2026
 - First public edition on GitHub and GitBook: Markdown chapters, images and PDF.
 - License notice (CC BY-NC-ND 4.0) added to the preface and front page.
+
+## v88 · 21 Dec 2026
+- New Chapter 32 "Execution algorithms: TWAP, VWAP and splitting large orders": square-root impact rule, impact against timing risk, TWAP (with Hyperliquid TWAP limits), VWAP as benchmark, level (anchored VWAPs on ETH) and algorithm, POV, implementation shortfall, iceberg, ladders, a method chooser, a 30 ETH worked example, grading and pitfalls. Three figures.
+- New Chapter 33 "Systematic trading and backtesting": the pipeline from data to monitoring, nine strategy families with where they work and fail, sizing methods, a six-year ETH test of five rules, parameter sensitivity, walk-forward, cost sensitivity, an ETH/BTC pairs test, grid trading in a range and a trend, pitfalls, report measures, a credible-backtest checklist and the path from paper to live. Seven figures.
+- Old Chapters 32–43 renumbered 34–45; the Section B table and the reading guide updated.

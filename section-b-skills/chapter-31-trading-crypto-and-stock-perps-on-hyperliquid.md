@@ -58,7 +58,7 @@ Assume a year in which a Nasdaq-100 style index rises 10%, and $10,000 of exposu
 | Perp at 5x | $2,000 USDC | +$1,000 | −$600 funding, −$10 trading fees | about +$390 on $2,000 | A fall of roughly 18–19% at any hour, or a gap at the open |
 
 - **Leverage multiplies the return on margin, not the return on exposure.** The 5x position earns the same dollars as the 1x one; it simply ties up less money, and it can be wiped out by a move the ETF holder would sit through.
-- **Funding is the hidden price of a perp held for months.** For a long-term holding, compare the funding you pay with what owning the asset costs. The same logic decides how to hold crypto long-term (Chapters 27 and 39).
+- **Funding is the hidden price of a perp held for months.** For a long-term holding, compare the funding you pay with what owning the asset costs. The same logic decides how to hold crypto long-term (Chapters 27 and 41).
 - **Spare USDC can work.** Margin you do not need can be lent on HyperCore or kept in spot, which narrows the gap with the ETF, but it adds lending risk.
 
 ## 31.6 Getting started with walletinvent.ar.io

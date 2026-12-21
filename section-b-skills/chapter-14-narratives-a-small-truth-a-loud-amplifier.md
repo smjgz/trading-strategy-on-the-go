@@ -25,7 +25,7 @@ The amplification does not need a coordinated group. Each participant follows it
 ## 14.3 What it means for the holder
 
 - A narrative moves the depth of the wick; it should not move position size. Stops and adds are set by structure and closes, whichever story turns out true.
-- Belief has a review, not a deadline: the 'wrong if' list in Chapter 38 is the only thing that changes the thesis. A headline is not a signal; a practical attack on unmigrated cryptography would be.
+- Belief has a review, not a deadline: the 'wrong if' list in Chapter 40 is the only thing that changes the thesis. A headline is not a signal; a practical attack on unmigrated cryptography would be.
 - Fear days are where disciplined buyers work: resting bids placed into the aftermath of a scare usually fill at better prices than buying after the relief has arrived.
 
 ## 14.4 The life cycle of a narrative

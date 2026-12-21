@@ -7,7 +7,7 @@ Section B is the craft, in seven parts. The chapters teach general skills; one t
 | Reading the market | 5–15 | Structure, volume and funding, timeframes, regimes, three past cycles as stories, five years of regimes in numbers, calendar cycles, BTC as the gate, the mechanics of a bottom, narratives, macro and flows |
 | Market mechanics and execution | 16–21 | Liquidity and order books, execution, order hygiene, stops in a bot-driven market, trading with the hunters, scheduled events |
 | Risk and money | 22–28 | Sizing, expectancy and ruin, small samples, portfolio risk (VaR and stress tests), leverage control, cost of carry, correlation |
-| Instruments | 29–31 | Futures, basis and hedging; options, the Greeks and pricing; crypto and stock perps on Hyperliquid |
-| The trader | 32–37 | Psychology and the journal, the playbook, failed setups, routines, travelling, practical lessons |
-| Holding long-term | 38–41 | Thesis management, holding a perp along a power curve, treasury companies compared, and self-custody |
-| Outlook | 42–43 | The future of crypto applications and of trading markets |
+| Instruments and tools | 29–33 | Futures, basis and hedging; options, the Greeks and pricing; crypto and stock perps on Hyperliquid; execution algorithms; systematic trading and backtesting |
+| The trader | 34–39 | Psychology and the journal, the playbook, failed setups, routines, travelling, practical lessons |
+| Holding long-term | 40–43 | Thesis management, holding a perp along a power curve, treasury companies compared, and self-custody |
+| Outlook | 44–45 | The future of crypto applications and of trading markets |

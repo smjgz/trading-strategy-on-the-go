@@ -1,10 +1,10 @@
-# Chapter 34 · When setups fail
+# Chapter 36 · When setups fail
 
-## 34.1 Failure is part of the plan
+## 36.1 Failure is part of the plan
 
 Good setups still fail 30–50% of the time. The playbook makes failures cheap (a pre-defined loss) or free (no entry because the trigger never fired). On 5 Dec the close rule cost nothing; buying a poke at 1,415–1,419 would have cost ~30–40 points per ETH.
 
-## 34.2 A failed pattern is a signal the other way
+## 36.2 A failed pattern is a signal the other way
 
 Traders who positioned for the pattern are trapped; their stops beyond the opposite side become fuel. *From failed moves come fast moves.*
 
@@ -14,17 +14,17 @@ Traders who positioned for the pattern are trapped; their stops beyond the oppos
 | Fake-out (sweep) | Pokes beyond, closes back inside | Level held, range continues |
 | Failure | Fake-outs on one side, then a close through the other | Resolved the opposite way |
 
-![Figure 34.1. The 5 Dec ascending triangle (schematic): repeated ceiling sweeps, then a floor sweep and a snap back. No trigger fired, so no trade.](../images/triangle_schematic.png)
+![Figure 36.1. The 5 Dec ascending triangle (schematic): repeated ceiling sweeps, then a floor sweep and a snap back. No trigger fired, so no trade.](../images/triangle_schematic.png)
 
-*Figure 34.1. The 5 Dec ascending triangle (schematic): repeated ceiling sweeps, then a floor sweep and a snap back. No trigger fired, so no trade.*
+*Figure 36.1. The 5 Dec ascending triangle (schematic): repeated ceiling sweeps, then a floor sweep and a snap back. No trigger fired, so no trade.*
 
-## 34.3 Scenario planning: write plans A, B and C
+## 36.3 Scenario planning: write plans A, B and C
 
 - **A (expected):** close above 1,420 → buy 2.5, stop 1,395.
 - **B (opposite):** close below 1,395 → no trade; watch 1,357–1,378.
 - **C (extreme):** loses 1,322 → disaster stop fires; consider margin.
 
-## 34.4 After a failure
+## 36.4 After a failure
 
 - Don't flip impulsively unless the opposite trade is also a written card.
 - Don't revenge-trade or rewrite a rule after one failure; judge the card after 20–30 trades.
@@ -33,7 +33,7 @@ Traders who positioned for the pattern are trapped; their stops beyond the oppos
 
 > **5 Dec:** four fake-outs above 1,415, then a close below the 1,395 floor (low 1,378.00, the same level as the morning's first sweep low 1,377.85). Plan B executed: no trade. Map still a post-capitulation range while 1,322 holds, but weakened.
 
-## 34.5 When a setup fails for everyone: edges that decay and edges that don't
+## 36.5 When a setup fails for everyone: edges that decay and edges that don't
 
 A single setup can fail by chance. A whole class of setups can also stop paying because too many people run it. When anyone, or any AI, can find a pattern and code it in an afternoon, many bots trade it, they front-run one another, and the edge shrinks toward zero. This is alpha decay, and cheap automation speeds it up. Most published rules, including the sweep bands and stop formulas in this book, are not secret; their value comes from following them with discipline, not from others not knowing them.
 
@@ -48,11 +48,11 @@ Edges that come from someone else being forced to trade decay much more slowly, 
 | Taking unwanted risk | Providing liquidity in a panic, holding through extreme fear | Slowly: easy to code, hard to keep doing |
 | Survival | Sizing that avoids ruin (Chapters 22 and 23) | No; not a return edge, but it decides who stays to collect the others |
 
-The practical shift is to change the question. Instead of asking which pattern predicts the price, ask who is forced to trade, when, and at what price. Examples are visible in advance: stop pools under well-tested lows, extreme funding, days of ETF outflows, central-bank dates that unwind carry trades, and treasury companies whose shares trade below the value of their coins (Chapter 40).
+The practical shift is to change the question. Instead of asking which pattern predicts the price, ask who is forced to trade, when, and at what price. Examples are visible in advance: stop pools under well-tested lows, extreme funding, days of ETF outflows, central-bank dates that unwind carry trades, and treasury companies whose shares trade below the value of their coins (Chapter 42).
 
 An individual's own edge usually sits in the slow-decaying rows: no client money, no deadline, a long view, and the willingness to hold. Leverage is what takes it away, because a liquidation price makes the holder one of the forced sellers. The more of a position sits where nobody can force a sale, the more of that edge is kept.
 
-## 34.6 Five ways a trade fails
+## 36.6 Five ways a trade fails
 
 | Failure | What happened | Cost | Response |
 |---|---|---|---|
@@ -62,11 +62,11 @@ An individual's own edge usually sits in the slow-decaying rows: no client money
 | Gap through the stop | Price jumped past the stop on news or at a weekend open | More than 1R | Smaller size before events; wider stop with smaller size |
 | Plan broken | Entry outside the card, or stop moved | Unknown, often large | Journal as an execution error (Chapter 18) |
 
-## 34.7 Time stops
+## 36.7 Time stops
 
 A setup that has not worked within its expected time is weaker than one that has. For a 1-hour trigger, about 12 to 24 candles is a reasonable limit; for a daily setup, one to two weeks. If neither the target nor the stop has been reached by then, close at least half. The capital and attention are worth more in the next setup.
 
-## 34.8 A failed breakout, read in real time
+## 36.8 A failed breakout, read in real time
 
 On 19 December 2026 BTC broke above 46,483, the top of its range, and ETH followed through 1,530 to 1,590. Two days later both had given it back. The failure showed in steps.
 
@@ -79,13 +79,13 @@ On 19 December 2026 BTC broke above 46,483, the top of its range, and ETH follow
 
 The lesson is the order of evidence. The wick told you the range was still active, the leader's close told you its breakout had failed, and only then did the follower lose its own levels. Each step allowed a smaller, cheaper decision than waiting for all of them.
 
-## 34.9 Re-entering after a stop
+## 36.9 Re-entering after a stop
 
 - **Allowed** when the card's trigger fires again from scratch, with a new stop and a fresh size calculation.
 - **Not allowed** on the same candle or within the hour, and not at a larger size 'to make it back'.
 - **A third attempt** on the same level in a day is a sign the level is not working: stop for the day.
 
-## 34.10 A plan template for every setup
+## 36.10 A plan template for every setup
 
 | Plan | Condition | Action | Invalidates when |
 |---|---|---|---|

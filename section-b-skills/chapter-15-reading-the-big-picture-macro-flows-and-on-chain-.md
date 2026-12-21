@@ -59,7 +59,7 @@ These relationships are loose and change over time. They describe the tide over 
 | MVRV | Market value divided by realised value | High readings have marked tops, low readings bottoms | Thresholds drift from cycle to cycle |
 | Long-term holder supply | Coins unmoved for months | Rising in bear markets as holders accumulate; falling in late bull markets as they sell | Custody moves look like selling |
 | Stablecoin flows to exchanges | Cash arriving where it can buy | Large inflows often come before buying | Some inflows fund margin, not spot |
-| Fees and active addresses | Real use of the network | Long-run health of the thesis (Chapter 38) | Spam and incentives inflate counts |
+| Fees and active addresses | Real use of the network | Long-run health of the thesis (Chapter 40) | Spam and incentives inflate counts |
 
 ## 15.9 A weekly dashboard
 
