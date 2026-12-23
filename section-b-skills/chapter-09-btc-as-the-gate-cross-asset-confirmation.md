@@ -69,8 +69,8 @@ Three passes: act on the plan. One fail: halve the size or wait one more close. 
 
 - **Coin-specific news:** an upgrade, a hack or a listing moves one coin regardless of BTC.
 - **Ratio trades:** a long ETH / short BTC position is designed to ignore BTC's direction.
-- **Stablecoin-quoted stock perps and commodities** follow their own markets (Chapter 33).
-- **Low correlation regimes:** when the rolling correlation to BTC falls well below its usual 0.8–0.9 (Chapter 28), the gate tells you less; Section 9.13 turns this into a dial.
+- **Stablecoin-quoted stock perps and commodities** follow their own markets (Chapter 34).
+- **Low correlation regimes:** when the rolling correlation to BTC falls well below its usual 0.8–0.9 (Chapter 29), the gate tells you less; Section 9.13 turns this into a dial.
 
 ## 9.9 The gate is a dial, not a switch
 
@@ -155,7 +155,7 @@ Rather than switching the gate on or off, scale how much weight BTC gets with th
 | 0.50 to 0.70 | BTC is one input of several | Trade ETH mostly on its own chart; use BTC for risk checks, not entries |
 | Below 0.50 for months | BTC is background | The coin is in its own regime; still check BTC before adding leverage |
 
-Two rules keep the dial safe. First, the dial only loosens entries: risk-reducing actions and the leverage rules never wait for BTC or ignore it. Second, read the dial on the downside separately. A coin that has started to fall less than BTC on ordinary days, as ETH did in 2026, can still be sold with BTC in a crash, so the crash scenarios of Chapter 26 keep using a correlation close to 1.
+Two rules keep the dial safe. First, the dial only loosens entries: risk-reducing actions and the leverage rules never wait for BTC or ignore it. Second, read the dial on the downside separately. A coin that has started to fall less than BTC on ordinary days, as ETH did in 2026, can still be sold with BTC in a crash, so the crash scenarios of Chapter 27 keep using a correlation close to 1.
 
 A worked example from December 2026. The 90-day correlation was 0.88, so BTC still decided by the table. On 21 December ETH closed above its own level while BTC closed below 45,500. Under the dial that is a split verdict: ETH's close allowed a small position to stay, but not new buying until BTC reclaimed its level.
 

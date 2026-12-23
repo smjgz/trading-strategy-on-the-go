@@ -20,13 +20,13 @@ Two habits follow from this. First, size every position as if a 30–50% fall ca
 
 ## 1.3 Cycles: stairs up, elevator down
 
-Crypto has moved in broad multi-year cycles: long climbs fed by new money, new narratives and rising leverage, followed by fast collapses when that leverage unwinds. Bitcoin's supply schedule (the issuance halving roughly every four years) and global liquidity, interest rates and risk appetite have all been linked to the rhythm, although no cycle repeats exactly. Within each cycle the shape is lopsided: prices tend to rise in steps and fall in a rush. Chapter 35 covers the emotions behind that shape, and Chapter 10 how to tell which phase you are in.
+Crypto has moved in broad multi-year cycles: long climbs fed by new money, new narratives and rising leverage, followed by fast collapses when that leverage unwinds. Bitcoin's supply schedule (the issuance halving roughly every four years) and global liquidity, interest rates and risk appetite have all been linked to the rhythm, although no cycle repeats exactly. Within each cycle the shape is lopsided: prices tend to rise in steps and fall in a rush. Chapter 36 covers the emotions behind that shape, and Chapter 10 how to tell which phase you are in.
 
 ## 1.4 What moves prices
 
 | Driver | How it shows up | What to watch |
 |---|---|---|
-| Liquidity and rates | Easy money lifts risk assets; tightening drains them | Central-bank decisions, the dollar (Chapter 22) |
+| Liquidity and rates | Easy money lifts risk assets; tightening drains them | Central-bank decisions, the dollar (Chapter 23) |
 | Flows | Exchange-traded funds, company treasuries and large holders buying or selling | Net flows, stablecoin supply |
 | Leverage | Crowded positions get forced out in cascades | Funding, open interest, liquidation clusters (Chapter 7) |
 | Bitcoin's lead | Most coins follow BTC, usually with bigger swings | BTC structure first (Chapter 9) |
@@ -71,7 +71,7 @@ For a trader, the lesson is encouraging. Market structure, sizing, leverage cont
 |---|---|---|
 | A 5% move in an hour | Ordinary volatility, often a sweep of a nearby level | Nothing, unless a plan says otherwise; check the close |
 | Different prices on two apps | Different venues, index prices or delays | Use the price of the venue where your orders sit |
-| Funding paid or received every hour or eight hours | The cost or income of holding a perp (Chapter 30) | Count it like a fee |
+| Funding paid or received every hour or eight hours | The cost or income of holding a perp (Chapter 31) | Count it like a fee |
 | A coin up 40% in a day | Thin supply, news or a squeeze | Do not chase; the same can happen downward |
 | Messages offering help with your wallet | Almost always a scam | Never share a seed phrase; support never asks for one |
 | A quiet weekend turning sharp on Sunday night | Thin books meeting the Asian open | Size for weekends before Friday evening |

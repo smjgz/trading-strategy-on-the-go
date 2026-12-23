@@ -42,7 +42,7 @@ Both, at different scales.
 | Effect | Where | Why |
 |---|---|---|
 | Strengthens | Daily and weekly levels | Far more participants, human and machine, watch and trade the same obvious levels, so liquidity gathers there and reactions are sharper; arbitrage spreads moves across markets in seconds, so BTC, ETH and SOL confirm each other faster |
-| Weakens | Exact lines and lower timeframes | Bots push price into the orders resting at those levels, so wicks pierce lines, false breaks are common, and cascades are faster and deeper (Chapter 20) |
+| Weakens | Exact lines and lower timeframes | Bots push price into the orders resting at those levels, so wicks pierce lines, false breaks are common, and cascades are faster and deeper (Chapter 21) |
 
 The net effect: levels matter more as zones and less as exact prices. Structure read on closes, at the daily timeframe and above, with stops outside the sweep zone, still works; structure read on single wicks and one-minute candles is mostly noise now.
 

@@ -145,3 +145,15 @@
   - 9.12: the long-run case for and against decoupling.
   - 9.13: a sliding gate, with a spreadsheet recipe.
   - 9.14: five signs a coin is really going its own way.
+
+## v93 · 23 Dec 2026
+- New Chapter 17 "Market microstructure: how prices are formed and how algorithms trade the book", sitting right after the liquidity chapter. It covers:
+  - Macro structure: the venue types and the three arbitrage links between them, and the typical order in which a shock spreads through the market.
+  - Micro structure: how the order book works, including Hyperliquid's in-block ordering.
+  - Mid, weighted mid and microprice, and order flow imbalance and VPIN.
+  - A review of the standard models (Roll, Kyle, Glosten–Milgrom, zero-intelligence, Avellaneda–Stoikov, Cont–Stoikov–Talreja, Hawkes, propagator, square-root law), with a worked Glosten–Milgrom spread.
+  - Market making in practice, and the price path around a large order.
+  - Ten types of algorithmic trader and their footprints.
+  - Spoofing, layering and other manipulation, with enforcement history.
+  - Seven practical rules. Four illustrative and model figures.
+- Old Chapters 17–46 renumbered 18–47; the Section B table is updated.

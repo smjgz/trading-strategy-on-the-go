@@ -5,7 +5,7 @@ Charts show what price did. The big picture explains why the tide is coming in o
 ## 14.1 Rates, the dollar and liquidity
 
 - Crypto trades as a high-beta risk asset. Falling real interest rates and a weaker dollar tend to help; rising rates and a stronger dollar tend to hurt.
-- Central-bank meetings matter for the guidance more than the decision, which is usually priced in (Chapter 22).
+- Central-bank meetings matter for the guidance more than the decision, which is usually priced in (Chapter 23).
 - Inflation releases move rate expectations and can move crypto in minutes.
 
 ## 14.2 Stocks and correlation
@@ -59,7 +59,7 @@ These relationships are loose and change over time. They describe the tide over 
 | MVRV | Market value divided by realised value | High readings have marked tops, low readings bottoms | Thresholds drift from cycle to cycle |
 | Long-term holder supply | Coins unmoved for months | Rising in bear markets as holders accumulate; falling in late bull markets as they sell | Custody moves look like selling |
 | Stablecoin flows to exchanges | Cash arriving where it can buy | Large inflows often come before buying | Some inflows fund margin, not spot |
-| Fees and active addresses | Real use of the network | Long-run health of the thesis (Chapter 41) | Spam and incentives inflate counts |
+| Fees and active addresses | Real use of the network | Long-run health of the thesis (Chapter 42) | Spam and incentives inflate counts |
 
 ## 14.9 A weekly dashboard
 

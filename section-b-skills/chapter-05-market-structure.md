@@ -60,7 +60,7 @@ A change of character is a warning, not yet a new trend. After 5 December, ETH's
 
 ## 5.9 Ranges inside trends
 
-- **A range has edges, not swings.** When highs and lows stop progressing, draw the zone that holds the last two or three highs and the zone that holds the lows. Treat each edge as a zone of about the recent sweep depth (Chapter 20), not as a line.
+- **A range has edges, not swings.** When highs and lows stop progressing, draw the zone that holds the last two or three highs and the zone that holds the lows. Treat each edge as a zone of about the recent sweep depth (Chapter 21), not as a line.
 - **The middle of a range is noise.** Structure signals near the middle are weak; signals at the edges carry the information.
 - **A range breaks the way the higher timeframe points, more often than not.** A range after a long decline that breaks down is a continuation; one that breaks up first has to reclaim the last lower high to change the trend.
 

@@ -6,7 +6,7 @@ Every price on a chart is the result of someone's order meeting someone else's. 
 
 - **Bids** are resting buy orders; **asks** are resting sell orders. The best bid and best ask define the **spread**.
 - **Depth** is how much size sits within a given distance of the price, for example within 1%. Deep books absorb large orders with little movement; thin books jump.
-- **The book is not the whole story.** Stops and liquidations are invisible orders that turn into market orders only when triggered. They are the fuel behind sweeps (Chapter 20).
+- **The book is not the whole story.** Stops and liquidations are invisible orders that turn into market orders only when triggered. They are the fuel behind sweeps (Chapter 21).
 
 ## 16.2 Makers, takers and market makers
 
