@@ -75,7 +75,7 @@ Most early losses come from a short list of avoidable mistakes, not from bad mar
 | Leaving everything on an exchange | Withdrawals freeze or the exchange fails | Keep only trading money there; move the rest to self-custody |
 | Too much leverage | A normal daily move liquidates the position | Start at 1–2×; know the liquidation price before entering (Chapter 2) |
 | No stop, or a stop moved away | One trade wipes out weeks of gains | Stop placed with the entry, reduce-only, never widened (Chapter 24) |
-| Chasing pumps and averaging down | Buying the top, then adding to a loser | Trade from a written setup; no adds to a losing trade (Section C) |
+| Chasing pumps and averaging down | Buying the top, then adding to a loser | Trade from a written setup; no adds to a losing trade (Section B) |
 | Ignoring funding and fees | A position that goes nowhere still bleeds | Check funding before holding a perp for days (Chapter 31) |
 | Revenge trading | Trying to win back a loss straight away, bigger | A daily loss limit (for example −2R or three losses), then stop for the day (Chapter 36) |
 
@@ -100,7 +100,7 @@ Two free web apps accompany this book, and the author uses both every day. They 
 | AI Suggest | A rule-based market read for the chart you are looking at: trend, levels, liquidation warnings and trade ideas at 1.5R or better |
 | Verifiable releases | A signed static build that checks its own updates before using them |
 
-How it fits this book: the onboarding path in this chapter ends in a wallet like this one, the execution rules of Chapter 18 map onto its order screens, and AI Suggest applies the trade-idea logic of Section C (entry, stop, target and R) to any market.
+How it fits this book: the onboarding path in this chapter ends in a wallet like this one, the execution rules of Chapter 18 map onto its order screens, and AI Suggest applies the trade-idea logic of Section B (entry, stop, target and R) to any market.
 
 > Open it at [walletinvent.ar.io](https://walletinvent.ar.io). Start with a watch-only address and a small test transaction before moving real funds.
 

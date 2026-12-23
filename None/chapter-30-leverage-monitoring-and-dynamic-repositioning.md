@@ -42,7 +42,7 @@ d is the price at which equity would reach zero; it barely moves unless you trad
 
 Applying the full rule at a crash low means selling a large amount at the worst price. Use a glide path instead: first restore survival (liquidation ≥20% away and below sweep zones), then step leverage down toward the cap with new cash, on strong bounces, and at structural resistance, re-checking each step.
 
-> **Tool:** the journal's *Leverage monitor* sheet takes price, total ETH exposure and equity, and returns current leverage, d, estimated liquidation, the cap trigger price, the ETH to sell or USDC to add, and a price ladder. **Case:** 1.3× at ~5,000 became the liquidation problem of 4–5 Dec at ~1,500 with no trade at all (Section D).
+> **Tool:** the journal's *Leverage monitor* sheet takes price, total ETH exposure and equity, and returns current leverage, d, estimated liquidation, the cap trigger price, the ETH to sell or USDC to add, and a price ladder. **Case:** 1.3× at ~5,000 became the liquidation problem of 4–5 Dec at ~1,500 with no trade at all (Section C).
 
 ## The control system: trim on breaks, add on confirmation
 

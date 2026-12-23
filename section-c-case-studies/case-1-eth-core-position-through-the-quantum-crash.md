@@ -18,7 +18,7 @@ This case happened inside one of the largest leverage flushes on record. Tracker
 
 Together that is more than $6 billion in a few days (an approximate sum across sources). Long liquidations on centralised exchanges ran at their fastest pace in five years, a count that leaves out Hyperliquid. Liquidation data counts positions, not who held them, but around 300,000 accounts on a single day points to many small traders; and 'liquidated' is sometimes partial rather than the whole account.
 
-Through the same week this position went from 40 to 20 ETH by planned steps and two margin deposits, with liquidation kept 15–20% or more away. It took a scheduled reduction rather than a liquidation: the difference between a premium and a penalty in the long-term holding theory (Section C).
+Through the same week this position went from 40 to 20 ETH by planned steps and two margin deposits, with liquidation kept 15–20% or more away. It took a scheduled reduction rather than a liquidation: the difference between a premium and a penalty in the long-term holding theory (Section B).
 
 Sources: TechFlow / CoinGlass, 3 Dec · TechFlow, 3 Dec ranking · Crypto Briefing via cryptonews.net · CoinGabbar, 4–5 Dec · TechFlow, Hyperliquid 5 Dec · cryptonews.net, five-year pace
 

@@ -1,6 +1,6 @@
 # Chapter 22 · Trading with the hunters, not for them
 
-Most protective orders that retail traders place are defensive, and in a range most of them end as a cost. A stop a few dollars under an obvious low sells during the sweep, at the worst price, exactly when the hunters need sellers. This chapter turns the same market moves into income: resting orders where the sweeps end, a core holding that stays still, and a flexible part that trades the range in both directions. Case 5 in Section D shows one trader's version, with real numbers.
+Most protective orders that retail traders place are defensive, and in a range most of them end as a cost. A stop a few dollars under an obvious low sells during the sweep, at the worst price, exactly when the hunters need sellers. This chapter turns the same market moves into income: resting orders where the sweeps end, a core holding that stays still, and a flexible part that trades the range in both directions. Case 5 in Section C shows one trader's version, with real numbers.
 
 ## 22.1 The idea
 

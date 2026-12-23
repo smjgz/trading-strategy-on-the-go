@@ -1,6 +1,6 @@
 # The long-term holding theory
 
-Everything else in Section C serves this. It was finalised on 8 December 2026, after the debate in Case 4, and describes how to hold a leveraged core through a whole crypto cycle.
+Everything else in Section B serves this. It was finalised on 8 December 2026, after the debate in Case 4, and describes how to hold a leveraged core through a whole crypto cycle.
 
 1. **The goal.** Keep the exposure and grow it while the market rises. The prize is the fat upside tail of a cycle, not monthly trading income.
 1. **The price.** Holding leverage through a cycle has a known, fixed cost: the gap between each forced sale and its buy-back, plus funding. It is designed in, not a flaw.

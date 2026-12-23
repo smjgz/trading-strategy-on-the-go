@@ -74,7 +74,7 @@ No. A failed buy trigger means there is no reason to add, not a reason to cut. T
 
 ## For a long-term holding, how do I define the exit?
 
-Not with a chart stop on daily noise. A long-term position has three exits: a **thesis exit** (measurable signals, written in advance, that the reason for holding is gone; price alone is not one), a **survival exit** (needed because leverage can end the position before the thesis plays out: the guardrail, the disaster stop, the margin buffer), and a **review exit** (scheduled thesis checks, trimming into euphoria, adding in capitulation). See the Long-term thesis card in Section C.
+Not with a chart stop on daily noise. A long-term position has three exits: a **thesis exit** (measurable signals, written in advance, that the reason for holding is gone; price alone is not one), a **survival exit** (needed because leverage can end the position before the thesis plays out: the guardrail, the disaster stop, the margin buffer), and a **review exit** (scheduled thesis checks, trimming into euphoria, adding in capitulation). See the Long-term thesis card in Section B.
 
 ## I held mostly spot with minimal margin. Why did margin become a problem after 5k → 1.5k?
 

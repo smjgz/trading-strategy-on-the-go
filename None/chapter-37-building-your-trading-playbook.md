@@ -100,4 +100,4 @@ A range card may say buy the sweep while a breakdown card says the range is fail
 | Targets | The previous high (half); trail the rest under 4-hour higher lows |
 | Do not take if | The pullback closes below the last higher low; funding above +0.03% per 8 hours; BTC below its own trend line |
 
-> Your starter playbook is in Section C. Its setup names match the journal's Stats sheet, so every logged trade scores its card automatically.
+> Your starter playbook is in Section B. Its setup names match the journal's Stats sheet, so every logged trade scores its card automatically.

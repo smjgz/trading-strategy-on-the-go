@@ -63,7 +63,7 @@ What remains is one constraint, the equity budget: average size held on the way 
 
 ## 4.8 From two layers to three
 
-The last refinement was about time frames. Short-term support, resistance and wicks are only the tools for timing; the direction comes from the bigger cycle trend. In a downtrend, find the right spot to de-risk; in an uptrend, find the right spot to add. The trader then named the full structure: (1) size up and down with the market at a fixed cost per cycle, (2) use the daily wave for stops and re-entries, (3) take intraday trades to stay close to the market and support the core build. That is now the plan in Section C.
+The last refinement was about time frames. Short-term support, resistance and wicks are only the tools for timing; the direction comes from the bigger cycle trend. In a downtrend, find the right spot to de-risk; in an uptrend, find the right spot to add. The trader then named the full structure: (1) size up and down with the market at a fixed cost per cycle, (2) use the daily wave for stops and re-entries, (3) take intraday trades to stay close to the market and support the core build. That is now the plan in Section B.
 
 ## What changed
 

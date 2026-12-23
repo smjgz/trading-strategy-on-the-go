@@ -1,0 +1,3 @@
+# Section C · Case studies
+
+Section C follows one portfolio over three years: quarterly purchases from early 2024 to the 2025 peak, sixteen months of holding through the decline, and then the bear market of December 2026, when the decisions finally had to be made in real time. Case 1 is the crash that forced them. Case 2 catalogues the market patterns that crash produced, by type. Case 3 looks back over the whole three years and asks, fairly, how the drawdown happened and what it cost. Case 4 is the strategy debate that followed. Case 5 is the week the plan moved from defensive stops to resting orders, and Case 6 is that plan meeting the second leg down. The full timeline, from the first purchase to today, is the trade log in Appendix C.

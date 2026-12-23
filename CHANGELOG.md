@@ -157,3 +157,8 @@
   - Spoofing, layering and other manipulation, with enforcement history.
   - Seven practical rules. Four illustrative and model figures.
 - Old Chapters 17–46 renumbered 18–47; the Section B table is updated.
+
+## v94 · 23 Dec 2026
+- Sections A and B merged into one: "Section A · Foundations and Skills". Chapters 1–4 are the foundations and Chapters 5–47 the skills, now in nine parts with a single parts table at the start. Chapter numbers are unchanged.
+- The playbook is now Section B and the case studies are Section C; every reference, the reading guide and the GitBook start link are updated.
+- Fixed a reading-guide reference: cost of carry is Chapter 31.

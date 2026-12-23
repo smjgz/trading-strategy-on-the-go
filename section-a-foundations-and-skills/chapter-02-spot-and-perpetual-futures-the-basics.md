@@ -127,4 +127,4 @@ The hidden danger is that leverage changes with price. A position opened at a mo
 
 When you are ready to set up accounts and wallets, Chapter 3 walks through the path from a bank account to DeFi, and introduces the wallet and charting tools used in this book.
 
-> **Key idea.** Spot can be wrong for a long time and recover. A leveraged perp has to be right before it runs out of margin. Everything in Section C exists to make sure that never happens.
+> **Key idea.** Spot can be wrong for a long time and recover. A leveraged perp has to be right before it runs out of margin. Everything in Section B exists to make sure that never happens.

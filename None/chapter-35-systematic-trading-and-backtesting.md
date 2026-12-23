@@ -10,7 +10,7 @@ A systematic strategy is one where rules decide everything: when to enter, how m
 | Strength | Uses context no rule captures | Discipline with judgement on exceptions | Consistent, fast, never tired |
 | Weakness | Mood, fatigue, inconsistency | Can drift from the rules | Breaks when the market or the code does |
 | Can be backtested | No | Partly | Yes |
-| This book | Context reading (Section B) | Playbook cards (Chapter 37) | Close-based exit bots, alerts (Chapters 21 and 41) |
+| This book | Context reading (Section A) | Playbook cards (Chapter 37) | Close-based exit bots, alerts (Chapters 21 and 41) |
 
 ## 35.2 The pipeline
 

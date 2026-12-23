@@ -90,4 +90,4 @@ Fill it in from the same sources each month. The value is in the trend over seve
 
 The steps are slow on purpose. A thesis usually fails over quarters, not days, and selling in stages on strength costs far less than selling everything at a low because the news is worst there.
 
-> **Your turn.** The long-term thesis card in Section C still has draft "wrong if" items. Choose your three to five signals and thresholds; they become the monthly review checklist in Chapter 39's routine.
+> **Your turn.** The long-term thesis card in Section B still has draft "wrong if" items. Choose your three to five signals and thresholds; they become the monthly review checklist in Chapter 39's routine.

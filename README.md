@@ -2,7 +2,7 @@
 
 **Learning to trade crypto and DeFi while trading: market structure, risk and psychology, built from real trades**
 
-*Semaj G with Claude · 14 December 2026 · Version 93*
+*Semaj G with Claude · 14 December 2026 · Version 94*
 
 ![Cover](images/cover.png)
 
@@ -10,7 +10,7 @@ The aim of this book is simple: help you **start easy**, **avoid the traps** tha
 **trade with risk guards** in place, and **make fewer mistakes** along the way.
 
 - **Read online:** <https://semaj-g.gitbook.io/trading-strategy-on-the-go>
-- **Start here:** [Preface](preface.md), then [Section A · Foundations](section-a-foundations/README.md)
+- **Start here:** [Preface](preface.md), then [Section A · Foundations and Skills](section-a-foundations-and-skills/README.md)
 - **Download the PDF:** [Trading-Strategy-On-The-Go.pdf](https://github.com/smjgz/trading-strategy-on-the-go/raw/main/pdf/Trading-Strategy-On-The-Go.pdf)
 - **Source and updates:** <https://github.com/smjgz/trading-strategy-on-the-go> (see the [changelog](https://github.com/smjgz/trading-strategy-on-the-go/blob/main/CHANGELOG.md))
 

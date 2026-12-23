@@ -1,6 +1,6 @@
 # Chapter 43 · Holding a perp along a power curve
 
-A fixed-size leveraged position gets more dangerous as price falls and more timid as it rises: exactly the wrong way round. Power-curve sizing makes the size a function of price instead, so the position shrinks on the way down and grows on the way up. This chapter covers the method, the maths, the return profile, what it costs, and how to run it in practice. The examples use a generic account: 10,000 USDC of equity with ETH at 1,450. Section C and Case 4 show one trader's version.
+A fixed-size leveraged position gets more dangerous as price falls and more timid as it rises: exactly the wrong way round. Power-curve sizing makes the size a function of price instead, so the position shrinks on the way down and grows on the way up. This chapter covers the method, the maths, the return profile, what it costs, and how to run it in practice. The examples use a generic account: 10,000 USDC of equity with ETH at 1,450. Section B and Case 4 show one trader's version.
 
 ## 43.1 The idea
 
